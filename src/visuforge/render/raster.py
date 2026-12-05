@@ -22,7 +22,8 @@ SS = 2  # supersampling factor
 @lru_cache(maxsize=32)
 def _font(size: int, bold: bool) -> ImageFont.FreeTypeFont:
     name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
-    return ImageFont.truetype(str(FONT_DIR / name), size * SS)
+    # BASIC layout: Pillow otherwise switches to raqm where libfribidi is installed, which changes glyph pixels
+    return ImageFont.truetype(str(FONT_DIR / name), size * SS, layout_engine=ImageFont.Layout.BASIC)
 
 
 def _dashed(draw, pts, width, color, dash):

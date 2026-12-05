@@ -189,3 +189,13 @@ normalised predictions are the same by construction too: `parse.py`, `hypotheses
 The only `scoring.py` change acts on a torn final line, and no collected file has one. The frozen commit is tagged
 `frozen-eval-2026-12-03` (local). R1–R4 were merged into `main` as a post-evaluation reliability correction
 (methodology §13.4). Any later model run needs a new freeze record against the merged hashes.
+
+## ADR-012 Pin Pillow's BASIC text layout in the rasteriser (2026-12-05)
+
+On Linux hosts with `libfribidi` installed (GitHub's Ubuntu runner), Pillow selects its `raqm` layout engine and
+draws different glyph pixels, so image hashes (and task files, which name images by pixel hash) differed from the
+freeze record; scene hashes matched. macOS and the project Docker image have no `raqm`, which is why earlier
+cross-platform checks passed. `render/raster.py` now passes `layout_engine=ImageFont.Layout.BASIC`. Where `raqm` is
+absent this was already the engine, so the frozen dataset hashes are unchanged (checked on macOS and in Linux
+Docker with and without `libfribidi`). No frozen evaluation file changed. Earlier statements of macOS/Linux pixel
+identity were measured without `raqm`.
