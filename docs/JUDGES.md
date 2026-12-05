@@ -92,10 +92,13 @@ Challenge, the shortcut baselines (on the host: the committed benchmark evidence
 - **No claim about arrow reading from the frozen benchmark.** Its layout runs left to right, so arrow reading is
   tested only by the supplementary challenge set. There the model scores 29/36, above gated readers but not above a
   one-arrow-per-subsystem reader (32/36), so the result is consistent with that reading (`docs/methodology.md` §13.3).
-- **No observed CI run.** `.github/workflows/ci.yml` exists; the repository has no remote, so CI has never run.
-- **Self-attested timeline.** The pre-registration and freeze times come from local git timestamps (no remote), so a judge cannot verify them independently. The pre-analysis attestation (23 files) was
-  timestamped with OpenTimestamps on 2026-12-05T06:31:47Z (`evidence/attestation/*.ots`, pending Bitcoin
-  confirmation); it covers the analysis plan before the cutoff run, not the earlier pre-registration.
+- **CI.** `.github/workflows/ci.yml` runs on the private GitHub repository, including
+  `scripts/reproduce_results.sh`.
+- **Self-attested timeline.** The pre-registration and freeze times come from local git timestamps (the published
+  history is a snapshot), so a judge cannot verify them independently. The pre-analysis attestation (23 files) was
+  submitted to OpenTimestamps at 2026-12-05T06:31:47Z. Its earliest Bitcoin block is 06:40:48Z, after the analysis
+  began (06:32:29Z), so the proof does not independently show that it preceded the analysis, and it says nothing
+  about the earlier pre-registration (`docs/attestation.md`).
 - **No independent human review.** The audits in `docs/audit/` were done by separate read-only AI agents of the
   same model family that built the project, not by independent people.
 - **No cross-model comparison at submission.** Realistically one free-tier "lite" model (`gemini-3.5-flash-lite`);

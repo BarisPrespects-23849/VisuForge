@@ -79,3 +79,22 @@ to the recipient. Neither publishes the repository.
   proves only that the file existed by this time, not that it existed before the 2026-12-03/04 requests.
 - If `ots` reports `CERTIFICATE_VERIFY_FAILED` (uv-managed Python without system CAs), prefix the command with
   `SSL_CERT_FILE=$(uvx --with certifi --from opentimestamps-client python -c "import certifi;print(certifi.where())")`.
+
+## Upgrade status (2026-12-05T12:08Z): complete, with a limit on what it proves
+
+`ots upgrade` reported `Success! Timestamp complete`. The proof carries three Bitcoin attestations; each merkle root
+in the proof equals the block's merkle root as served by blockstream.info (`ots verify` itself needs a local Bitcoin
+node and was not run).
+
+| Block | Block header time (UTC) |
+|---|---|
+| 978844 | 2026-12-05T06:40:48 |
+| 978849 | 2026-12-05T07:22:44 |
+| 978871 | 2026-12-05T10:53:51 |
+
+**Correction.** The earliest block is dated 8 minutes **after** the cutoff analysis began (06:32:29Z). The blockchain
+proof therefore shows only that the attestation existed by about 06:40:48Z (Bitcoin header times are themselves
+approximate). It does **not** independently prove that it existed before the analysis ran or before results were
+examined. The 06:31:47Z submission time and the order "stamp, commit, then analyse" rest on local records (command
+log and git commit `e0ae1c7`), which the project controls. Earlier wording "timestamped 06:31:47Z" means
+*submitted* at that time. The dashboard's provenance row shows that submission time.

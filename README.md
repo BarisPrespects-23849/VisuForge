@@ -33,7 +33,8 @@ audit has not been done; the audits are by AI agents of the same model family th
 pre-registration timeline rests on local git timestamps (no remote), so it is self-attested.
 
 **Model results** (one fully evaluated model, `gemini-3.5-flash-lite`, Gemini free tier; analysed 2026-12-05 with
-frozen code after the pre-analysis attestation was timestamped; independently recomputed with 0 discrepancies).
+frozen code after the pre-analysis attestation was submitted to OpenTimestamps (its Bitcoin proof is dated a few
+minutes after the run began; `docs/attestation.md`); independently recomputed with 0 discrepancies).
 All 604 pre-registered rows and 40 challenge rows are terminal (`ok`). Confirmatory, Holm over four tests:
 
 | | Result | Verdict |
@@ -254,17 +255,21 @@ uv run visuforge demo
 open outputs/demo/report/index.html
 ```
 
-**Dashboard with the real `gemini-3.5-flash-lite` results.** It is built from the raw run directories under
-`outputs/runs/`, which are kept in the private development checkout and are **not** in this repository. In that
-checkout:
+**Reproduce the real `gemini-3.5-flash-lite` results and dashboard (fresh clone, no API key):**
 
 ```bash
-bash scripts/build_dashboard.sh
+git clone https://github.com/BarisPrespects-23849/VisuForge.git && cd VisuForge
+scripts/reproduce_results.sh        # needs uv; runs on macOS or Linux
 python3 -m http.server 8765 --bind 127.0.0.1 --directory outputs/dashboard   # http://127.0.0.1:8765
 ```
 
-Without the raw runs, the real results are readable in `evidence/analysis/` (frozen outputs, SHA256SUMS, failure
-cases), `docs/methodology.md` §13 and `docs/technical-report.md`.
+The script checks the checksums of the collected responses (`reproduction/runs/`), regenerates both datasets and
+checks their hashes against the freeze record, validates them, reruns the cutoff analysis offline, requires the
+statistics to equal `evidence/analysis/` (any difference exits 1), and builds the dashboard in
+`outputs/dashboard/`. It does not call any model. The analysis runs on the current code, which includes the
+post-evaluation fixes R1–R4 (ADR-011); the frozen originals of the two changed files are in
+`reproduction/frozen_code/`. Not reproducible from the public files: new model responses, and the failure-case
+selection script (it reads the private human-audit key; its committed output is shown).
 
 Samples: `examples/` (benchmark) and `examples/challenge_direction/` (supplementary challenge). Compliance,
 including the organizers' Track 2 clarification: `docs/compliance.md`.

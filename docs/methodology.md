@@ -542,7 +542,8 @@ Full record: `evidence/freeze/gemini_light__gemini-3.5-flash-lite.json`.
 Model: `gemini-3.5-flash-lite` only (one fully evaluated model; `gemini-4-hydrogen` deferred, pilot only, no
 test-split request). Cutoff analysis 2026-12-05T06:32:29Z, git `e0ae1c7`, frozen code (tag
 `frozen-eval-2026-12-03`); outputs unchanged in `evidence/analysis/` with `SHA256SUMS`. Before it ran, the
-pre-analysis attestation was re-hashed (23/23 files unchanged) and timestamped (OpenTimestamps, 06:31:47Z).
+pre-analysis attestation was re-hashed (23/23 files unchanged) and submitted to OpenTimestamps (06:31:47Z, local record).
+Bitcoin proof completed (earliest block 978844, 06:40:48Z, after the analysis began at 06:32:29Z, so it does not independently prove the order; `docs/attestation.md`).
 Independent recomputation: `docs/audit/statistical-audit-2026-12-05.md`. Interpretation, failure analysis and
 limitations: `docs/technical-report.md`, `docs/failure-analysis.md`.
 

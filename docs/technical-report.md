@@ -294,7 +294,8 @@ One model was fully evaluated: `gemini-3.5-flash-lite` (Gemini API free tier, ti
 findings below rest on this single model. `gemini-4-hydrogen` is deferred to the finalist stage: it has a 10-task
 infrastructure pilot only, and no test-split request was made (`docs/future-evaluation.md`). The analysis ran on
 2026-12-05 at 06:32:29Z with the frozen code (tag `frozen-eval-2026-12-03`). Before it ran, the pre-analysis
-attestation was re-hashed and externally timestamped (`docs/attestation.md`). The outputs are kept unchanged in
+attestation was re-hashed and submitted to OpenTimestamps. The resulting Bitcoin proof is dated after the
+analysis began, so the order rests on local records (`docs/attestation.md`). The outputs are kept unchanged in
 `evidence/analysis/`. An independent audit recomputed every number without the project's analysis code and found
 no discrepancy: 0 of 644 parse/score disagreements (`docs/audit/statistical-audit-2026-12-05.md`). Full tables:
 methodology §13.

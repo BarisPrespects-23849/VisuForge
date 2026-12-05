@@ -5,8 +5,7 @@ Last updated: 2026-12-05 (analysis and product completion). Deadline 2026-12-06 
 ## Current status
 
 **2026-12-05.** Analysis done; the product is complete apart from participant-only items.
-- Attestation re-hashed (23/23 files unchanged) and OpenTimestamps-stamped at 06:31:47Z (pending Bitcoin
-  confirmation; run `ots upgrade` later). Cutoff analysis on the frozen code at 06:32:29Z (`e0ae1c7`). Outputs are
+- Attestation re-hashed (23/23 files unchanged) and submitted to OpenTimestamps at 06:31:47Z. Bitcoin proof completed (earliest block 978844, 06:40:48Z, after the analysis began at 06:32:29Z, so it does not independently prove the order; `docs/attestation.md`). Cutoff analysis on the frozen code at 06:32:29Z (`e0ae1c7`). Outputs are
   in `evidence/analysis/` with SHA256SUMS.
 - `gemini-3.5-flash-lite`: 604/604 primary rows and 40/40 challenge rows terminal `ok`. H1–H4 all supported under
   the frozen rule; H3 and H4 only at the Holm margin (0.0498) and fragile; H4 not informative beyond item
@@ -27,7 +26,7 @@ Last updated: 2026-12-05 (analysis and product completion). Deadline 2026-12-06 
   gate PASS); Rust `cargo test` 14 passed, verifier 498/498 and 40/40; benchmark and challenge regenerate with
   identical hashes; `validate` exit 0 on both; frozen artifacts unchanged. Counts: `docs/test-counts.md`.
 - **Participant-only, still open:** walkthrough video (required); Hack2skill submission form; publication of the
-  snapshot (needs authorization); optional human audit; `ots upgrade` of the timestamp.
+  snapshot (needs authorization); optional human audit.
 
 ## Completed
 

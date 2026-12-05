@@ -9,3 +9,5 @@ Frozen code hashes matched both freeze records. Copied here unchanged from `outp
 - `gemini_light.supplementary.json`: `scripts/supplementary_analysis.py` (supplementary/exploratory, §11b–11b.3).
 - `gemini_light.challenge.json`: `scripts/challenge_analysis.py` (§14 Directional Shortcut Challenge, supplementary).
 - `figures/`: `visuforge report figures`.
+
+Timestamp status: Bitcoin proof completed (earliest block 978844, 06:40:48Z, after the analysis began at 06:32:29Z, so it does not independently prove the order; `docs/attestation.md`).

@@ -18,6 +18,8 @@ jobs:
           python3 -c "import json;a=json.load(open('/tmp/a/manifest.json'))['hashes'];b=json.load(open('/tmp/b/manifest.json'))['hashes'];assert a==b,(a,b);print(a)"
           uv run visuforge validate /tmp/a
       - run: uv run visuforge demo
+      - name: reproduce reported results and dashboard from committed runs (no API key)
+        run: scripts/reproduce_results.sh
   rust:
     runs-on: ubuntu-latest
     steps:
