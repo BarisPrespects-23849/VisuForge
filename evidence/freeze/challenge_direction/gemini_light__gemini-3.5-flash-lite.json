@@ -1,0 +1,83 @@
+{
+  "benchmark_hashes": {
+    "images": "dc9725566bb9bb49cba03c48cb47ec791263025743d5d180d48526862a8cc6bd",
+    "private_tasks": "c75dfd54e1b57076c0af79fe723ba6ccf89ecfcb051056f1c4b98e4454d93d39",
+    "public_tasks": "dfd035ba4468ad63d12f448640667987a5bc23563801782036ff1b1eeaa7fcb9",
+    "scenes": "b3fecd4cab28c08b3847007d6e530641cd9a79285f42013dc61467138c2c61aa"
+  },
+  "code_sha256": {
+    "evaluate/hypotheses.py": "a32ca365bc76c15dd7f2c5ef9afa18e3413cd1719338c9e47c6d3104a178d6fa",
+    "evaluate/parse.py": "f504e7080c684f9b355290e45576029c3e6f65acacdf42114c242da5aa3612cd",
+    "evaluate/prompt.py": "43ac567f737367b5a8369bdccd8559acbf8554cf81191077edb2f8fe6f52578d",
+    "evaluate/runner.py": "6d23daac1c93a5eb30dda56200e7ed9e97c0d157a03d6390a8d34ad47e925035",
+    "evaluate/scoring.py": "a35077a0cc72cef73e9faf5d2158d7337662b2cddfd44bc5fd0c20db08fa3908",
+    "evaluate/subsets.py": "5111a6f25fa220a499880a9cd7d2e9c52d7e4641aefee37bb6f44a8ecb583184",
+    "metrics.py": "c1d6633877666430e3936fcf7f4ec713b6c5045726c98ccdf8f183b51b6ec0a5"
+  },
+  "data_use": "gemini free tier: prompts/responses may be used by Google (ADR-009)",
+  "dataset": "outputs/challenge_direction",
+  "frozen_at": "2026-12-04T08:01:46+00:00",
+  "git_sha": "3297f68b2aff15938b4e2f4105050195138d1285",
+  "model": "gemini-3.5-flash-lite",
+  "plan": [
+    {
+      "condition": "image",
+      "subset": "all"
+    }
+  ],
+  "prompt_sha256": "0c0e8e5f86e057eb3c98b0b0ccb2d6e8b107bb524387311271c68c9a8215f985",
+  "prompt_version": "p1.0",
+  "provider": "gemini_light",
+  "provider_kind": "gemini",
+  "settings": {
+    "api_key_env": "GEMINI_API_KEY",
+    "base_url": null,
+    "extra_body": {},
+    "image_tokens_estimate": null,
+    "kind": "gemini",
+    "max_tokens": 65536,
+    "max_tokens_field": "max_completion_tokens",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens_estimate": null,
+    "pricing": null,
+    "temperature": null,
+    "thinking_budget": 2048,
+    "timeout_s": 120.0
+  },
+  "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63",
+  "subset_id_hashes": {
+    "all": {
+      "n": 40,
+      "sha256": "6030a8dc12e095dfa69a37530bfffc222e34a87b57e31f756466d93a0e2e31b8"
+    },
+    "levels": {
+      "n": 24,
+      "sha256": "b6b19e9a8c633cf71217313d0a5818908b575b82b1638fa8fe1d3aeaf30cce35"
+    },
+    "pilot": {
+      "n": 15,
+      "sha256": "98f47d1c8482bc116ea515b262b768e0f729666ee1c01858bcc38fa780a77cc6"
+    },
+    "textB": {
+      "n": 20,
+      "sha256": "d11a6c40e019f23132e7a4d6b75dd254ad1e47e3dab91e2fb1ffb1367a22a5fc"
+    },
+    "tierA": {
+      "n": 16,
+      "sha256": "c507a10dd215bb765261aeceb7e864011c3984bfa177fb68903c935c6c0cc5f0"
+    },
+    "tierAB": {
+      "n": 40,
+      "sha256": "6030a8dc12e095dfa69a37530bfffc222e34a87b57e31f756466d93a0e2e31b8"
+    },
+    "tierA_matched": {
+      "n": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tierA_pairs": {
+      "n": 16,
+      "sha256": "c507a10dd215bb765261aeceb7e864011c3984bfa177fb68903c935c6c0cc5f0"
+    }
+  },
+  "tier": "S"
+}

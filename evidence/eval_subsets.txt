@@ -1,0 +1,28 @@
+# command: uv run python <inline script>: for each subset, select_task_ids(dataset, subset, seed=0); hash = sha256 of the sorted task ids joined by newlines   git: 4867388
+# script text is reproduced in docs/methodology.md (section 'Frozen artefacts')
+## benchmark (outputs/benchmark), public_tasks 58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5
+all     seed=0 n=498 sha256(sorted ids joined by newline)=0e370ffb25b5f05cfa2ef9031380e82177901cd06e153b2917dbffb6dba2d4bf
+        families={'bottleneck': 7, 'count': 59, 'flow': 124, 'isolation': 131, 'reach_set': 134, 'route_gates': 43} levels={1: 56, 2: 122, 3: 120, 4: 105, 5: 95}
+tierA   seed=0 n=254 sha256(sorted ids joined by newline)=3b6b503ba9b9a29c5b86053d33d3d0a64ec3e4e258d0fc8de060f91b38500dc1
+        families={'flow': 72, 'isolation': 102, 'reach_set': 80} levels={1: 8, 2: 74, 3: 72, 4: 56, 5: 44}
+textB   seed=0 n=100 sha256(sorted ids joined by newline)=effa53ad7ec65a08da46a009af0a706facc90a13220b4b4f01cd31fca3791005
+        families={'flow': 43, 'isolation': 21, 'reach_set': 36} levels={1: 20, 2: 19, 3: 20, 4: 22, 5: 19}
+levels  seed=0 n=150 sha256(sorted ids joined by newline)=deed733cee53073ef2105ff7f8019057c3a43ce0dc93d2426ac97eb446d3b963
+        families={'bottleneck': 4, 'count': 36, 'flow': 38, 'isolation': 17, 'reach_set': 33, 'route_gates': 22} levels={1: 30, 2: 30, 3: 30, 4: 30, 5: 30}
+pilot   seed=0 n= 28 sha256(sorted ids joined by newline)=77b7ee993e3ab5dbcac3375835a2ff232406b96e0a3cc83e73abb5679d1dd756
+        families={'bottleneck': 3, 'count': 3, 'flow': 3, 'isolation': 5, 'reach_set': 11, 'route_gates': 3} levels={1: 2, 2: 6, 3: 8, 4: 3, 5: 9}
+## dev (outputs/dev), public_tasks a8ad77c094346fc1f88787abe75d70921eed0e716913975014dea1b4a331a062
+all     seed=0 n=137 sha256(sorted ids joined by newline)=56406212a4d403be960a9905d6337f49741c0e7c38beec26bd8f33fab28003b0
+        families={'bottleneck': 2, 'count': 19, 'flow': 35, 'isolation': 39, 'reach_set': 28, 'route_gates': 14} levels={1: 16, 2: 28, 3: 39, 4: 26, 5: 28}
+tierA   seed=0 n= 56 sha256(sorted ids joined by newline)=2b5f8c30248e26ae402487a30c3673e81286b4b5f7eb0446acc0dc8fc60068be
+        families={'flow': 20, 'isolation': 24, 'reach_set': 10, 'route_gates': 2} levels={2: 12, 3: 22, 4: 10, 5: 12}
+textB   seed=0 n= 48 sha256(sorted ids joined by newline)=8bffa585ef157aed8904b29d1b968e33643dd41b186db148cdc227f4c813a877
+        families={'flow': 15, 'isolation': 15, 'reach_set': 18} levels={1: 11, 2: 9, 3: 9, 4: 9, 5: 10}
+levels  seed=0 n= 81 sha256(sorted ids joined by newline)=392c637110a83452d39c5dfb5c15c59da0b0efc15a9fa1842dc562aca9c4063e
+        families={'bottleneck': 2, 'count': 19, 'flow': 15, 'isolation': 15, 'reach_set': 18, 'route_gates': 12} levels={1: 16, 2: 16, 3: 17, 4: 16, 5: 16}
+pilot   seed=0 n= 27 sha256(sorted ids joined by newline)=083f5c05209ba3fc26fa254afb8cb0d0583a7eb3ecc8da9ccd506baa774a708e
+        families={'bottleneck': 2, 'count': 3, 'flow': 5, 'isolation': 9, 'reach_set': 5, 'route_gates': 3} levels={1: 4, 2: 4, 3: 7, 4: 5, 5: 7}
+## added 2026-12-03 (v2.1 addendum, before any test request), benchmark (outputs/benchmark), base git 4867388
+tierA_matched  seed=0 n= 74 sha256(sorted ids joined by newline)=4503c65165808580230c0926c6785d49e2f9d242321811016dabe540377853ac
+tierA_pairs    seed=0 n=180 sha256(sorted ids joined by newline)=b0100ada5b23de5d33024677a7a37d0f61fa4ab9df9d07486bc1ec90b89feee8
+tierAB         seed=0 n=440 sha256(sorted ids joined by newline)=3f5fc17b2391bc7fccaa010cc179a63790431b67826afe853a955978347bb1aa

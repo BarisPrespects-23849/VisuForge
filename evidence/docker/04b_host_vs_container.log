@@ -1,0 +1,52 @@
+$ uv run visuforge generate --config configs/benchmark.toml --out <scratch>/det/host_b   (host macOS arm64, current working tree; host outputs/benchmark untouched)
+ M src/visuforge/report/builder.py
+ M src/visuforge/report/static/index.html
+ M src/visuforge/report/static/style.css
+ M src/visuforge/report/stats.py
+gen_exit=0
+{
+ "images": "e2de81866c18d626baaf16bddd9f3271751db0a93f947400d2376c5c36db9973",
+ "private_tasks": "77c3bf568fb3d41ea0d30129392a674415059290b41e8fadc454f00a2e10f9ab",
+ "public_tasks": "b4288b01d0854e7f360964032726e834025c99dc6ed80aaf1a5c5509bd7ee384",
+ "scenes": "6ae5e496c23d22b0316045e9ab3beb5b307331d806d7c9339058a8e13a337002"
+}
+python 3.12.1 macOS-27.2.1-arm64-arm-64bit pillow 11.3.0 numpy 2.5.5
+     724 <local-scratch-dir>
+
+$ host outputs/benchmark/manifest.json hashes (generated 17:58 IST, before HEAD 1015809)
+{
+ "images": "e2de81866c18d626baaf16bddd9f3271751db0a93f947400d2376c5c36db9973",
+ "private_tasks": "77c3bf568fb3d41ea0d30129392a674415059290b41e8fadc454f00a2e10f9ab",
+ "public_tasks": "b4288b01d0854e7f360964032726e834025c99dc6ed80aaf1a5c5509bd7ee384",
+ "scenes": "6ae5e496c23d22b0316045e9ab3beb5b307331d806d7c9339058a8e13a337002"
+}
+
+$ per-file diff container vs fresh host (sha256 lines)
+diff_exit=1
+differing files by extension/dir:
+   1 manifest.json
+   1 private/*.jsonl
+   1 public/*.jsonl
+ 240 public/images/*.png
+differing file list (first 20):
+./manifest.json
+./private/tasks.jsonl
+./public/images/016e4fd70f696a47.png
+./public/images/01cfb58a1fecdb69.png
+./public/images/01d7bd67c9a85d97.png
+./public/images/020d9dbed3ecec9a.png
+./public/images/0227a653a239a8bf.png
+./public/images/02ef658951803868.png
+./public/images/03f13ee483f3cadc.png
+./public/images/0511bdf88f5523c3.png
+./public/images/05e781fdf6f691c8.png
+./public/images/079e196181cc3f8e.png
+./public/images/097ffb38282a71cf.png
+./public/images/09d62ea2eb6eabab.png
+./public/images/0c9bc7af539443f4.png
+./public/images/0d09a41783b2f988.png
+./public/images/0d21deb8bfa4ffa4.png
+./public/images/0e48ffa4be5e4e86.png
+./public/images/0e4b26acd2c6341f.png
+./public/images/0e73811097cbdf91.png
+total files:      724 container /      724 host

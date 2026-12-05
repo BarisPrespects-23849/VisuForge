@@ -1,0 +1,22 @@
+cutoff analysis at 2026-12-05T06:32:29Z, git e0ae1c7
+settings and subset checks ok: 5 runs match 939ea8ae3ea5
+H1: role=confirmatory estimate=0.33 p=1.0709118214435875e-06 p_holm=3.2127354643307626e-06 supported=True
+H2: role=confirmatory estimate=0.29219147588625316 p=0.0 p_holm=0.0 supported=True
+H3: role=confirmatory estimate=0.21621621621621623 p=0.03857421875 p_holm=0.049832000758735694 supported=True
+H4: role=confirmatory estimate=0.2666666666666666 p=0.024916000379367847 p_holm=0.049832000758735694 supported=True
+challenge checks ok: outputs/runs/supp/gemini_light/challenge_direction_image/
+challenge analysis: outputs/analysis/gemini_light.challenge.json
+wrote outputs/analysis/figures/fig_h3_matched_traps.svg
+wrote outputs/analysis/figures/fig_h3_matched_traps.png
+wrote outputs/analysis/figures/fig_h4_counterfactual.svg
+wrote outputs/analysis/figures/fig_h4_counterfactual.png
+wrote outputs/analysis/figures/fig_level_curve.svg
+wrote outputs/analysis/figures/fig_level_curve.png
+wrote outputs/analysis/figures/fig_family.svg
+wrote outputs/analysis/figures/fig_family.png
+wrote outputs/analysis/figures/fig_h1_text_only.svg
+wrote outputs/analysis/figures/fig_h1_text_only.png
+challenge: 40 tasks, 20 images, 16 pairs, 1 series (0 mock)
+baselines: shortcut_baselines_benchmark.json (exploratory)
+wrote outputs/analysis/report/index.html  (498 tasks, 90 pairs, 1 model series, 0 mock)
+done; nothing above is changed after this point (post-cutoff runs are analysed separately)

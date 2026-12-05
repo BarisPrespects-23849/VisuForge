@@ -1,0 +1,12 @@
+# command: uv run visuforge demo   (offline; mock provider only - NOT model performance)
+# date: 2026-12-03T13:12:24Z  git: 4867388
+[1/5] generate
+      73 tasks, 10 pairs, scenes 30
+[2/5] validate (re-derived from files)
+      ok=True checks=648
+[3/5] fault-injection matrix
+      detected 21/21 injected faults
+[4/5] MOCK evaluation (infrastructure test only; NOT model performance)
+[5/5] report
+done -> open outputs/demo/report/index.html
+# exit: 0

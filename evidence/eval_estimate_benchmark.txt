@@ -1,0 +1,58 @@
+# commands (no API calls; estimate only), git 4867388:
+#   uv run visuforge eval estimate --dataset outputs/benchmark --config configs/eval.example.toml --provider anthropic_opus --condition image
+#   uv run visuforge eval estimate --dataset outputs/benchmark --config configs/eval.example.toml --provider anthropic_opus --condition text_only
+{
+  "anthropic_opus": {
+    "provider_kind": "anthropic",
+    "model": "claude-opus-5-5",
+    "condition": "image",
+    "n_tasks": 498,
+    "calls_min": 498,
+    "calls_max": 1992,
+    "text_input_tokens_est": 209109,
+    "image_sizes_px": [
+      [
+        1280,
+        960
+      ]
+    ],
+    "image_tokens_per_image_est": null,
+    "input_tokens_est": null,
+    "output_tokens_est_range": [
+      7968,
+      509952
+    ],
+    "cost_usd_est_range": null,
+    "notes": [
+      "no API calls were made",
+      "text tokens ~ chars/4 (heuristic)",
+      "image tokens from config image_tokens_estimate (null -> unknown)",
+      "cost only when pricing is configured; retries (calls_max) not included in cost range"
+    ]
+  }
+}
+{
+  "anthropic_opus": {
+    "provider_kind": "anthropic",
+    "model": "claude-opus-5-5",
+    "condition": "text_only",
+    "n_tasks": 498,
+    "calls_min": 498,
+    "calls_max": 1992,
+    "text_input_tokens_est": 222614,
+    "image_sizes_px": [],
+    "image_tokens_per_image_est": 0,
+    "input_tokens_est": 222614,
+    "output_tokens_est_range": [
+      7968,
+      509952
+    ],
+    "cost_usd_est_range": null,
+    "notes": [
+      "no API calls were made",
+      "text tokens ~ chars/4 (heuristic)",
+      "image tokens from config image_tokens_estimate (null -> unknown)",
+      "cost only when pricing is configured; retries (calls_max) not included in cost range"
+    ]
+  }
+}

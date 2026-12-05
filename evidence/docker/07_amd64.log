@@ -1,0 +1,15 @@
+$ time docker build --platform linux/amd64 --progress=plain -t visuforge:amd64 .
+build_exit=0
+#16 naming to docker.io/library/visuforge:amd64 done
+real 22.36
+Arch=amd64 Size=575514666 bytes
+
+$ time docker run --rm --platform linux/amd64 visuforge:amd64 test
+........................................................................ [ 84%]
+...........................                                              [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/integration/test_report_build.py:214: node not installed
+170 passed, 1 skipped in 112.06s (0:01:52)
+real 116.30
+user 0.02
+sys 0.03

@@ -1,0 +1,33 @@
+$ ls -a (host) | grep -c "^.env" (existence only, contents never read)
+host has: .env.example
+$ docker run --rm --entrypoint sh visuforge:audit -c "ls -a /app; test -e /app/.env && echo PRESENT || echo no /app/.env; find / -xdev -name .env -not -path /proc/* 2>/dev/null | head; which node || echo no node; which visuforge-verify || echo no rust verifier"
+.
+..
+.dockerignore
+.gitignore
+.python-version
+CLAUDE.md
+Dockerfile
+LICENSE
+README.md
+assets
+configs
+docker
+docs
+examples
+pyproject.toml
+rust
+scripts
+src
+tests
+uv.lock
+no /app/.env
+find .env:
+no node
+no rust verifier
+Python 3.12.8
+uv 0.5.26
+$ docker image ls visuforge:audit
+IMAGE             ID             DISK USAGE   CONTENT SIZE   EXTRA
+visuforge:audit   7b6a472821e8        599MB             0B        
+Size=599120689 bytes

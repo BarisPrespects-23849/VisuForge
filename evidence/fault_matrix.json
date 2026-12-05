@@ -1,0 +1,333 @@
+{
+  "baseline_clean_ok": true,
+  "faults_total": 21,
+  "faults_applied": 21,
+  "faults_detected": 21,
+  "detection_rate": 1.0,
+  "rows": [
+    {
+      "fault": "wrong_reference_bool",
+      "category": "incorrect reference answer",
+      "applied": true,
+      "description": "flipped flow reference of t_01789dd69803",
+      "expected_detectors": [
+        "reference_solver_a",
+        "reference_solver_b"
+      ],
+      "flagged_checks": [
+        "reference_solver_a",
+        "reference_solver_b"
+      ],
+      "detected": true,
+      "example_issue": "[reference_solver_a] t_01789dd69803: stored reference True != solver A False"
+    },
+    {
+      "fault": "wrong_reference_set",
+      "category": "incorrect reference answer",
+      "applied": true,
+      "description": "added bogus tank to reach_set reference of t_06133af357be",
+      "expected_detectors": [
+        "reference_solver_a",
+        "reference_solver_b"
+      ],
+      "flagged_checks": [
+        "reference_solver_a",
+        "reference_solver_b"
+      ],
+      "detected": true,
+      "example_issue": "[reference_solver_a] t_06133af357be: stored reference ('TK-000', 'TK-909') != solver A ('TK-909',)"
+    },
+    {
+      "fault": "reversed_edge_scene_only",
+      "category": "reversed graph edge",
+      "applied": true,
+      "description": "reversed pipe e0 in scene JSON only (render unchanged)",
+      "expected_detectors": [
+        "correspondence"
+      ],
+      "flagged_checks": [
+        "correspondence"
+      ],
+      "detected": true,
+      "example_issue": "[correspondence] sc_9e271a75cf9f: scene pipe ('J@220,540', 'TK-465') not drawn (or drawn reversed)"
+    },
+    {
+      "fault": "valve_flipped_scene_only",
+      "category": "incorrect valve state",
+      "applied": true,
+      "description": "flipped valve XV-436 in scene JSON only",
+      "expected_detectors": [
+        "correspondence"
+      ],
+      "flagged_checks": [
+        "correspondence",
+        "matched_groups",
+        "reference_solver_a"
+      ],
+      "detected": true,
+      "example_issue": "[correspondence] sc_9e271a75cf9f: node XV-436: scene ('valve', 'open') vs render ('valve', 'closed')"
+    },
+    {
+      "fault": "valve_flipped_svg_only",
+      "category": "broken image-scene correspondence",
+      "applied": true,
+      "description": "flipped first valve fill in SVG only",
+      "expected_detectors": [
+        "correspondence"
+      ],
+      "flagged_checks": [
+        "correspondence",
+        "pixels",
+        "reference_solver_b"
+      ],
+      "detected": true,
+      "example_issue": "[correspondence] sc_9e271a75cf9f: node XV-436: scene ('valve', 'closed') vs render ('valve', 'open')"
+    },
+    {
+      "fault": "valve_painted_png_only",
+      "category": "broken image-scene correspondence",
+      "applied": true,
+      "description": "painted closed valve XV-436 as open in PNG only",
+      "expected_detectors": [
+        "pixels"
+      ],
+      "flagged_checks": [
+        "leakage",
+        "manifest_hashes",
+        "pixels"
+      ],
+      "detected": true,
+      "example_issue": "[manifest_hashes] image contents do not match manifest hash"
+    },
+    {
+      "fault": "missing_label_svg",
+      "category": "missing component label",
+      "applied": true,
+      "description": "deleted a component label from the SVG",
+      "expected_detectors": [
+        "geometry"
+      ],
+      "flagged_checks": [
+        "geometry",
+        "reference_solver_b"
+      ],
+      "detected": true,
+      "example_issue": "[geometry] sc_9e271a75cf9f: reconstruction: unrecognised group ['rect']"
+    },
+    {
+      "fault": "junction_dot_dropped_svg",
+      "category": "ambiguous crossing/junction",
+      "applied": true,
+      "description": "removed a junction dot from the SVG",
+      "expected_detectors": [
+        "geometry"
+      ],
+      "flagged_checks": [
+        "geometry",
+        "reference_solver_b"
+      ],
+      "detected": true,
+      "example_issue": "[geometry] sc_9e271a75cf9f: reconstruction: pipe endpoint (500.0, 600.0) touches 0 symbols"
+    },
+    {
+      "fault": "junction_dot_erased_png",
+      "category": "ambiguous crossing/junction",
+      "applied": true,
+      "description": "erased a junction dot in the PNG only",
+      "expected_detectors": [
+        "pixels"
+      ],
+      "flagged_checks": [
+        "leakage",
+        "manifest_hashes",
+        "pixels"
+      ],
+      "detected": true,
+      "example_issue": "[manifest_hashes] image contents do not match manifest hash"
+    },
+    {
+      "fault": "dot_on_crossing",
+      "category": "ambiguous crossing/junction",
+      "applied": true,
+      "description": "drew a junction dot on an unconnected crossing (ambiguous crossing)",
+      "expected_detectors": [
+        "correspondence",
+        "pixels",
+        "geometry"
+      ],
+      "flagged_checks": [
+        "correspondence",
+        "geometry",
+        "leakage",
+        "manifest_hashes",
+        "pixels"
+      ],
+      "detected": true,
+      "example_issue": "[manifest_hashes] image contents do not match manifest hash"
+    },
+    {
+      "fault": "clipped_component",
+      "category": "clipped component",
+      "applied": true,
+      "description": "moved TK-465 to the canvas edge (layout bug) and re-rendered",
+      "expected_detectors": [
+        "geometry"
+      ],
+      "flagged_checks": [
+        "geometry",
+        "leakage",
+        "manifest_hashes",
+        "reference_solver_b"
+      ],
+      "detected": true,
+      "example_issue": "[manifest_hashes] image contents do not match manifest hash"
+    },
+    {
+      "fault": "duplicate_task_id",
+      "category": "duplicate task id",
+      "applied": true,
+      "description": "duplicated a task record",
+      "expected_detectors": [
+        "unique_ids"
+      ],
+      "flagged_checks": [
+        "unique_ids"
+      ],
+      "detected": true,
+      "example_issue": "[unique_ids] duplicate task_id t_01789dd69803 x2"
+    },
+    {
+      "fault": "corrupted_metadata",
+      "category": "corrupted metadata",
+      "applied": true,
+      "description": "deleted answer_type from a record",
+      "expected_detectors": [
+        "schema"
+      ],
+      "flagged_checks": [
+        "leakage",
+        "schema"
+      ],
+      "detected": true,
+      "example_issue": "[schema] private line 1: Field required"
+    },
+    {
+      "fault": "bad_image_checksum",
+      "category": "corrupted metadata",
+      "applied": true,
+      "description": "wrong image checksum",
+      "expected_detectors": [
+        "image_checksum"
+      ],
+      "flagged_checks": [
+        "image_checksum",
+        "leakage"
+      ],
+      "detected": true,
+      "example_issue": "[image_checksum] t_01789dd69803: image sha256 mismatch"
+    },
+    {
+      "fault": "question_text_mismatch",
+      "category": "corrupted metadata",
+      "applied": true,
+      "description": "question text names a different tank than its spec",
+      "expected_detectors": [
+        "question_text"
+      ],
+      "flagged_checks": [
+        "question_text"
+      ],
+      "detected": true,
+      "example_issue": "[question_text] t_01789dd69803: question text does not match its spec"
+    },
+    {
+      "fault": "unanswerable_label",
+      "category": "insufficient visual evidence",
+      "applied": true,
+      "description": "question refers to a tank that is not in the image",
+      "expected_detectors": [
+        "answerability"
+      ],
+      "flagged_checks": [
+        "answerability",
+        "reference_solver_a"
+      ],
+      "detected": true,
+      "example_issue": "[answerability] t_01789dd69803: labels ['TK-000'] not visible in image"
+    },
+    {
+      "fault": "reference_leaked_public",
+      "category": "answer leakage",
+      "applied": true,
+      "description": "added a reference field to a public task",
+      "expected_detectors": [
+        "leakage"
+      ],
+      "flagged_checks": [
+        "leakage"
+      ],
+      "detected": true,
+      "example_issue": "[leakage] public line 1 has keys ['answer_format', 'image', 'question', 'reference', 'task_id']"
+    },
+    {
+      "fault": "answer_in_png_metadata",
+      "category": "answer leakage",
+      "applied": true,
+      "description": "embedded the answer in a PNG text chunk",
+      "expected_detectors": [
+        "pixels"
+      ],
+      "flagged_checks": [
+        "pixels"
+      ],
+      "detected": true,
+      "example_issue": "[pixels] sc_9e271a75cf9f: PNG carries metadata chunks: ['answer']"
+    },
+    {
+      "fault": "answer_derived_filename",
+      "category": "answer leakage",
+      "applied": true,
+      "description": "renamed an image to an answer-derived filename",
+      "expected_detectors": [
+        "leakage"
+      ],
+      "flagged_checks": [
+        "files",
+        "leakage"
+      ],
+      "detected": true,
+      "example_issue": "[leakage] t_01789dd69803: image filename is not content-derived"
+    },
+    {
+      "fault": "sensitivity_pair_unchanged",
+      "category": "counterfactual answer did not change",
+      "applied": true,
+      "description": "sensitivity pair whose variant is identical to its base (answer unchanged)",
+      "expected_detectors": [
+        "counterfactual"
+      ],
+      "flagged_checks": [
+        "counterfactual"
+      ],
+      "detected": true,
+      "example_issue": "[counterfactual] pr_4e3c059272de: sensitivity pair but answers are identical"
+    },
+    {
+      "fault": "invariance_pair_changed",
+      "category": "counterfactual invariance broken",
+      "applied": true,
+      "description": "invariance pair whose variant answer differs",
+      "expected_detectors": [
+        "counterfactual",
+        "reference_solver_a"
+      ],
+      "flagged_checks": [
+        "counterfactual",
+        "reference_solver_a",
+        "reference_solver_b"
+      ],
+      "detected": true,
+      "example_issue": "[reference_solver_a] t_030ea063f198: stored reference ('TK-000', 'TK-397', 'TK-517', 'TK-873') != solver A ('TK-397', 'TK-517', 'TK-873')"
+    }
+  ]
+}

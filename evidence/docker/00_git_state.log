@@ -1,0 +1,11 @@
+$ date; git log -1 --oneline; git status --short
+Thu Dec  3 12:35:14 UTC 2026
+1015809 Matched trap-control design complete: flow rebalance, paired McNemar metrics, Gemini discovery
+ M .dockerignore
+ M Dockerfile
+ M evidence/docker/00_git_state.log
+ D evidence/docker/01b_build_default_fixed.log
+?? evidence/docker/prior_run_01b_build.log
+
+$ docker version (server)
+29.6.1 linux/arm64

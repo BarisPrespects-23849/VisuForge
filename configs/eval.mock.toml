@@ -1,0 +1,13 @@
+# Offline mock providers (no network). Results are labelled mock=true and are NOT model performance.
+[run]
+concurrency = 2
+max_attempts = 2
+seed = 0
+
+[providers.mock_random]
+kind = "mock"
+model = "mock-random"
+
+[providers.mock_constant]
+kind = "mock"
+model = "mock-constant"

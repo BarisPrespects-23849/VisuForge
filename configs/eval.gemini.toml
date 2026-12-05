@@ -1,0 +1,37 @@
+# Gemini free-tier evaluation. Model ids are filled in ONLY from `visuforge eval discover-gemini` output
+# (evidence/gemini_models.json), never guessed. Key: GEMINI_API_KEY in the environment or the gitignored .env.
+# No tools are sent (no search, grounding or code execution). Settings are part of the cache key and run identity.
+
+[run]
+concurrency = 1          # free tier: serialise requests
+max_attempts = 4
+min_interval_s = 12.0    # <= 5 requests/minute; free-tier RPM limits are not published per key
+stop_on_quota_exhausted = true
+server_error_max_attempts = 1      # 503 "high demand" calls count against the 20/day quota (pilot, 2026-12-03)
+max_consecutive_server_errors = 3  # model overloaded: stop and resume later instead of spending quota
+backoff_base_s = 4.0
+backoff_max_s = 90.0
+seed = 0
+cache_dir = "outputs/runs/cache"  # shared across subset runs: a task asked in two subsets is requested once
+shuffle = false
+
+# Selected 2026-12-03 from evidence/gemini_models.json: gemini-4-hydrogen is the only Gemini-4-family model that
+# answers on this free-tier project (gemini-4-neon / gemini-4-carbon / gemini-3.1-pro-preview / gemini-pro-latest:
+# "limit: 0"; gemini-2.5-*: 404 for new users; 3.x Flash: 503 overloaded at selection time).
+[providers.gemini_strong]
+kind = "gemini"
+model = "gemini-4-hydrogen"
+api_key_env = "GEMINI_API_KEY"
+max_tokens = 65536       # = model output limit (discovery); thinking counts against it. Pilots 1-2: see methodology 11a
+thinking_budget = 4096
+timeout_s = 180
+# temperature left unset: model default (Google advises against 0 for thinking models)
+
+# Pinned id (not gemini-flash-lite-latest, an alias that currently resolves to it and may move).
+[providers.gemini_light]
+kind = "gemini"
+model = "gemini-3.5-flash-lite"
+api_key_env = "GEMINI_API_KEY"
+max_tokens = 65536       # = model output limit. Pilot 1 (8192): 7,499 thinking tokens; pilot 2 (16384): 14,141
+thinking_budget = 2048   # not enforced by gemini-3.5-flash-lite (pilot 1); kept, since removing it turns thinking off
+timeout_s = 120

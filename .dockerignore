@@ -1,0 +1,24 @@
+# Secrets: never enter the build context (any depth).
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+# VCS / tooling / caches
+.git
+.github
+.claude
+.venv
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.hypothesis
+mutants
+# Generated artefacts (rebuilt inside the container; also avoids cache-busting COPY . .)
+outputs
+evidence
+# ...except non-secret evidence that a test compares against (tests/integration/test_report_extras.py).
+# Never re-include evidence/AUDITOR_DO_NOT_OPEN (human-audit answer key) or anything under it.
+!evidence/shortcut_baselines_benchmark.json
+rust/verifier/target

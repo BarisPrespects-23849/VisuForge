@@ -1,0 +1,24 @@
+[package]
+name = "visuforge-verify"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+description = "Independent cross-language verifier for VisuForge reference answers (reads dataset files only)"
+publish = false
+
+[lib]
+name = "visuforge_verify"
+path = "src/lib.rs"
+
+[[bin]]
+name = "visuforge-verify"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

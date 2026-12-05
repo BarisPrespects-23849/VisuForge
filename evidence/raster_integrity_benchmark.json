@@ -1,0 +1,2267 @@
+{
+  "fault_matrix": {
+    "by_fault": {
+      "arrow_reversed": {
+        "applied": 480,
+        "by_label": 0,
+        "by_mask": 480,
+        "detected": 480,
+        "missed": []
+      },
+      "crossing_dot_added": {
+        "applied": 190,
+        "by_label": 0,
+        "by_mask": 190,
+        "detected": 190,
+        "missed": []
+      },
+      "junction_dot_removed": {
+        "applied": 240,
+        "by_label": 0,
+        "by_mask": 240,
+        "detected": 240,
+        "missed": []
+      },
+      "label_digit_changed": {
+        "applied": 480,
+        "by_label": 480,
+        "by_mask": 353,
+        "detected": 480,
+        "missed": []
+      },
+      "labels_swapped": {
+        "applied": 480,
+        "by_label": 480,
+        "by_mask": 468,
+        "detected": 480,
+        "missed": []
+      },
+      "pipe_removed": {
+        "applied": 240,
+        "by_label": 0,
+        "by_mask": 240,
+        "detected": 240,
+        "missed": []
+      },
+      "pipe_segment_removed": {
+        "applied": 480,
+        "by_label": 0,
+        "by_mask": 480,
+        "detected": 480,
+        "missed": []
+      },
+      "pipe_stub_added": {
+        "applied": 480,
+        "by_label": 8,
+        "by_mask": 480,
+        "detected": 480,
+        "missed": []
+      },
+      "pump_state_flipped": {
+        "applied": 198,
+        "by_label": 0,
+        "by_mask": 198,
+        "detected": 198,
+        "missed": []
+      },
+      "valve_fill_flipped": {
+        "applied": 471,
+        "by_label": 0,
+        "by_mask": 471,
+        "detected": 471,
+        "missed": []
+      }
+    },
+    "clean_rerender_mismatch": [],
+    "faults_applied": 3739,
+    "faults_detected": 3739,
+    "scenes": 240
+  },
+  "images": [
+    {
+      "image": "images/0044ce8d02d9bb73.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.779,
+      "max_missing_component": 1,
+      "scene_id": "sc_a8180f390ea4"
+    },
+    {
+      "image": "images/019ea030b5af221b.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.809,
+      "max_missing_component": 1,
+      "scene_id": "sc_e27faf84d693"
+    },
+    {
+      "image": "images/035ea9939e54286b.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7319,
+      "max_missing_component": 1,
+      "scene_id": "sc_574c1c7d9dc0"
+    },
+    {
+      "image": "images/047dd6a76ac50788.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7398,
+      "max_missing_component": 1,
+      "scene_id": "sc_a43e572bd921"
+    },
+    {
+      "image": "images/048fe70d29f222fe.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7322,
+      "max_missing_component": 1,
+      "scene_id": "sc_6df219206a6c"
+    },
+    {
+      "image": "images/04a91c17ee8d1b8f.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.817,
+      "max_missing_component": 1,
+      "scene_id": "sc_cf8da83f0778"
+    },
+    {
+      "image": "images/04e4a388a82d50df.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7749,
+      "max_missing_component": 1,
+      "scene_id": "sc_d23c5c1b3cb4"
+    },
+    {
+      "image": "images/065b7cc087ec06e5.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7567,
+      "max_missing_component": 1,
+      "scene_id": "sc_bcb31a78b482"
+    },
+    {
+      "image": "images/0a2fbffa9ff2c58e.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.742,
+      "max_missing_component": 1,
+      "scene_id": "sc_afa80fabdc12"
+    },
+    {
+      "image": "images/0c49208eec6e713f.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7318,
+      "max_missing_component": 1,
+      "scene_id": "sc_88ccf21b67a3"
+    },
+    {
+      "image": "images/0e25a6fe90cb355d.png",
+      "issues": [],
+      "labels_checked": 20,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7511,
+      "max_missing_component": 1,
+      "scene_id": "sc_3671d30f38e0"
+    },
+    {
+      "image": "images/0ed4e660fd8e4221.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8038,
+      "max_missing_component": 1,
+      "scene_id": "sc_8a2f44295afa"
+    },
+    {
+      "image": "images/1046dd80e488d083.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8498,
+      "max_missing_component": 1,
+      "scene_id": "sc_2d326b985f38"
+    },
+    {
+      "image": "images/10718baffcd810f3.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.751,
+      "max_missing_component": 1,
+      "scene_id": "sc_5332c67c5f1f"
+    },
+    {
+      "image": "images/108fea166358aa9f.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8244,
+      "max_missing_component": 1,
+      "scene_id": "sc_4b292aa06a5e"
+    },
+    {
+      "image": "images/10a4029be2437b58.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7478,
+      "max_missing_component": 1,
+      "scene_id": "sc_7d86eeb246e1"
+    },
+    {
+      "image": "images/12085815466e4969.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.758,
+      "max_missing_component": 1,
+      "scene_id": "sc_e494e573d722"
+    },
+    {
+      "image": "images/130972b8c61d4028.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.6944,
+      "max_missing_component": 1,
+      "scene_id": "sc_3f0b4cae052b"
+    },
+    {
+      "image": "images/146cdb03d48a7658.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7514,
+      "max_missing_component": 1,
+      "scene_id": "sc_08838d42d0b2"
+    },
+    {
+      "image": "images/14717d7014073efa.png",
+      "issues": [],
+      "labels_checked": 16,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.801,
+      "max_missing_component": 1,
+      "scene_id": "sc_4d90a078876a"
+    },
+    {
+      "image": "images/14b239418a807243.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8498,
+      "max_missing_component": 1,
+      "scene_id": "sc_5b91b5960b22"
+    },
+    {
+      "image": "images/1707bc54f7d59c52.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7387,
+      "max_missing_component": 1,
+      "scene_id": "sc_81aa711ee720"
+    },
+    {
+      "image": "images/1790d46cc9a3450f.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7659,
+      "max_missing_component": 1,
+      "scene_id": "sc_c85931afa4d8"
+    },
+    {
+      "image": "images/1806cc10cde46478.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7358,
+      "max_missing_component": 1,
+      "scene_id": "sc_be1bf25c3c09"
+    },
+    {
+      "image": "images/190acdacb159dfea.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7182,
+      "max_missing_component": 1,
+      "scene_id": "sc_9aad38716f48"
+    },
+    {
+      "image": "images/1bc24608428117df.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7485,
+      "max_missing_component": 1,
+      "scene_id": "sc_2c4bcfd5cdc1"
+    },
+    {
+      "image": "images/1e295d5d0344019a.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7955,
+      "max_missing_component": 1,
+      "scene_id": "sc_ea6408faeca1"
+    },
+    {
+      "image": "images/1ffadb2863e1ff7b.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7727,
+      "max_missing_component": 1,
+      "scene_id": "sc_6daf13a705b3"
+    },
+    {
+      "image": "images/20a8dbdac592f5cd.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7752,
+      "max_missing_component": 1,
+      "scene_id": "sc_c3cfa02f1850"
+    },
+    {
+      "image": "images/20ad069a26ac749f.png",
+      "issues": [],
+      "labels_checked": 23,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7634,
+      "max_missing_component": 1,
+      "scene_id": "sc_65cfac4bb46b"
+    },
+    {
+      "image": "images/231bdbd40d0c62c1.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.755,
+      "max_missing_component": 1,
+      "scene_id": "sc_658e61d8bbab"
+    },
+    {
+      "image": "images/2620659a17d81a10.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8537,
+      "max_missing_component": 1,
+      "scene_id": "sc_07ab6f98299a"
+    },
+    {
+      "image": "images/27fb408a1592e563.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8243,
+      "max_missing_component": 1,
+      "scene_id": "sc_30f45ed469d1"
+    },
+    {
+      "image": "images/29e2e39c31460148.png",
+      "issues": [],
+      "labels_checked": 16,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.816,
+      "max_missing_component": 1,
+      "scene_id": "sc_7945e1e3d007"
+    },
+    {
+      "image": "images/2a45095bc84f0abd.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.696,
+      "max_missing_component": 1,
+      "scene_id": "sc_8022370c9e01"
+    },
+    {
+      "image": "images/2b514c7f78c20154.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7589,
+      "max_missing_component": 1,
+      "scene_id": "sc_02cf3df1e4cb"
+    },
+    {
+      "image": "images/2b8d76bae1776028.png",
+      "issues": [],
+      "labels_checked": 20,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7511,
+      "max_missing_component": 1,
+      "scene_id": "sc_c696012b42ed"
+    },
+    {
+      "image": "images/2dce90ea9d1ab6cd.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8537,
+      "max_missing_component": 1,
+      "scene_id": "sc_ba8fe8b1bcf0"
+    },
+    {
+      "image": "images/2de9308a9be9b56d.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7398,
+      "max_missing_component": 1,
+      "scene_id": "sc_11c65985c1bf"
+    },
+    {
+      "image": "images/30045cf08707ecab.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.76,
+      "max_missing_component": 1,
+      "scene_id": "sc_be16ea0a9c3c"
+    },
+    {
+      "image": "images/310aa978d5704560.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7447,
+      "max_missing_component": 1,
+      "scene_id": "sc_de500aad3809"
+    },
+    {
+      "image": "images/33ed24a6d44b9090.png",
+      "issues": [],
+      "labels_checked": 18,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8188,
+      "max_missing_component": 1,
+      "scene_id": "sc_72f716dca879"
+    },
+    {
+      "image": "images/3482e777f9c42eb3.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7576,
+      "max_missing_component": 1,
+      "scene_id": "sc_58f8c66bbf13"
+    },
+    {
+      "image": "images/37090307f93e7ce3.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7311,
+      "max_missing_component": 1,
+      "scene_id": "sc_9ff9fce56909"
+    },
+    {
+      "image": "images/393932078888ea62.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.746,
+      "max_missing_component": 1,
+      "scene_id": "sc_7996eb0b3dee"
+    },
+    {
+      "image": "images/3a3b882f80dd3a20.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7323,
+      "max_missing_component": 1,
+      "scene_id": "sc_ee738d74851e"
+    },
+    {
+      "image": "images/3b197bd591e1960d.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8225,
+      "max_missing_component": 1,
+      "scene_id": "sc_26b9bbcf06a7"
+    },
+    {
+      "image": "images/3c5b9f108e2263ec.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7447,
+      "max_missing_component": 1,
+      "scene_id": "sc_3fd6fdd82eb5"
+    },
+    {
+      "image": "images/3fe6d824d9ef891a.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7323,
+      "max_missing_component": 1,
+      "scene_id": "sc_ff9eec6802c8"
+    },
+    {
+      "image": "images/4000843eba86e02e.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7541,
+      "max_missing_component": 1,
+      "scene_id": "sc_058ed21e28a3"
+    },
+    {
+      "image": "images/400f6adf0a0b06a4.png",
+      "issues": [],
+      "labels_checked": 16,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.784,
+      "max_missing_component": 1,
+      "scene_id": "sc_b64ec4b6fdb3"
+    },
+    {
+      "image": "images/4089c6bbb62be4c6.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7577,
+      "max_missing_component": 1,
+      "scene_id": "sc_8c8faa898e03"
+    },
+    {
+      "image": "images/427e72036ed008b8.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7663,
+      "max_missing_component": 1,
+      "scene_id": "sc_1db3e378fbce"
+    },
+    {
+      "image": "images/42e8b04b18c01fe1.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.82,
+      "max_missing_component": 1,
+      "scene_id": "sc_333ff4610011"
+    },
+    {
+      "image": "images/43310c4c399d57fd.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8374,
+      "max_missing_component": 1,
+      "scene_id": "sc_e525f9941726"
+    },
+    {
+      "image": "images/44776d60454d088b.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7493,
+      "max_missing_component": 1,
+      "scene_id": "sc_484e99a062c5"
+    },
+    {
+      "image": "images/468a64e07a1caa3f.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7645,
+      "max_missing_component": 1,
+      "scene_id": "sc_5591891585ec"
+    },
+    {
+      "image": "images/475a1ec2fd135463.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7639,
+      "max_missing_component": 1,
+      "scene_id": "sc_814c3e5f5760"
+    },
+    {
+      "image": "images/4b58d6efd9970bd9.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7933,
+      "max_missing_component": 1,
+      "scene_id": "sc_81e4fb1090dc"
+    },
+    {
+      "image": "images/4b95af83b8e5e4b9.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7703,
+      "max_missing_component": 1,
+      "scene_id": "sc_281f91aaeebd"
+    },
+    {
+      "image": "images/4d0dd66dd71fabb6.png",
+      "issues": [],
+      "labels_checked": 23,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7792,
+      "max_missing_component": 1,
+      "scene_id": "sc_7b1128a4f7d2"
+    },
+    {
+      "image": "images/4e08e69a40401442.png",
+      "issues": [],
+      "labels_checked": 5,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7388,
+      "max_missing_component": 1,
+      "scene_id": "sc_bc3909c07c2e"
+    },
+    {
+      "image": "images/4eb9e12dc2d1088b.png",
+      "issues": [],
+      "labels_checked": 10,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7319,
+      "max_missing_component": 1,
+      "scene_id": "sc_1cdf695a0f72"
+    },
+    {
+      "image": "images/4f4eaaf59b963291.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7975,
+      "max_missing_component": 1,
+      "scene_id": "sc_78f5068b97c6"
+    },
+    {
+      "image": "images/4f8dea28a02490bd.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7574,
+      "max_missing_component": 1,
+      "scene_id": "sc_a71adaf01fbe"
+    },
+    {
+      "image": "images/52467af13893ef6b.png",
+      "issues": [],
+      "labels_checked": 16,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7704,
+      "max_missing_component": 1,
+      "scene_id": "sc_a76485bf0194"
+    },
+    {
+      "image": "images/53cf2d7de1d329bf.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8077,
+      "max_missing_component": 1,
+      "scene_id": "sc_0b006374268b"
+    },
+    {
+      "image": "images/55aac75f92342664.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7493,
+      "max_missing_component": 1,
+      "scene_id": "sc_13e9917cc1a0"
+    },
+    {
+      "image": "images/563fd027d434ae68.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7605,
+      "max_missing_component": 1,
+      "scene_id": "sc_b8a17377d61e"
+    },
+    {
+      "image": "images/56ee27283198d109.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7475,
+      "max_missing_component": 1,
+      "scene_id": "sc_e2fa6f0706b2"
+    },
+    {
+      "image": "images/570c87e004e2ae5e.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7711,
+      "max_missing_component": 1,
+      "scene_id": "sc_a8cb6482a51d"
+    },
+    {
+      "image": "images/576cb7b93b7496d6.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7097,
+      "max_missing_component": 1,
+      "scene_id": "sc_cc6dc1002de8"
+    },
+    {
+      "image": "images/58aa1baab658fea4.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8123,
+      "max_missing_component": 1,
+      "scene_id": "sc_16953e4735de"
+    },
+    {
+      "image": "images/5bf8022f875ca725.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7471,
+      "max_missing_component": 1,
+      "scene_id": "sc_fef6e614bc81"
+    },
+    {
+      "image": "images/5bfe1cd77c3ea846.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7933,
+      "max_missing_component": 1,
+      "scene_id": "sc_ea2c3dbe1bdd"
+    },
+    {
+      "image": "images/5cf0affb5f9c60c8.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7619,
+      "max_missing_component": 1,
+      "scene_id": "sc_74ceb8c4a9e3"
+    },
+    {
+      "image": "images/5d2ef9c397e5e66b.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8617,
+      "max_missing_component": 1,
+      "scene_id": "sc_775022fb89a9"
+    },
+    {
+      "image": "images/5ea1d5eaba13765f.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8077,
+      "max_missing_component": 1,
+      "scene_id": "sc_7d9285b58649"
+    },
+    {
+      "image": "images/5f2500b4850b6409.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.809,
+      "max_missing_component": 1,
+      "scene_id": "sc_c02df62ba609"
+    },
+    {
+      "image": "images/5fb2ff779f6ec318.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7562,
+      "max_missing_component": 1,
+      "scene_id": "sc_783431d82e16"
+    },
+    {
+      "image": "images/5ff6add9cd20e14d.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7473,
+      "max_missing_component": 1,
+      "scene_id": "sc_0d8a5eea6a5b"
+    },
+    {
+      "image": "images/6051fc26f841c7c4.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7412,
+      "max_missing_component": 1,
+      "scene_id": "sc_1bd4fd0ac0c7"
+    },
+    {
+      "image": "images/60c080174e573bc7.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7661,
+      "max_missing_component": 1,
+      "scene_id": "sc_f25239e6e615"
+    },
+    {
+      "image": "images/60d1ea1bbbb3f6f6.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7567,
+      "max_missing_component": 1,
+      "scene_id": "sc_820ace442fa0"
+    },
+    {
+      "image": "images/612800f5ae9c37b9.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7589,
+      "max_missing_component": 1,
+      "scene_id": "sc_cf8e46f4f725"
+    },
+    {
+      "image": "images/623c8c721783d8cd.png",
+      "issues": [],
+      "labels_checked": 24,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7732,
+      "max_missing_component": 1,
+      "scene_id": "sc_5058f0c38377"
+    },
+    {
+      "image": "images/6313d563f40a829e.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7508,
+      "max_missing_component": 1,
+      "scene_id": "sc_2229d5c00bec"
+    },
+    {
+      "image": "images/63f7256d88ee0f4f.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7563,
+      "max_missing_component": 1,
+      "scene_id": "sc_e32a891a8059"
+    },
+    {
+      "image": "images/64de70c6fbceb852.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7652,
+      "max_missing_component": 1,
+      "scene_id": "sc_9edd13ee0943"
+    },
+    {
+      "image": "images/65d25c4854e58053.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7319,
+      "max_missing_component": 1,
+      "scene_id": "sc_9942f3164943"
+    },
+    {
+      "image": "images/6606627488f5089b.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7639,
+      "max_missing_component": 1,
+      "scene_id": "sc_ac562909881c"
+    },
+    {
+      "image": "images/67178066adc10a74.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7793,
+      "max_missing_component": 1,
+      "scene_id": "sc_a2b55a228c83"
+    },
+    {
+      "image": "images/67a25dfcd6c8f642.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.76,
+      "max_missing_component": 1,
+      "scene_id": "sc_76519a507444"
+    },
+    {
+      "image": "images/68b3282d123c41d0.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7569,
+      "max_missing_component": 1,
+      "scene_id": "sc_65d85194592d"
+    },
+    {
+      "image": "images/694232d8ef20ce10.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8513,
+      "max_missing_component": 1,
+      "scene_id": "sc_c2a0c02c8f3a"
+    },
+    {
+      "image": "images/69f9455c81eb12ea.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7711,
+      "max_missing_component": 1,
+      "scene_id": "sc_5cee0bf591e4"
+    },
+    {
+      "image": "images/6c196d4d500e46e8.png",
+      "issues": [],
+      "labels_checked": 16,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8237,
+      "max_missing_component": 1,
+      "scene_id": "sc_b7116abed535"
+    },
+    {
+      "image": "images/6c5ca4682d4d2b36.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7553,
+      "max_missing_component": 1,
+      "scene_id": "sc_ef5e84ff0fa1"
+    },
+    {
+      "image": "images/6ca4b8e1f0b63e8f.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7916,
+      "max_missing_component": 1,
+      "scene_id": "sc_a8088d040c4d"
+    },
+    {
+      "image": "images/6d92aee0827f82d1.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8341,
+      "max_missing_component": 1,
+      "scene_id": "sc_bd629b6785ef"
+    },
+    {
+      "image": "images/6e189e42fbbab223.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8044,
+      "max_missing_component": 1,
+      "scene_id": "sc_ae01b3d3268f"
+    },
+    {
+      "image": "images/6eb8df30e6c43f82.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7484,
+      "max_missing_component": 1,
+      "scene_id": "sc_40a7d09b1596"
+    },
+    {
+      "image": "images/6fbd9f915481ecfb.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7577,
+      "max_missing_component": 1,
+      "scene_id": "sc_dd7d0cf19262"
+    },
+    {
+      "image": "images/6ffc358e2583550f.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7412,
+      "max_missing_component": 1,
+      "scene_id": "sc_6afe0eb64221"
+    },
+    {
+      "image": "images/702d750cc3921d71.png",
+      "issues": [],
+      "labels_checked": 5,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7388,
+      "max_missing_component": 1,
+      "scene_id": "sc_905c06d55375"
+    },
+    {
+      "image": "images/716500c0bfddd63d.png",
+      "issues": [],
+      "labels_checked": 23,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7792,
+      "max_missing_component": 1,
+      "scene_id": "sc_df546f24af16"
+    },
+    {
+      "image": "images/71aee36f6313e876.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7608,
+      "max_missing_component": 1,
+      "scene_id": "sc_062917025097"
+    },
+    {
+      "image": "images/71f41bcb566f0f86.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8321,
+      "max_missing_component": 1,
+      "scene_id": "sc_0e1ae3e6097f"
+    },
+    {
+      "image": "images/755023e234dbd058.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7745,
+      "max_missing_component": 1,
+      "scene_id": "sc_9288bb1e1b8a"
+    },
+    {
+      "image": "images/75f26fbc6e2f5dba.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7477,
+      "max_missing_component": 1,
+      "scene_id": "sc_b42bb61a4250"
+    },
+    {
+      "image": "images/763ecf2a21a38440.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7535,
+      "max_missing_component": 1,
+      "scene_id": "sc_6a3c2de3f3eb"
+    },
+    {
+      "image": "images/7856a607d97f13f8.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8243,
+      "max_missing_component": 1,
+      "scene_id": "sc_ce004374cac2"
+    },
+    {
+      "image": "images/787b1e44b6cf193e.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8193,
+      "max_missing_component": 1,
+      "scene_id": "sc_ad6e14a91c90"
+    },
+    {
+      "image": "images/78959322d35d3d7a.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8617,
+      "max_missing_component": 1,
+      "scene_id": "sc_0b88ee77e40e"
+    },
+    {
+      "image": "images/7ca6179d2667db15.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7157,
+      "max_missing_component": 1,
+      "scene_id": "sc_27ac84037ba2"
+    },
+    {
+      "image": "images/7d3cd0344d0e7e2f.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8374,
+      "max_missing_component": 1,
+      "scene_id": "sc_f73f743a20e4"
+    },
+    {
+      "image": "images/7eb8732510180154.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7537,
+      "max_missing_component": 1,
+      "scene_id": "sc_1639744466f1"
+    },
+    {
+      "image": "images/7ecbde6662343a65.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8307,
+      "max_missing_component": 1,
+      "scene_id": "sc_dd2fb4570792"
+    },
+    {
+      "image": "images/82dfa933ed3d4e2d.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7077,
+      "max_missing_component": 1,
+      "scene_id": "sc_34d08ccff7fd"
+    },
+    {
+      "image": "images/831b72b6a95cc9ba.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8012,
+      "max_missing_component": 1,
+      "scene_id": "sc_a5dc2b989c82"
+    },
+    {
+      "image": "images/837364a1fbfd87c6.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7403,
+      "max_missing_component": 1,
+      "scene_id": "sc_ff74e982c41a"
+    },
+    {
+      "image": "images/839d31e59761f51a.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7418,
+      "max_missing_component": 1,
+      "scene_id": "sc_fafd8a29a3c8"
+    },
+    {
+      "image": "images/83ddaa7ac2137902.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7523,
+      "max_missing_component": 1,
+      "scene_id": "sc_d871ccd12648"
+    },
+    {
+      "image": "images/84358a3d86ba80e7.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7795,
+      "max_missing_component": 1,
+      "scene_id": "sc_e7dda1ab9e45"
+    },
+    {
+      "image": "images/858593dd1e4d37d6.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7332,
+      "max_missing_component": 1,
+      "scene_id": "sc_23cc24e926e4"
+    },
+    {
+      "image": "images/862013a21658575e.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.6944,
+      "max_missing_component": 1,
+      "scene_id": "sc_0ac8a9a5a717"
+    },
+    {
+      "image": "images/8cc1cd083ae59063.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7447,
+      "max_missing_component": 1,
+      "scene_id": "sc_d350a2b242a8"
+    },
+    {
+      "image": "images/8e33d53ddd42c469.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8402,
+      "max_missing_component": 1,
+      "scene_id": "sc_9ef06d262c1b"
+    },
+    {
+      "image": "images/8ef293b727626065.png",
+      "issues": [],
+      "labels_checked": 21,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.857,
+      "max_missing_component": 1,
+      "scene_id": "sc_5beb3a70e6df"
+    },
+    {
+      "image": "images/9041a800d3e56dfc.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.76,
+      "max_missing_component": 1,
+      "scene_id": "sc_667647d85254"
+    },
+    {
+      "image": "images/90f00e55e8f3f9e5.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8557,
+      "max_missing_component": 1,
+      "scene_id": "sc_dfeb0e34f14a"
+    },
+    {
+      "image": "images/931de79ec3a7504d.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7749,
+      "max_missing_component": 1,
+      "scene_id": "sc_06d0f3e03206"
+    },
+    {
+      "image": "images/934ce35ae1a69e0c.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7595,
+      "max_missing_component": 1,
+      "scene_id": "sc_c7a657a2ab2e"
+    },
+    {
+      "image": "images/983de643ed0c067c.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7772,
+      "max_missing_component": 1,
+      "scene_id": "sc_40aa8844a067"
+    },
+    {
+      "image": "images/9ac6fd373b977ee1.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7447,
+      "max_missing_component": 1,
+      "scene_id": "sc_4fd5e1e02fc3"
+    },
+    {
+      "image": "images/9b01ed03eda0ffe2.png",
+      "issues": [],
+      "labels_checked": 18,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7697,
+      "max_missing_component": 1,
+      "scene_id": "sc_8315d02e4281"
+    },
+    {
+      "image": "images/9b1a5b16f87ae436.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7589,
+      "max_missing_component": 1,
+      "scene_id": "sc_d94fe6e09a22"
+    },
+    {
+      "image": "images/9d8015b45f5dbab8.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7535,
+      "max_missing_component": 1,
+      "scene_id": "sc_c0a9221a9f7c"
+    },
+    {
+      "image": "images/9e7b5b1abb20b741.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7475,
+      "max_missing_component": 1,
+      "scene_id": "sc_6210397dcd9f"
+    },
+    {
+      "image": "images/a006af3d98001c02.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7705,
+      "max_missing_component": 1,
+      "scene_id": "sc_13f4709d34a4"
+    },
+    {
+      "image": "images/a0b6695cf0c0955c.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.6773,
+      "max_missing_component": 1,
+      "scene_id": "sc_97090acab159"
+    },
+    {
+      "image": "images/a12c8b94fc78c487.png",
+      "issues": [],
+      "labels_checked": 20,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8307,
+      "max_missing_component": 1,
+      "scene_id": "sc_05516617db27"
+    },
+    {
+      "image": "images/a13bad40f78ef135.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7652,
+      "max_missing_component": 1,
+      "scene_id": "sc_2c19df52cdf6"
+    },
+    {
+      "image": "images/a1ad7d7d76daac28.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7508,
+      "max_missing_component": 1,
+      "scene_id": "sc_741388b33dce"
+    },
+    {
+      "image": "images/a2e490115671b487.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8259,
+      "max_missing_component": 1,
+      "scene_id": "sc_888de9250a8b"
+    },
+    {
+      "image": "images/a5217b72ff7efa8f.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8173,
+      "max_missing_component": 1,
+      "scene_id": "sc_caf7999368ca"
+    },
+    {
+      "image": "images/a5ef4270de089e33.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7484,
+      "max_missing_component": 1,
+      "scene_id": "sc_2ee3901e94fb"
+    },
+    {
+      "image": "images/a6d4080eb4181405.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7645,
+      "max_missing_component": 1,
+      "scene_id": "sc_b7b94596cbf6"
+    },
+    {
+      "image": "images/a932a11c01031f15.png",
+      "issues": [],
+      "labels_checked": 21,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8194,
+      "max_missing_component": 1,
+      "scene_id": "sc_e057f8f6915e"
+    },
+    {
+      "image": "images/a9da176d629d3ea8.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8349,
+      "max_missing_component": 1,
+      "scene_id": "sc_ce063b1e744a"
+    },
+    {
+      "image": "images/aa73b060757ecbf5.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8001,
+      "max_missing_component": 1,
+      "scene_id": "sc_23af065da410"
+    },
+    {
+      "image": "images/ab6b221cfd500f23.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7412,
+      "max_missing_component": 1,
+      "scene_id": "sc_5ac1f5b6bc61"
+    },
+    {
+      "image": "images/ac4144d80a88e865.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7546,
+      "max_missing_component": 1,
+      "scene_id": "sc_533caa9e12c9"
+    },
+    {
+      "image": "images/acc49f07e5ef2bdf.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7341,
+      "max_missing_component": 1,
+      "scene_id": "sc_1f97c53cf79d"
+    },
+    {
+      "image": "images/ace2b740d70b53fb.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7085,
+      "max_missing_component": 1,
+      "scene_id": "sc_5cc066737831"
+    },
+    {
+      "image": "images/ad24700c9cb941db.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7358,
+      "max_missing_component": 1,
+      "scene_id": "sc_3dbfdf0814f9"
+    },
+    {
+      "image": "images/adae420ddfd7cd16.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7332,
+      "max_missing_component": 1,
+      "scene_id": "sc_0bba026aa68e"
+    },
+    {
+      "image": "images/adbfc53742d8756f.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7487,
+      "max_missing_component": 1,
+      "scene_id": "sc_9e2c504d9e23"
+    },
+    {
+      "image": "images/af5b90958bcf3895.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7341,
+      "max_missing_component": 1,
+      "scene_id": "sc_3b4ae72d1082"
+    },
+    {
+      "image": "images/b538bfcd3a87d2ab.png",
+      "issues": [],
+      "labels_checked": 23,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7782,
+      "max_missing_component": 1,
+      "scene_id": "sc_f5158ea1b02f"
+    },
+    {
+      "image": "images/b53f0fb4b8e6d535.png",
+      "issues": [],
+      "labels_checked": 21,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8194,
+      "max_missing_component": 1,
+      "scene_id": "sc_6cdaeddc34ca"
+    },
+    {
+      "image": "images/b700aebf0e6fd8bb.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7448,
+      "max_missing_component": 1,
+      "scene_id": "sc_e7872cefafbe"
+    },
+    {
+      "image": "images/b8ee8f86c232e78a.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.849,
+      "max_missing_component": 1,
+      "scene_id": "sc_8eef585b2a4b"
+    },
+    {
+      "image": "images/ba88719b96accf26.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7663,
+      "max_missing_component": 1,
+      "scene_id": "sc_c1bc78187d38"
+    },
+    {
+      "image": "images/ba9bbd430bf85e0e.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7202,
+      "max_missing_component": 1,
+      "scene_id": "sc_62968b203c9f"
+    },
+    {
+      "image": "images/bae48581363e9afe.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7619,
+      "max_missing_component": 1,
+      "scene_id": "sc_736a3be16691"
+    },
+    {
+      "image": "images/bc23822674c331ef.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7567,
+      "max_missing_component": 1,
+      "scene_id": "sc_3bea5e59e950"
+    },
+    {
+      "image": "images/bde33217c0db8c7a.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8541,
+      "max_missing_component": 1,
+      "scene_id": "sc_51b5af048cf4"
+    },
+    {
+      "image": "images/be3abb820bd6dedc.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7955,
+      "max_missing_component": 1,
+      "scene_id": "sc_9da2f82d5d37"
+    },
+    {
+      "image": "images/be8fabcf3f75fc0e.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7077,
+      "max_missing_component": 1,
+      "scene_id": "sc_c571c9388fc5"
+    },
+    {
+      "image": "images/beae4c9da0a6cfde.png",
+      "issues": [],
+      "labels_checked": 21,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8095,
+      "max_missing_component": 1,
+      "scene_id": "sc_03d3297c69e9"
+    },
+    {
+      "image": "images/bebe25cddceadfb7.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7536,
+      "max_missing_component": 1,
+      "scene_id": "sc_b94193c822b6"
+    },
+    {
+      "image": "images/bf625eda2ec5484e.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7486,
+      "max_missing_component": 1,
+      "scene_id": "sc_eaea10ca12f8"
+    },
+    {
+      "image": "images/c05a7e7ab1a1156b.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8437,
+      "max_missing_component": 1,
+      "scene_id": "sc_8efd26fdce58"
+    },
+    {
+      "image": "images/c08290b79a890d93.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7745,
+      "max_missing_component": 1,
+      "scene_id": "sc_bd437d409726"
+    },
+    {
+      "image": "images/c1561c7d649fbfc2.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7759,
+      "max_missing_component": 1,
+      "scene_id": "sc_0bdde784d44d"
+    },
+    {
+      "image": "images/c1b65b883853d56c.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7634,
+      "max_missing_component": 1,
+      "scene_id": "sc_a84099038708"
+    },
+    {
+      "image": "images/c465082acd3ee5a6.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7552,
+      "max_missing_component": 1,
+      "scene_id": "sc_a176b912349c"
+    },
+    {
+      "image": "images/c5ffbb826ec1f3d8.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7686,
+      "max_missing_component": 1,
+      "scene_id": "sc_775c2660aef3"
+    },
+    {
+      "image": "images/c62d4aef4d1422ae.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7157,
+      "max_missing_component": 1,
+      "scene_id": "sc_c2b385b0d337"
+    },
+    {
+      "image": "images/c86747d5e0122245.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7629,
+      "max_missing_component": 1,
+      "scene_id": "sc_bd1018b67769"
+    },
+    {
+      "image": "images/c87fdb8c5944e85c.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.722,
+      "max_missing_component": 1,
+      "scene_id": "sc_eee116195769"
+    },
+    {
+      "image": "images/c905721afc604099.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8476,
+      "max_missing_component": 1,
+      "scene_id": "sc_e4abdab7ddf9"
+    },
+    {
+      "image": "images/c975e844bf9c9f8f.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7705,
+      "max_missing_component": 1,
+      "scene_id": "sc_d4a7ff513126"
+    },
+    {
+      "image": "images/c9f5eceae362f2f8.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7661,
+      "max_missing_component": 1,
+      "scene_id": "sc_54f722fd2091"
+    },
+    {
+      "image": "images/cd1f76c0b377a220.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7975,
+      "max_missing_component": 1,
+      "scene_id": "sc_30d29bc20184"
+    },
+    {
+      "image": "images/cd93a70a8e96afa1.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7085,
+      "max_missing_component": 1,
+      "scene_id": "sc_9a2e32c9ba0c"
+    },
+    {
+      "image": "images/d0b57b0d047d7022.png",
+      "issues": [],
+      "labels_checked": 24,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7732,
+      "max_missing_component": 1,
+      "scene_id": "sc_9ed060dff66a"
+    },
+    {
+      "image": "images/d2ac88370e171dc7.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7554,
+      "max_missing_component": 1,
+      "scene_id": "sc_3d9e6542d7ed"
+    },
+    {
+      "image": "images/d3453fc3be872007.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7448,
+      "max_missing_component": 1,
+      "scene_id": "sc_230f11807471"
+    },
+    {
+      "image": "images/d3ae45f1561a0e36.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8279,
+      "max_missing_component": 1,
+      "scene_id": "sc_094f7fd8f2bc"
+    },
+    {
+      "image": "images/d4ee9e21db814ebe.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7633,
+      "max_missing_component": 1,
+      "scene_id": "sc_9aed9a8522b0"
+    },
+    {
+      "image": "images/d56f124066d801fa.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7629,
+      "max_missing_component": 1,
+      "scene_id": "sc_1ad60e2514eb"
+    },
+    {
+      "image": "images/d626b9a0548df5bc.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7633,
+      "max_missing_component": 1,
+      "scene_id": "sc_b4606f61387a"
+    },
+    {
+      "image": "images/d6ae0ec8ac6065e8.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8193,
+      "max_missing_component": 1,
+      "scene_id": "sc_c2e4d36b8f0e"
+    },
+    {
+      "image": "images/d736e9baddcb960a.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7097,
+      "max_missing_component": 1,
+      "scene_id": "sc_8fced851335d"
+    },
+    {
+      "image": "images/d7bb896126a04c67.png",
+      "issues": [],
+      "labels_checked": 10,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7319,
+      "max_missing_component": 1,
+      "scene_id": "sc_4352a0472161"
+    },
+    {
+      "image": "images/d9568af9fc2dc381.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7683,
+      "max_missing_component": 1,
+      "scene_id": "sc_9e271a75cf9f"
+    },
+    {
+      "image": "images/da0dd2fd87d06377.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8321,
+      "max_missing_component": 1,
+      "scene_id": "sc_bebae70fe558"
+    },
+    {
+      "image": "images/dadd6e89fcf51bce.png",
+      "issues": [],
+      "labels_checked": 23,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7782,
+      "max_missing_component": 1,
+      "scene_id": "sc_0f23c60d48d5"
+    },
+    {
+      "image": "images/dbbea0788a72ccef.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7951,
+      "max_missing_component": 1,
+      "scene_id": "sc_48225d2cb380"
+    },
+    {
+      "image": "images/dbd7e3fbaab58a4b.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7477,
+      "max_missing_component": 1,
+      "scene_id": "sc_1256622e7e95"
+    },
+    {
+      "image": "images/dbe73b1d1188cdd3.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7711,
+      "max_missing_component": 1,
+      "scene_id": "sc_1e84f4333170"
+    },
+    {
+      "image": "images/dd6adf9d0f5cd905.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8427,
+      "max_missing_component": 1,
+      "scene_id": "sc_bcf63036b6e0"
+    },
+    {
+      "image": "images/dd77ca0a06d9d0d5.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7447,
+      "max_missing_component": 1,
+      "scene_id": "sc_63f58dd31eb7"
+    },
+    {
+      "image": "images/de4c3225ba1cb22f.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7541,
+      "max_missing_component": 1,
+      "scene_id": "sc_ae56c712a65b"
+    },
+    {
+      "image": "images/df9d1164be4563ab.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8173,
+      "max_missing_component": 1,
+      "scene_id": "sc_c5dc1676369f"
+    },
+    {
+      "image": "images/dfe27c3911d223b0.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7182,
+      "max_missing_component": 1,
+      "scene_id": "sc_cda81fbeb74e"
+    },
+    {
+      "image": "images/e05c128bf388e69b.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7345,
+      "max_missing_component": 1,
+      "scene_id": "sc_e222f9dd5bdd"
+    },
+    {
+      "image": "images/e298733871561b14.png",
+      "issues": [],
+      "labels_checked": 22,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7963,
+      "max_missing_component": 1,
+      "scene_id": "sc_07931fe03aa5"
+    },
+    {
+      "image": "images/e36e34a236edd185.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8173,
+      "max_missing_component": 1,
+      "scene_id": "sc_0d40e4bbe0f1"
+    },
+    {
+      "image": "images/e37568cbf1066676.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.817,
+      "max_missing_component": 1,
+      "scene_id": "sc_2e22ee6b4304"
+    },
+    {
+      "image": "images/e42765a6eca22e3b.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7312,
+      "max_missing_component": 1,
+      "scene_id": "sc_ee9ccccc992f"
+    },
+    {
+      "image": "images/e432e67df4712c09.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.82,
+      "max_missing_component": 1,
+      "scene_id": "sc_ae3568571eee"
+    },
+    {
+      "image": "images/e4754e643a1970af.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7416,
+      "max_missing_component": 1,
+      "scene_id": "sc_2459351d9edb"
+    },
+    {
+      "image": "images/e4c48bca63ec07cf.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7752,
+      "max_missing_component": 1,
+      "scene_id": "sc_85da95bbdc9c"
+    },
+    {
+      "image": "images/e6bacd7f5b122d89.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.734,
+      "max_missing_component": 1,
+      "scene_id": "sc_fcdd885858f1"
+    },
+    {
+      "image": "images/e7364be550672f11.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7473,
+      "max_missing_component": 1,
+      "scene_id": "sc_59d162525f29"
+    },
+    {
+      "image": "images/e7e46af99e3ecc8f.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7612,
+      "max_missing_component": 1,
+      "scene_id": "sc_0c114fb5ba8f"
+    },
+    {
+      "image": "images/e8af2b81d20a6589.png",
+      "issues": [],
+      "labels_checked": 14,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7589,
+      "max_missing_component": 1,
+      "scene_id": "sc_09290574862b"
+    },
+    {
+      "image": "images/e935b5140a2455fb.png",
+      "issues": [],
+      "labels_checked": 18,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.823,
+      "max_missing_component": 1,
+      "scene_id": "sc_fea9ae41818a"
+    },
+    {
+      "image": "images/ea076f7bbd23062b.png",
+      "issues": [],
+      "labels_checked": 16,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7641,
+      "max_missing_component": 1,
+      "scene_id": "sc_7f680dd91fc0"
+    },
+    {
+      "image": "images/ebc340e7df0eafe1.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.76,
+      "max_missing_component": 1,
+      "scene_id": "sc_0c50dfd01a19"
+    },
+    {
+      "image": "images/ec9d7e9f47db8d35.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8225,
+      "max_missing_component": 1,
+      "scene_id": "sc_3a4e480c77ee"
+    },
+    {
+      "image": "images/ecd484a951265f80.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7536,
+      "max_missing_component": 1,
+      "scene_id": "sc_eeb9a49f9f56"
+    },
+    {
+      "image": "images/f27e152f3d2851ce.png",
+      "issues": [],
+      "labels_checked": 13,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8308,
+      "max_missing_component": 1,
+      "scene_id": "sc_0b64797d06bf"
+    },
+    {
+      "image": "images/f29dffbedc4450ab.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.6731,
+      "max_missing_component": 1,
+      "scene_id": "sc_1247df671e22"
+    },
+    {
+      "image": "images/f45b55b0ede0a671.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7749,
+      "max_missing_component": 1,
+      "scene_id": "sc_a533c76de7df"
+    },
+    {
+      "image": "images/f512f3c62a2c6d6b.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7514,
+      "max_missing_component": 1,
+      "scene_id": "sc_2305d1caf7ec"
+    },
+    {
+      "image": "images/f64e453360f2cf5c.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7636,
+      "max_missing_component": 1,
+      "scene_id": "sc_11e0f7cb5fb4"
+    },
+    {
+      "image": "images/f660d0cc2b5950aa.png",
+      "issues": [],
+      "labels_checked": 20,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8307,
+      "max_missing_component": 1,
+      "scene_id": "sc_96fb67fac9ca"
+    },
+    {
+      "image": "images/f76b83fe5916fc55.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7787,
+      "max_missing_component": 1,
+      "scene_id": "sc_108e893fabb6"
+    },
+    {
+      "image": "images/f98bf2261a1c7b59.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7752,
+      "max_missing_component": 1,
+      "scene_id": "sc_3c21343115af"
+    },
+    {
+      "image": "images/f9aec699ad3c4478.png",
+      "issues": [],
+      "labels_checked": 15,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7933,
+      "max_missing_component": 1,
+      "scene_id": "sc_529245a85249"
+    },
+    {
+      "image": "images/fa37c4f1f00d7643.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7703,
+      "max_missing_component": 1,
+      "scene_id": "sc_38a0a8b9e242"
+    },
+    {
+      "image": "images/fb2e828e8285fe39.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7787,
+      "max_missing_component": 1,
+      "scene_id": "sc_dbe918fceca9"
+    },
+    {
+      "image": "images/fbb634db9ddb522e.png",
+      "issues": [],
+      "labels_checked": 6,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.746,
+      "max_missing_component": 1,
+      "scene_id": "sc_d88b28f27a63"
+    },
+    {
+      "image": "images/fe1602f3b823ea6b.png",
+      "issues": [],
+      "labels_checked": 17,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.8307,
+      "max_missing_component": 1,
+      "scene_id": "sc_e42476f11248"
+    },
+    {
+      "image": "images/fe3e54c2a0267f83.png",
+      "issues": [],
+      "labels_checked": 11,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7546,
+      "max_missing_component": 1,
+      "scene_id": "sc_92d41a71e706"
+    },
+    {
+      "image": "images/ff0ac4cf778eefe7.png",
+      "issues": [],
+      "labels_checked": 12,
+      "max_extra_component": 0,
+      "max_label_ratio": 0.7636,
+      "max_missing_component": 1,
+      "scene_id": "sc_e251ae14283b"
+    }
+  ],
+  "issues": [],
+  "method": {
+    "faint_luminance": 0.65,
+    "ink_luminance": 0.35,
+    "label_blur_px": 3,
+    "label_flag_if_ratio_at_least": 1.0,
+    "label_shift_px": [
+      2,
+      1
+    ],
+    "label_strip_px": 8,
+    "min_component_px": 4,
+    "radius_px": 1,
+    "reference_renderer": "resvg (resvg-py 0.5.0), fonts: assets/fonts only"
+  },
+  "summary": {
+    "images_checked": 240,
+    "images_flagged": 0,
+    "labels_checked": 2904,
+    "largest_extra_component_px": 0,
+    "largest_label_distance_ratio": 0.8617,
+    "largest_missing_component_px": 1,
+    "n_issues": 0,
+    "ok": true
+  }
+}

@@ -1,0 +1,58 @@
+# VisuForge Directional Shortcut Challenge v1 (supplementary; methodology 11b.3 item 5; ADR-010;
+# docs/challenge-direction.md). Separately versioned and hashed; never pooled with the frozen benchmark.
+# Every band is "orientation/fan/shape": orientation E (left to right), W (right to left, mirrored), S (top to
+# bottom), N (bottom to top; S and N are rotated, labels upright); fan out = one source branching, in = several
+# sources merging (same graph, every pipe reversed); shape tree2 | tree3 (horizontal only) | chain.
+# Each dual plan puts two independent subsystems with opposite flow directions side by side.
+[dataset]
+name = "visuforge-challenge-direction-v1"
+split = "challenge"
+master_seed = 20261204
+
+[challenge]
+version = "1"
+max_crossings = 0
+max_attempts = 40
+# 4 main scenes: every band type (E/W/S/N x out/in) exactly once
+main_plans = [
+  "E/out/tree2 | W/in/tree2",
+  "W/out/chain | E/in/tree3",
+  "S/out/tree2 | N/in/chain",
+  "N/out/tree2 | S/in/tree2",
+]
+
+# reverse_pipe sensitivity pairs: one arrowhead on a flowing route is reversed (in band `band`)
+[[challenge.sensitivity]]
+plan = "E/in/tree2 | W/out/tree2"
+band = 0
+[[challenge.sensitivity]]
+plan = "E/out/chain | W/in/tree3"
+band = 1
+[[challenge.sensitivity]]
+plan = "S/in/tree2 | N/out/tree2"
+band = 0
+[[challenge.sensitivity]]
+plan = "S/out/chain | N/in/tree2"
+band = 1
+
+# reorient invariance pairs: identical graph, labels and states; every band mirrored (E<->W, S<->N) or rotated
+[[challenge.invariance]]
+plan = "E/out/tree2 | W/in/chain"
+variant_plan = "W/out/tree2 | E/in/chain"
+band = 0
+answer = "yes"
+[[challenge.invariance]]
+plan = "S/in/tree2 | N/out/tree2"
+variant_plan = "N/in/tree2 | S/out/tree2"
+band = 1
+answer = "no"
+[[challenge.invariance]]
+plan = "E/in/tree2 | W/out/chain"
+variant_plan = "S/in/tree2 | N/out/chain"
+band = 1
+answer = "yes"
+[[challenge.invariance]]
+plan = "W/out/tree2 | E/in/tree2"
+variant_plan = "N/out/tree2 | S/in/tree2"
+band = 0
+answer = "no"

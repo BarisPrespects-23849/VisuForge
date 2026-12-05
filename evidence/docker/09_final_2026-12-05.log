@@ -1,0 +1,20 @@
+# 2026-12-05 final: image built from git archive HEAD (ae4da15) on Docker engine 29.6.1
+# git archive HEAD (ae4da15), 2026-12-05T06:55:57Z
+$ docker build -t visuforge:final <archive>
+#16 DONE 1.4s
+
+$ docker run --rm --network none visuforge:final test
+SKIPPED [1] tests/unit/test_shortcuts.py:135: outputs/benchmark not present
+SKIPPED [1] tests/unit/test_shortcuts.py:150: outputs/benchmark not present
+SKIPPED [1] tests/unit/test_supplementary_11b3.py:132: mock rehearsal run not present
+274 passed, 19 skipped in 195.98s (0:03:15)
+$ docker run --rm --network none -v <tmp>:/app/outputs visuforge:final demo
+[2/5] validate (re-derived from files)
+      ok=True checks=648
+[3/5] fault-injection matrix
+      detected 21/21 injected faults
+[4/5] MOCK evaluation (infrastructure test only; NOT model performance)
+[5/5] report (+ Directional Shortcut Challenge and shortcut baselines, exploratory)
+      challenge: 40 tasks, gate PASS
+done -> open outputs/demo/report/index.html
+demo exit: 0

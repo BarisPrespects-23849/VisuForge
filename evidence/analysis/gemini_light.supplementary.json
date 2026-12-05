@@ -1,0 +1,461 @@
+{
+  "H2_singles_only": {
+    "ci95": [
+      0.16044783771225332,
+      0.36963408641642514
+    ],
+    "estimate": 0.2652431967009972,
+    "families_dropped": [],
+    "families_used": [
+      "count",
+      "flow",
+      "isolation",
+      "reach_set",
+      "route_gates"
+    ],
+    "n_terminal_by_band": {
+      "high": 72,
+      "low": 71
+    },
+    "p": 0.0,
+    "role": "exploratory (sensitivity analysis; H2 minimum sample does not apply)"
+  },
+  "H3": {
+    "both_ok_only": {
+      "b": 10,
+      "c": 2,
+      "delta3": 0.21621621621621623,
+      "delta3_ci95_newcombe_paired": [
+        0.03210773203351752,
+        0.38563551382616623
+      ],
+      "mcnemar_exact_p": 0.03857421875,
+      "n_groups": 37
+    },
+    "delta3": 0.21621621621621623,
+    "delta3_ci95_newcombe_paired": [
+      0.03210773203351752,
+      0.38563551382616623
+    ],
+    "n_groups": 37
+  },
+  "H4": {
+    "I_sens_ci95": [
+      0.2856949053488255,
+      0.5263394650795924
+    ],
+    "delta4": 0.2666666666666666,
+    "delta4_ci95_newcombe": [
+      0.04768091340504341,
+      0.44820082563161545
+    ],
+    "insensitivity_rate_I_sens": 0.4
+  },
+  "completeness": {
+    "H2_band_rows_non_terminal": 0,
+    "H3_matched_rows_non_terminal": 0,
+    "H4_pair_rows_non_terminal": 0,
+    "complete": true,
+    "image_non_terminal": 0,
+    "image_rows": 440,
+    "text_non_terminal": 0,
+    "text_rows": 100
+  },
+  "exploratory_11b3": {
+    "H3_non_ignore_direction": {
+      "construct_note": "ignore_direction groups are excluded because a west-to-east layout-prior reader answers all 22 of their members correctly (audit C1); they test bidirectional reading, not arrow reading.",
+      "excluded_operator": "ignore_direction",
+      "per_operator": {
+        "crossing_as_junction": {
+          "b_control_right_trap_wrong": 6,
+          "c_trap_right_control_wrong": 0,
+          "delta3": 0.6666666666666666,
+          "delta3_ci95_newcombe_paired": [
+            0.23409084304623567,
+            0.879416181613089
+          ],
+          "mcnemar_exact_p_raw": 0.03125,
+          "n_groups": 9
+        },
+        "ignore_direction": {
+          "b_control_right_trap_wrong": 2,
+          "c_trap_right_control_wrong": 2,
+          "delta3": 0.0,
+          "delta3_ci95_newcombe_paired": [
+            -0.3482112648511483,
+            0.3482112648511483
+          ],
+          "mcnemar_exact_p_raw": 1.0,
+          "n_groups": 11
+        },
+        "ignore_state": {
+          "b_control_right_trap_wrong": 2,
+          "c_trap_right_control_wrong": 0,
+          "delta3": 0.11764705882352941,
+          "delta3_ci95_newcombe_paired": [
+            -0.08522893164734907,
+            0.3433635059488588
+          ],
+          "mcnemar_exact_p_raw": 0.5,
+          "n_groups": 17
+        }
+      },
+      "pooled_without_ignore_direction": {
+        "b_control_right_trap_wrong": 8,
+        "c_trap_right_control_wrong": 0,
+        "delta3": 0.3076923076923077,
+        "delta3_ci95_newcombe_paired": [
+          0.10527155266458044,
+          0.4875227166772703
+        ],
+        "mcnemar_exact_p_raw": 0.0078125,
+        "n_groups": 26
+      },
+      "role": "EXPLORATORY/SUPPLEMENTARY (methodology 11b.3, added after the 2026-12-04 adversarial audit): not confirmatory; no Holm adjustment, no minimum-sample check, no verdict. Confirmatory verdicts come only from the frozen `visuforge eval hypotheses` output."
+    },
+    "H4_no_pair_specific_reference": {
+      "computed": true,
+      "member_accuracy_by_kind_family": {
+        "invariance/flow": 0.875,
+        "invariance/isolation": 0.7,
+        "invariance/reach_set": 0.8636363636363636,
+        "sensitivity/flow": 0.8478260869565217,
+        "sensitivity/isolation": 0.47058823529411764,
+        "sensitivity/reach_set": 0.625
+      },
+      "method": "4000 replicates, numpy default_rng(0) per q; Fisher p from the frozen hypotheses.fisher_exact_two_sided; 0.0125 = strictest Holm step with 4 tests",
+      "n_invariance_both_ok": 30,
+      "n_sensitivity_both_ok": 60,
+      "observed_delta4_frozen": 0.2666666666666666,
+      "q_hat": 0.7619047619047619,
+      "q_hat_n_pairs": 21,
+      "role": "EXPLORATORY/SUPPLEMENTARY (methodology 11b.3, added after the 2026-12-04 adversarial audit): not confirmatory; no Holm adjustment, no minimum-sample check, no verdict. Confirmatory verdicts come only from the frozen `visuforge eval hypotheses` output. Post-hoc reference distribution, not a test.",
+      "simulated_reference": {
+        "q=0": {
+          "P_fisher_p_lt_0.0125_and_positive": 0.99725,
+          "P_fisher_p_lt_0.05_and_positive": 0.99975,
+          "delta4_null_2.5_97.5": [
+            0.34958333333333347,
+            0.7
+          ],
+          "mean_delta4_null": 0.5200416666666665,
+          "observed_minus_mean_null": -0.2533749999999999,
+          "share_null_ge_observed": 0.99625
+        },
+        "q=0.3": {
+          "P_fisher_p_lt_0.0125_and_positive": 0.94625,
+          "P_fisher_p_lt_0.05_and_positive": 0.98575,
+          "delta4_null_2.5_97.5": [
+            0.23333333333333336,
+            0.6166666666666667
+          ],
+          "mean_delta4_null": 0.43138333333333334,
+          "observed_minus_mean_null": -0.16471666666666673,
+          "share_null_ge_observed": 0.96175
+        },
+        "q=0.761905": {
+          "P_fisher_p_lt_0.0125_and_positive": 0.51125,
+          "P_fisher_p_lt_0.05_and_positive": 0.73875,
+          "delta4_null_2.5_97.5": [
+            0.08333333333333337,
+            0.49999999999999994
+          ],
+          "mean_delta4_null": 0.2933125,
+          "observed_minus_mean_null": -0.02664583333333337,
+          "share_null_ge_observed": 0.6285
+        }
+      }
+    },
+    "count_ref_plus_one": {
+      "interpretation": "answers equal to reference + 1 are CONSISTENT WITH a legend-inclusive reading (the legend draws one exemplar of each counted class); they are not described as recognition failures and are not rescored in any confirmatory number. reference - 1 is shown for symmetry.",
+      "per_target": {
+        "closed_valves": {
+          "class_in_legend_tasks": 8,
+          "n": 8,
+          "share_of_wrong_ok_eq_ref_plus_1": 0.0,
+          "wrong": 1,
+          "wrong_eq_ref_minus_1": 1,
+          "wrong_eq_ref_plus_1": 0,
+          "wrong_ok_parsed": 1
+        },
+        "junctions": {
+          "class_in_legend_tasks": 6,
+          "n": 6,
+          "share_of_wrong_ok_eq_ref_plus_1": 0.5,
+          "wrong": 2,
+          "wrong_eq_ref_minus_1": 0,
+          "wrong_eq_ref_plus_1": 1,
+          "wrong_ok_parsed": 2
+        },
+        "open_valves": {
+          "class_in_legend_tasks": 9,
+          "n": 9,
+          "share_of_wrong_ok_eq_ref_plus_1": 0.3333333333333333,
+          "wrong": 3,
+          "wrong_eq_ref_minus_1": 1,
+          "wrong_eq_ref_plus_1": 1,
+          "wrong_ok_parsed": 3
+        },
+        "running_pumps": {
+          "class_in_legend_tasks": 3,
+          "n": 3,
+          "share_of_wrong_ok_eq_ref_plus_1": null,
+          "wrong": 0,
+          "wrong_eq_ref_minus_1": 0,
+          "wrong_eq_ref_plus_1": 0,
+          "wrong_ok_parsed": 0
+        },
+        "stopped_pumps": {
+          "class_in_legend_tasks": 5,
+          "n": 5,
+          "share_of_wrong_ok_eq_ref_plus_1": null,
+          "wrong": 0,
+          "wrong_eq_ref_minus_1": 0,
+          "wrong_eq_ref_plus_1": 0,
+          "wrong_ok_parsed": 0
+        },
+        "tanks": {
+          "class_in_legend_tasks": 5,
+          "n": 5,
+          "share_of_wrong_ok_eq_ref_plus_1": null,
+          "wrong": 0,
+          "wrong_eq_ref_minus_1": 0,
+          "wrong_eq_ref_plus_1": 0,
+          "wrong_ok_parsed": 0
+        }
+      },
+      "role": "EXPLORATORY/SUPPLEMENTARY (methodology 11b.3, added after the 2026-12-04 adversarial audit): not confirmatory; no Holm adjustment, no minimum-sample check, no verdict. Confirmatory verdicts come only from the frozen `visuforge eval hypotheses` output.",
+      "total": {
+        "n": 36,
+        "wrong": 6,
+        "wrong_eq_ref_minus_1": 2,
+        "wrong_eq_ref_plus_1": 2,
+        "wrong_ok_parsed": 6
+      }
+    },
+    "label": "EXPLORATORY/SUPPLEMENTARY (methodology 11b.3, added after the 2026-12-04 adversarial audit): not confirmatory; no Holm adjustment, no minimum-sample check, no verdict. Confirmatory verdicts come only from the frozen `visuforge eval hypotheses` output.",
+    "mock": false,
+    "plant_cluster_bootstrap": {
+      "method": "cluster bootstrap over plants, 10000 resamples, numpy default_rng(0), percentile 2.5/97.5; strict scoring (non-ok rows wrong); a resample with no row in a stratum is skipped for that stratum",
+      "n_plants_total": 150,
+      "n_tasks_total": 440,
+      "prose": "440 tasks on 150 plants (not 440 independent observations)",
+      "role": "EXPLORATORY/SUPPLEMENTARY (methodology 11b.3, added after the 2026-12-04 adversarial audit): not confirmatory; no Holm adjustment, no minimum-sample check, no verdict. Confirmatory verdicts come only from the frozen `visuforge eval hypotheses` output.",
+      "strata": {
+        "all": {
+          "accuracy": 0.7613636363636364,
+          "ci95_plant_bootstrap": [
+            0.7149425287356321,
+            0.8051044083526682
+          ],
+          "ci95_wilson_naive": [
+            0.7193820064605713,
+            0.798821048772529
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 150,
+          "n_tasks": 440
+        },
+        "family/bottleneck": {
+          "accuracy": 0.75,
+          "ci95_plant_bootstrap": [
+            0.0,
+            1.0
+          ],
+          "ci95_wilson_naive": [
+            0.30064184258240184,
+            0.9544127391902995
+          ],
+          "n_boot_valid": 9818,
+          "n_plants": 4,
+          "n_tasks": 4
+        },
+        "family/count": {
+          "accuracy": 0.8333333333333334,
+          "ci95_plant_bootstrap": [
+            0.7037037037037037,
+            0.9459459459459459
+          ],
+          "ci95_wilson_naive": [
+            0.6810920568872054,
+            0.9212955240498188
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 36,
+          "n_tasks": 36
+        },
+        "family/flow": {
+          "accuracy": 0.8373983739837398,
+          "ci95_plant_bootstrap": [
+            0.7734375,
+            0.8983050847457628
+          ],
+          "ci95_wilson_naive": [
+            0.7621557896073968,
+            0.8922043917693455
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 75,
+          "n_tasks": 123
+        },
+        "family/isolation": {
+          "accuracy": 0.6929133858267716,
+          "ci95_plant_bootstrap": [
+            0.6142829021372329,
+            0.7669172932330827
+          ],
+          "ci95_wilson_naive": [
+            0.6080071380164639,
+            0.7664918964764936
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 70,
+          "n_tasks": 127
+        },
+        "family/reach_set": {
+          "accuracy": 0.71875,
+          "ci95_plant_bootstrap": [
+            0.6330935251798561,
+            0.8032786885245902
+          ],
+          "ci95_wilson_naive": [
+            0.6353658087171574,
+            0.7893867729131827
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 83,
+          "n_tasks": 128
+        },
+        "family/route_gates": {
+          "accuracy": 0.8636363636363636,
+          "ci95_plant_bootstrap": [
+            0.7,
+            1.0
+          ],
+          "ci95_wilson_naive": [
+            0.6666501283342828,
+            0.9525099628594474
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 22,
+          "n_tasks": 22
+        },
+        "level/1": {
+          "accuracy": 0.9767441860465116,
+          "ci95_plant_bootstrap": [
+            0.925,
+            1.0
+          ],
+          "ci95_wilson_naive": [
+            0.8794100655939282,
+            0.9958829127256662
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 12,
+          "n_tasks": 43
+        },
+        "level/2": {
+          "accuracy": 0.918918918918919,
+          "ci95_plant_bootstrap": [
+            0.8636363636363636,
+            0.965118806875632
+          ],
+          "ci95_wilson_naive": [
+            0.8530540770306423,
+            0.9567579974154345
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 44,
+          "n_tasks": 111
+        },
+        "level/3": {
+          "accuracy": 0.7207207207207207,
+          "ci95_plant_bootstrap": [
+            0.6111111111111112,
+            0.8155403679100663
+          ],
+          "ci95_wilson_naive": [
+            0.630951748750832,
+            0.7957234302583911
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 40,
+          "n_tasks": 111
+        },
+        "level/4": {
+          "accuracy": 0.6881720430107527,
+          "ci95_plant_bootstrap": [
+            0.5945945945945946,
+            0.7747747747747747
+          ],
+          "ci95_wilson_naive": [
+            0.5881441485195871,
+            0.7732713074867492
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 32,
+          "n_tasks": 93
+        },
+        "level/5": {
+          "accuracy": 0.573170731707317,
+          "ci95_plant_bootstrap": [
+            0.4714285714285714,
+            0.6621621621621622
+          ],
+          "ci95_wilson_naive": [
+            0.46521208028574057,
+            0.6745805113693667
+          ],
+          "n_boot_valid": 10000,
+          "n_plants": 22,
+          "n_tasks": 82
+        }
+      },
+      "unit": "plant = generation seed of the scene (a pair's two scenes share one plant)"
+    }
+  },
+  "mock": false,
+  "runs": {
+    "image": [
+      "outputs/runs/test/gemini_light/step1_image_tierA_matched",
+      "outputs/runs/test/gemini_light/step2_image_tierA_pairs",
+      "outputs/runs/test/gemini_light/step4_image_textB",
+      "outputs/runs/test/gemini_light/step5_image_levels"
+    ],
+    "text_only": "outputs/runs/test/gemini_light/step3_text_only_textB"
+  },
+  "status": "supplementary, NOT confirmatory (methodology addendum v2.2)",
+  "terminal_rows_only": {
+    "hypotheses": {
+      "H1": {
+        "ci95": [
+          0.20191885964912282,
+          0.4631768855127508
+        ],
+        "estimate": 0.33,
+        "p": 1.0709118214435875e-06
+      },
+      "H2": {
+        "ci95": [
+          0.21497066978662593,
+          0.36879212823698515
+        ],
+        "estimate": 0.29219147588625316,
+        "p": 0.0
+      },
+      "H3": {
+        "ci95": null,
+        "estimate": 0.21621621621621623,
+        "p": 0.03857421875
+      },
+      "H4": {
+        "ci95": null,
+        "estimate": 0.2666666666666666,
+        "p": 0.024916000379367847
+      }
+    },
+    "removed_image_rows": 0,
+    "removed_text_rows": 0,
+    "role": "supplementary; no verdicts, no Holm, no minimum-sample checks"
+  }
+}

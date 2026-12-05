@@ -1,0 +1,53 @@
+# Example evaluation config. Copy to configs/eval.local.toml (or similar) and fill in the placeholders.
+# Model identifiers and prices are NEVER defaulted by the code: they come only from this file.
+# API keys come from environment variables (api_key_env); never put keys in this file.
+# Usage:
+#   uv run python -m visuforge.evaluate.cli estimate --dataset outputs/sample --config configs/eval.example.toml
+#   uv run python -m visuforge.evaluate.cli run --dataset outputs/sample --config <cfg> --provider anthropic_opus \
+#       --condition image --out outputs/runs/opus_image --limit 10
+
+[run]
+concurrency = 2          # worker threads
+max_attempts = 4         # per task, retries on 429 / timeout / 5xx / transport errors
+backoff_base_s = 1.0     # exponential backoff base, seeded jitter x[0.5, 1.5)
+backoff_max_s = 60.0
+seed = 0                 # jitter + optional shuffle seed
+shuffle = false          # false = sorted by task_id
+
+[providers.anthropic_opus]
+kind = "anthropic"
+model = "claude-opus-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+max_tokens = 1024
+temperature = 0.0
+timeout_s = 120
+# image_tokens_estimate = <int>          # per image, for `estimate` only (unset = unknown)
+# output_tokens_estimate = [20, 1024]    # [low, high] per task, for `estimate` only
+# [providers.anthropic_opus.pricing]     # USD per 1M tokens; unset = cost null
+# input_per_mtok = <fill-in>
+# output_per_mtok = <fill-in>
+
+[providers.anthropic_sonnet]
+kind = "anthropic"
+model = "claude-sonnet-5-5"
+api_key_env = "ANTHROPIC_API_KEY"
+max_tokens = 1024
+temperature = 0.0
+timeout_s = 120
+
+[providers.openai]
+kind = "openai"
+model = "<fill-in>"
+api_key_env = "OPENAI_API_KEY"
+max_tokens = 1024
+max_tokens_field = "max_completion_tokens"   # some older models want "max_tokens"
+# temperature = 0.0   # leave unset for reasoning models that reject it
+timeout_s = 180
+
+[providers.gemini]
+kind = "gemini"
+model = "<fill-in>"
+api_key_env = "GEMINI_API_KEY"
+max_tokens = 1024
+temperature = 0.0
+timeout_s = 180

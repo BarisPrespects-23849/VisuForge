@@ -1,0 +1,216 @@
+{
+  "alpha": 0.05,
+  "decision_rule": "supported iff Holm-adjusted p < 0.05 and estimate > 0 (predicted sign)",
+  "holm_family": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+  ],
+  "hypotheses": {
+    "H1": {
+      "ci95": [
+        0.20191885964912282,
+        0.4631768855127508
+      ],
+      "detail": {
+        "a_correct_b_wrong": 40,
+        "a_wrong_b_correct": 7,
+        "acc_a": 0.78,
+        "acc_b": 0.45
+      },
+      "eligible": true,
+      "estimate": 0.33,
+      "min_sample": "|S1| >= 100 tasks with a terminal row in both conditions",
+      "n_shared": 100,
+      "n_shared_terminal": 100,
+      "p": 1.0709118214435875e-06,
+      "p_holm": 3.2127354643307626e-06,
+      "role": "confirmatory",
+      "supported": true,
+      "test": "exact two-sided McNemar (image vs text_only, shared task ids)",
+      "tested": true
+    },
+    "H2": {
+      "ci95": [
+        0.21497066978662593,
+        0.36879212823698515
+      ],
+      "eligible": true,
+      "estimate": 0.29219147588625316,
+      "families_dropped": [],
+      "families_used": [
+        "count",
+        "flow",
+        "isolation",
+        "reach_set",
+        "route_gates"
+      ],
+      "min_sample": "each band >= 100 terminal image rows from families count,flow,isolation,reach_set,route_gates",
+      "n_boot_valid": 10000,
+      "n_terminal_by_band": {
+        "high": 172,
+        "low": 153
+      },
+      "p": 0.0,
+      "p_holm": 0.0,
+      "per_family": {
+        "count": {
+          "high": {
+            "acc": 0.7142857142857143,
+            "n": 14
+          },
+          "low": {
+            "acc": 0.9285714285714286,
+            "n": 14
+          }
+        },
+        "flow": {
+          "high": {
+            "acc": 0.7555555555555555,
+            "n": 45
+          },
+          "low": {
+            "acc": 0.9607843137254902,
+            "n": 51
+          }
+        },
+        "isolation": {
+          "high": {
+            "acc": 0.5217391304347826,
+            "n": 46
+          },
+          "low": {
+            "acc": 0.9375,
+            "n": 32
+          }
+        },
+        "reach_set": {
+          "high": {
+            "acc": 0.5964912280701754,
+            "n": 57
+          },
+          "low": {
+            "acc": 0.8958333333333334,
+            "n": 48
+          }
+        },
+        "route_gates": {
+          "high": {
+            "acc": 0.7,
+            "n": 10
+          },
+          "low": {
+            "acc": 1.0,
+            "n": 8
+          }
+        }
+      },
+      "per_level": {
+        "1": {
+          "acc": 0.9767441860465116,
+          "ci95": [
+            0.8794100655939282,
+            0.9958829127256662
+          ],
+          "n": 43
+        },
+        "2": {
+          "acc": 0.918918918918919,
+          "ci95": [
+            0.8530540770306423,
+            0.9567579974154345
+          ],
+          "n": 111
+        },
+        "3": {
+          "acc": 0.7207207207207207,
+          "ci95": [
+            0.630951748750832,
+            0.7957234302583911
+          ],
+          "n": 111
+        },
+        "4": {
+          "acc": 0.6881720430107527,
+          "ci95": [
+            0.5881441485195871,
+            0.7732713074867492
+          ],
+          "n": 93
+        },
+        "5": {
+          "acc": 0.573170731707317,
+          "ci95": [
+            0.46521208028574057,
+            0.6745805113693667
+          ],
+          "n": 82
+        }
+      },
+      "role": "confirmatory",
+      "supported": true,
+      "test": "cluster bootstrap (10000 resamples, seed 0); p = min(1, 2*min(P(D*<=0), P(D*>=0)))",
+      "tested": true
+    },
+    "H3": {
+      "ci95": null,
+      "detail": {
+        "b": 10,
+        "c": 2,
+        "control_accuracy": 0.8648648648648649,
+        "n": 37,
+        "trap_accuracy": 0.6486486486486487
+      },
+      "eligible": true,
+      "estimate": 0.21621621621621623,
+      "min_sample": "all 74 matched rows planned and >= 33 of 37 groups with both members terminal",
+      "n_groups_both_terminal": 37,
+      "n_matched_rows": 74,
+      "p": 0.03857421875,
+      "p_holm": 0.049832000758735694,
+      "role": "confirmatory",
+      "supported": true,
+      "test": "exact two-sided McNemar on pooled matched groups (b = control right & trap wrong)",
+      "tested": true
+    },
+    "H4": {
+      "I_inv": 0.6666666666666666,
+      "I_inv_ci95": [
+        0.4878005164454384,
+        0.8076950191632386
+      ],
+      "I_sens": 0.4,
+      "I_sens_ci95": [
+        0.2856949053488255,
+        0.5263394650795924
+      ],
+      "ci95": null,
+      "eligible": true,
+      "estimate": 0.2666666666666666,
+      "excluded_not_both_ok": {
+        "invariance": 0,
+        "sensitivity": 0
+      },
+      "min_sample": ">= 40 sensitivity and >= 20 invariance pairs with both members ok",
+      "n_invariance_both_ok": 30,
+      "n_sensitivity_both_ok": 60,
+      "p": 0.024916000379367847,
+      "p_holm": 0.049832000758735694,
+      "role": "confirmatory",
+      "supported": true,
+      "test": "Fisher exact two-sided, pair kind x identical answers",
+      "tested": true
+    }
+  },
+  "mock": false,
+  "runs": {
+    "image": [
+      "outputs/runs/test/gemini_light/step1_image_tierA_matched",
+      "outputs/runs/test/gemini_light/step2_image_tierA_pairs",
+      "outputs/runs/test/gemini_light/step4_image_textB",
+      "outputs/runs/test/gemini_light/step5_image_levels"
+    ],
+    "text_only": "outputs/runs/test/gemini_light/step3_text_only_textB"
+  }
+}

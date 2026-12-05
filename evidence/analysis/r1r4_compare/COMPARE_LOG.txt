@@ -1,0 +1,9 @@
+OLD b73e92c  NEW aeabb7e
+OLD matches the freeze record (7 files)
+IDENTICAL gemini_light.challenge_scored.json
+IDENTICAL gemini_light.hypotheses.json
+IDENTICAL gemini_light.scored.json
+exit 0 (IDENTICAL x3). Run 2026-12-05 ~06:34Z by scripts/compare_r1r4.sh after the cutoff analysis.
+Normalised predictions: parse.py, hypotheses.py and metrics.py are byte-identical between OLD and NEW; the only
+scoring.py change (latest_responses) differs solely on a torn final line, and every collected responses.jsonl
+parsed fully under OLD. The *.hypotheses.json copies differ from evidence/analysis only in the temp run paths.

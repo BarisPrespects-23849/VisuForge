@@ -1,0 +1,55 @@
+{
+  "quarantined_tasks": [],
+  "rejected_scene_examples": [
+    {
+      "issues": [
+        "collinear near-miss between pipes (40px gap at (1060.0, 240.0))"
+      ],
+      "level": 5,
+      "seed": 6747801788050564941
+    },
+    {
+      "issues": [
+        "pipe point out of area (0.0, 100.0)",
+        "pipe point out of area (0.0, 300.0)"
+      ],
+      "level": 5,
+      "seed": 3147067604646651213
+    },
+    {
+      "issues": [
+        "collinear near-miss between pipes (40px gap at (780.0, 500.0))",
+        "pipe point out of area (0.0, 40.0)",
+        "pipe point out of area (0.0, 740.0)"
+      ],
+      "level": 5,
+      "seed": 1253641290101420114
+    },
+    {
+      "issues": [
+        "collinear near-miss between pipes (40px gap at (560.0, 280.0))"
+      ],
+      "level": 5,
+      "seed": 5400054327792850377
+    }
+  ],
+  "scene_rejections": {
+    "GenerationError: layout failed after 25 tries": 36,
+    "GenerationError: too many components (19)": 1,
+    "GenerationError: too many components (23)": 1,
+    "GenerationError: too many components (24)": 3,
+    "GenerationError: too many components (25)": 3,
+    "GenerationError: too many components (26)": 5,
+    "GenerationError: too many components (27)": 1,
+    "GenerationError: too many components (28)": 3,
+    "GenerationError: too many components (32)": 2,
+    "cf_base_generation": 32,
+    "cf_base_render_validation": 5,
+    "cf_orphan_component": 103,
+    "render_validation": 4
+  },
+  "solver_agreement": {
+    "agree": 498,
+    "checked": 498
+  }
+}

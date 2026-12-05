@@ -1,0 +1,704 @@
+{
+  "generated": "2026-12-03",
+  "note": "Model list from GET /v1beta/models; probes = one 96x96 synthetic PNG request each. Key never stored. 'not_in_free_tier' is true only when the API error message states 'limit: 0'.",
+  "models": [
+    {
+      "id": "gemini-2.5-flash-preview-tts",
+      "display_name": "Gemini 2.5 Flash Preview TTS",
+      "input_token_limit": 8192,
+      "output_token_limit": 16384,
+      "thinking": null
+    },
+    {
+      "id": "gemini-2.5-pro-preview-tts",
+      "display_name": "Gemini 2.5 Pro Preview TTS",
+      "input_token_limit": 8192,
+      "output_token_limit": 16384,
+      "thinking": null
+    },
+    {
+      "id": "gemma-4-26b-a4b-it",
+      "display_name": "Gemma 4 26B A4B IT",
+      "input_token_limit": 262144,
+      "output_token_limit": 32768,
+      "thinking": true
+    },
+    {
+      "id": "gemma-4-31b-it",
+      "display_name": "Gemma 4 31B IT",
+      "input_token_limit": 262144,
+      "output_token_limit": 32768,
+      "thinking": true
+    },
+    {
+      "id": "gemini-flash-latest",
+      "display_name": "Gemini Flash Latest",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-flash-lite-latest",
+      "display_name": "Gemini Flash-Lite Latest",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-pro-latest",
+      "display_name": "Gemini Pro Latest",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "display_name": "Gemini 2.5 Pro",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "display_name": "Gemini 2.5 Flash",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "display_name": "Gemini 2.5 Flash-Lite",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-2.5-flash-image",
+      "display_name": "Nano Banana",
+      "input_token_limit": 32768,
+      "output_token_limit": 32768,
+      "thinking": null
+    },
+    {
+      "id": "gemini-3-flash-preview",
+      "display_name": "Gemini 3 Flash Preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.1-pro-preview",
+      "display_name": "Gemini 3.1 Pro Preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.1-pro-preview-customtools",
+      "display_name": "Gemini 3.1 Pro Preview Custom Tools",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.1-flash-lite-preview",
+      "display_name": "Gemini 3.1 Flash Lite Preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "display_name": "Gemini 3.1 Flash Lite",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3-pro-image-preview",
+      "display_name": "Nano Banana Pro",
+      "input_token_limit": 131072,
+      "output_token_limit": 32768,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3-pro-image",
+      "display_name": "Nano Banana Pro",
+      "input_token_limit": 131072,
+      "output_token_limit": 32768,
+      "thinking": true
+    },
+    {
+      "id": "nano-banana-pro-preview",
+      "display_name": "Nano Banana Pro",
+      "input_token_limit": 131072,
+      "output_token_limit": 32768,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.1-flash-image-preview",
+      "display_name": "Nano Banana 2",
+      "input_token_limit": 65536,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.1-flash-image",
+      "display_name": "Nano Banana 2",
+      "input_token_limit": 65536,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.1-flash-lite-image",
+      "display_name": "Nano Banana 2 Lite",
+      "input_token_limit": 65536,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-nano-banana-2.1",
+      "display_name": "Nano Banana 2.1",
+      "input_token_limit": 65536,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "display_name": "Gemini 3.5 Flash",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "display_name": "Gemini 3.5 Flash Lite",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-omni-flash-preview",
+      "display_name": "Gemini Omni Flash Preview",
+      "input_token_limit": 131072,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-omni-1.1-flash",
+      "display_name": "Gemini Omni 1.1 Flash",
+      "input_token_limit": 131072,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-omni-1.2-flash",
+      "display_name": "Gemini Omni 1.2 Flash",
+      "input_token_limit": 131072,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.5-transcribe",
+      "display_name": "Gemini 3.5 Transcribe",
+      "input_token_limit": 98304,
+      "output_token_limit": 32768,
+      "thinking": null
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "display_name": "Gemini 3.6 Flash",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "display_name": "Gemini 3.7 Flash",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "display_name": "Gemini 3.8 Flash",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-4-argon",
+      "display_name": "Gemini 4 Argon",
+      "input_token_limit": 1048576,
+      "output_token_limit": 32768,
+      "thinking": true
+    },
+    {
+      "id": "gemini-4-carbon",
+      "display_name": "Gemini 4 Carbon",
+      "input_token_limit": 1048576,
+      "output_token_limit": 32768,
+      "thinking": true
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "display_name": "Gemini 4 Hydrogen",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-4-neon",
+      "display_name": "Gemini 4 Neon",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "lyria-3-clip-preview",
+      "display_name": "Lyria 3 Clip Preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": null
+    },
+    {
+      "id": "lyria-3-pro-preview",
+      "display_name": "Lyria 3 Pro Preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": null
+    },
+    {
+      "id": "lyria-3.5",
+      "display_name": "Lyria 3.5",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": null
+    },
+    {
+      "id": "gemini-3.1-flash-tts-preview",
+      "display_name": "Gemini 3.1 Flash TTS Preview",
+      "input_token_limit": 8192,
+      "output_token_limit": 16384,
+      "thinking": null
+    },
+    {
+      "id": "gemini-3.8-flash-tts",
+      "display_name": "Gemini 3.8 Flash TTS",
+      "input_token_limit": 8192,
+      "output_token_limit": 16384,
+      "thinking": null
+    },
+    {
+      "id": "gemini-3.8-flash-lite-tts",
+      "display_name": "Gemini 3.8 Flash Lite TTS",
+      "input_token_limit": 8192,
+      "output_token_limit": 16384,
+      "thinking": null
+    },
+    {
+      "id": "gemini-robotics-er-2-preview",
+      "display_name": "Gemini Robotics-ER 2 Preview",
+      "input_token_limit": 131072,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "gemini-2.5-computer-use-preview-10-2025",
+      "display_name": "Gemini 2.5 Computer Use Preview 10-2025",
+      "input_token_limit": 131072,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "antigravity-preview-05-2026",
+      "display_name": "Antigravity Agent Preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": null
+    },
+    {
+      "id": "antigravity-preview-09-2026",
+      "display_name": "Antigravity Agent Preview",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": null
+    },
+    {
+      "id": "antigravity-preview-latest",
+      "display_name": "Antigravity Agent Preview Latest",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": null
+    },
+    {
+      "id": "deep-research-max-preview-04-2026",
+      "display_name": "Deep Research Max Preview (Apr-21-2026)",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    },
+    {
+      "id": "deep-research-preview-04-2026",
+      "display_name": "Deep Research Preview (Apr-21-2026)",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "thinking": true
+    }
+  ],
+  "probe_rounds": [
+    {
+      "round": 1,
+      "probes": [
+        {
+          "model": "gemini-4-hydrogen",
+          "status": "ok",
+          "latency_s": 7.28,
+          "answer": "Square",
+          "image_understood": true,
+          "prompt_tokens": 1138,
+          "output_tokens": 2,
+          "thinking_tokens": 80,
+          "model_version": "gemini-4-hydrogen"
+        },
+        {
+          "model": "gemini-4-neon",
+          "status": "quota_exhausted",
+          "latency_s": 0.44,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              }
+            ],
+            "retry_delay_s": 67193.0
+          },
+          "not_in_free_tier": false
+        },
+        {
+          "model": "gemini-4-argon",
+          "status": "http_404",
+          "latency_s": 0.51,
+          "error": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-4-argon is no longer available to new users. Please update your code to use models/gemini-4-carbon for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-sta"
+        },
+        {
+          "model": "gemini-4-carbon",
+          "status": "quota_exhausted",
+          "latency_s": 0.44,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              }
+            ],
+            "retry_delay_s": 67192.0
+          },
+          "not_in_free_tier": false
+        },
+        {
+          "model": "gemini-3.1-pro-preview",
+          "status": "quota_exhausted",
+          "latency_s": 0.43,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              }
+            ],
+            "retry_delay_s": 67191.0
+          },
+          "not_in_free_tier": false
+        },
+        {
+          "model": "gemini-pro-latest",
+          "status": "quota_exhausted",
+          "latency_s": 0.31,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              }
+            ],
+            "retry_delay_s": 67191.0
+          },
+          "not_in_free_tier": false
+        },
+        {
+          "model": "gemini-2.5-pro",
+          "status": "http_404",
+          "latency_s": 0.3,
+          "error": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-st"
+        },
+        {
+          "model": "gemini-3.8-flash",
+          "status": "http_503",
+          "latency_s": 5.1,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "status": "http_503",
+          "latency_s": 5.45,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-flash-latest",
+          "status": "http_503",
+          "latency_s": 11.17,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "status": "ok",
+          "latency_s": 1.68,
+          "answer": "Square",
+          "image_understood": true,
+          "prompt_tokens": 1103,
+          "output_tokens": 1,
+          "thinking_tokens": null,
+          "model_version": "gemini-3.5-flash-lite"
+        },
+        {
+          "model": "gemini-flash-lite-latest",
+          "status": "ok",
+          "latency_s": 2.46,
+          "answer": "Square",
+          "image_understood": true,
+          "prompt_tokens": 1103,
+          "output_tokens": 1,
+          "thinking_tokens": null,
+          "model_version": "gemini-3.5-flash-lite"
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "status": "http_503",
+          "latency_s": 3.07,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-2.5-flash-lite",
+          "status": "http_404",
+          "latency_s": 0.25,
+          "error": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com"
+        },
+        {
+          "model": "gemma-4-31b-it",
+          "status": "ok",
+          "latency_s": 16.07,
+          "answer": "Thinking Process:\n\n1.  **Analyze the image:** The image contains a single, solid",
+          "image_understood": true,
+          "prompt_tokens": 272,
+          "output_tokens": 1,
+          "thinking_tokens": 82,
+          "model_version": "gemma-4-31b-it"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "note": "re-probe ~2 min later of 503/429 models",
+      "probes": [
+        {
+          "model": "gemini-3.8-flash",
+          "status": "http_503",
+          "latency_s": 2.8,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-3.5-flash",
+          "status": "http_503",
+          "latency_s": 1.12,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-flash-latest",
+          "status": "http_503",
+          "latency_s": 7.26,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "status": "http_503",
+          "latency_s": 1.11,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-4-carbon",
+          "status": "quota_exhausted",
+          "latency_s": 0.26,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              }
+            ],
+            "retry_delay_s": 67089.0
+          },
+          "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-4-carbon, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_r",
+          "not_in_free_tier": true
+        },
+        {
+          "model": "gemini-pro-latest",
+          "status": "quota_exhausted",
+          "latency_s": 0.25,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              }
+            ],
+            "retry_delay_s": 67089.0
+          },
+          "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier",
+          "not_in_free_tier": true
+        },
+        {
+          "model": "gemini-4-neon",
+          "status": "quota_exhausted",
+          "latency_s": 0.27,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              }
+            ],
+            "retry_delay_s": 67089.0
+          },
+          "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-4-neon, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit:",
+          "not_in_free_tier": true
+        },
+        {
+          "model": "gemini-3.1-pro-preview",
+          "status": "quota_exhausted",
+          "latency_s": 0.27,
+          "quota": {
+            "violations": [
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerDay-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              },
+              {
+                "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+              },
+              {
+                "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+                "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+              }
+            ],
+            "retry_delay_s": 67088.0
+          },
+          "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_re",
+          "not_in_free_tier": true
+        },
+        {
+          "model": "gemini-3.7-flash",
+          "status": "http_503",
+          "latency_s": 8.38,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        },
+        {
+          "model": "gemini-3.6-flash",
+          "status": "http_503",
+          "latency_s": 8.37,
+          "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+        }
+      ]
+    }
+  ]
+}

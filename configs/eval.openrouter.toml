@@ -1,0 +1,50 @@
+# EXPLORATORY open-weight comparison models via OpenRouter's free tier. Not part of the pre-registered
+# experiments (docs/methodology.md sections 3-12): results are reported separately as "exploratory, open-weight",
+# never pooled with or Holm-corrected alongside the Gemini runs.
+#
+# Facts checked 2026-12-03:
+# - Public model list (https://openrouter.ai/api/v1/models): these ids are ":free" and list "image" among their
+#   input modalities.
+# - Limits (https://openrouter.ai/docs/api/reference/limits): 20 requests/minute; 50 requests/day across ALL free
+#   models without a credit purchase, 1000/day after buying >= 10 credits (paid; needs the project lead's approval).
+# - Data use depends on the upstream provider and is not stated per free model.
+# NOT yet verified (needs OPENROUTER_API_KEY): that each model actually accepts a 1280x960 PNG and the real
+# daily quota. Verify with a single dev-split pilot task before any run.
+#
+# Known gap: the runner's quota-stop recognises only Gemini's per-day 429. An OpenRouter daily-limit 429 is retried
+# and recorded as api_error (an infrastructure failure, resumable), so run at most one day's worth per session
+# (e.g. one subset) until OpenRouter's 429 is mapped to QuotaExhaustedError.
+#
+# Same protocol as the Gemini runs: dev pilot (zero truncations) -> `visuforge eval freeze` -> test steps in the
+# run_plan.sh order (H3 unit first). At 50/day only the 74-task H3 unit fits within the deadline for one model.
+
+[run]
+concurrency = 1
+max_attempts = 4
+min_interval_s = 4.0      # 20 RPM documented
+stop_on_quota_exhausted = true
+server_error_max_attempts = 1
+max_consecutive_server_errors = 3
+backoff_base_s = 4.0
+backoff_max_s = 90.0
+seed = 0
+cache_dir = "outputs/runs/cache_openrouter"
+shuffle = false
+
+[providers.or_gemma4_31b]
+kind = "openai"
+model = "google/gemma-4-31b-it:free"
+api_key_env = "OPENROUTER_API_KEY"
+base_url = "https://openrouter.ai/api/v1/chat/completions"
+max_tokens = 32768        # model's listed max completion tokens
+max_tokens_field = "max_tokens"
+timeout_s = 180
+
+[providers.or_nemotron_vl]
+kind = "openai"
+model = "nvidia/nemotron-3.5-super-vl:free"
+api_key_env = "OPENROUTER_API_KEY"
+base_url = "https://openrouter.ai/api/v1/chat/completions"
+max_tokens = 32768
+max_tokens_field = "max_tokens"
+timeout_s = 180

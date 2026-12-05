@@ -1,0 +1,13 @@
+# Phase-1 vertical slice: one deterministic scene, one question family, full verification.
+[dataset]
+name = "slice"
+split = "dev"
+master_seed = 0
+
+[[levels]]
+level = 1
+scenes = 1
+
+[tasks]
+families = ["reach_set"]
+per_scene = 1

@@ -1,0 +1,105 @@
+{
+  "challenge": {
+    "name": "VisuForge Directional Shortcut Challenge",
+    "question_template": "c1",
+    "role": "audit-driven supplementary (methodology 11b.3 item 5); never pooled with the benchmark",
+    "version": "1"
+  },
+  "config": {
+    "challenge": {
+      "invariance": [
+        {
+          "answer": "yes",
+          "band": 0,
+          "plan": "E/out/tree2 | W/in/chain",
+          "variant_plan": "W/out/tree2 | E/in/chain"
+        },
+        {
+          "answer": "no",
+          "band": 1,
+          "plan": "S/in/tree2 | N/out/tree2",
+          "variant_plan": "N/in/tree2 | S/out/tree2"
+        },
+        {
+          "answer": "yes",
+          "band": 1,
+          "plan": "E/in/tree2 | W/out/chain",
+          "variant_plan": "S/in/tree2 | N/out/chain"
+        },
+        {
+          "answer": "no",
+          "band": 0,
+          "plan": "W/out/tree2 | E/in/tree2",
+          "variant_plan": "N/out/tree2 | S/in/tree2"
+        }
+      ],
+      "main_plans": [
+        "E/out/tree2 | W/in/tree2",
+        "W/out/chain | E/in/tree3",
+        "S/out/tree2 | N/in/chain",
+        "N/out/tree2 | S/in/tree2"
+      ],
+      "max_attempts": 40,
+      "max_crossings": 0,
+      "sensitivity": [
+        {
+          "band": 0,
+          "plan": "E/in/tree2 | W/out/tree2"
+        },
+        {
+          "band": 1,
+          "plan": "E/out/chain | W/in/tree3"
+        },
+        {
+          "band": 0,
+          "plan": "S/in/tree2 | N/out/tree2"
+        },
+        {
+          "band": 1,
+          "plan": "S/out/chain | N/in/tree2"
+        }
+      ],
+      "version": "1"
+    },
+    "dataset": {
+      "master_seed": 20261204,
+      "name": "visuforge-challenge-direction-v1",
+      "split": "challenge"
+    }
+  },
+  "config_sha256": "5dfe3640e2d6422e5e14939ff5f1925789c606de0edb08f71198befe283ef287",
+  "counts": {
+    "by_family": {
+      "count": 4,
+      "flow": 32,
+      "reach_set": 4
+    },
+    "by_level": {
+      "2": 40
+    },
+    "matched_groups": {},
+    "pairs": 8,
+    "scenes": 20,
+    "tasks_accepted": 40,
+    "tasks_quarantined": 0,
+    "tasks_total": 40,
+    "with_traps": 36
+  },
+  "generator_version": "0.1.0",
+  "git_sha": "5dce4c18088386c82e1765b3b2d46a98f372b68f",
+  "hashes": {
+    "images": "dc9725566bb9bb49cba03c48cb47ec791263025743d5d180d48526862a8cc6bd",
+    "private_tasks": "c75dfd54e1b57076c0af79fe723ba6ccf89ecfcb051056f1c4b98e4454d93d39",
+    "public_tasks": "dfd035ba4468ad63d12f448640667987a5bc23563801782036ff1b1eeaa7fcb9",
+    "scenes": "b3fecd4cab28c08b3847007d6e530641cd9a79285f42013dc61467138c2c61aa"
+  },
+  "master_seed": 20261204,
+  "python": "3.12.1",
+  "scene_rejections": {
+    "cf_reorient_no_flowing_pair": 3,
+    "no_reverse_pair_in_some_band": 2
+  },
+  "schema_version": "1.0",
+  "seed_derivation": "derive_seed(master_seed, split, 'challenge-main'|'challenge-sens'|'challenge-inv', index, attempt) = sha256 -> 63-bit int",
+  "split": "challenge"
+}

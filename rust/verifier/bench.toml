@@ -1,0 +1,26 @@
+# Larger benchmark dataset for the Rust verifier (not part of the submission dataset).
+# uv run visuforge generate --config rust/verifier/bench.toml --out outputs/bench --force
+[dataset]
+name = "bench"
+split = "dev"
+master_seed = 4242
+
+[[levels]]
+level = 1
+scenes = 20
+[[levels]]
+level = 2
+scenes = 20
+[[levels]]
+level = 3
+scenes = 20
+[[levels]]
+level = 4
+scenes = 20
+[[levels]]
+level = 5
+scenes = 20
+
+[tasks]
+families = ["count", "flow", "reach_set", "route_gates", "bottleneck", "isolation"]
+per_scene = 6

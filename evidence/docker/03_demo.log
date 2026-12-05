@@ -1,0 +1,26 @@
+$ time docker run --rm --network none -v "$PWD/outputs/docker-demo:/app/outputs" visuforge:audit demo
+[1/5] generate
+      76 tasks, 10 pairs, scenes 30
+[2/5] validate (re-derived from files)
+      ok=True checks=671
+[3/5] fault-injection matrix
+      detected 21/21 injected faults
+[4/5] MOCK evaluation (infrastructure test only; NOT model performance)
+[5/5] report
+done -> open outputs/demo/report/index.html
+real 36.52
+user 0.01
+sys 0.01
+exit=0
+
+$ find outputs/docker-demo -maxdepth 2 | sort | head -40; du -sh; file count
+outputs/docker-demo
+outputs/docker-demo/demo
+outputs/docker-demo/demo/dataset
+outputs/docker-demo/demo/evidence
+outputs/docker-demo/demo/report
+outputs/docker-demo/demo/runs
+7.7M	outputs/docker-demo
+     451
+total 0
+drwxr-xr-x@ 6 501  20  192  3 Dec 18:07 demo

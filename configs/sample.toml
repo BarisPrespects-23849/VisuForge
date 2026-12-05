@@ -1,0 +1,25 @@
+# Small mixed dataset for development of downstream components (evaluation, report, rust verifier).
+[dataset]
+name = "sample"
+split = "dev"
+master_seed = 101
+
+[[levels]]
+level = 1
+scenes = 4
+[[levels]]
+level = 2
+scenes = 4
+[[levels]]
+level = 3
+scenes = 4
+[[levels]]
+level = 4
+scenes = 4
+[[levels]]
+level = 5
+scenes = 4
+
+[tasks]
+families = ["count", "flow", "reach_set", "route_gates", "bottleneck", "isolation"]
+per_scene = 4

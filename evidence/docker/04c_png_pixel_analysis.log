@@ -1,0 +1,6 @@
+$ uv run python cmp2.py <scratch>/det/host_b <scratch>/det/container_b
+host Pillow zlib 1.3.1.zlib-ng freetype 2.13.3
+task ids identical: 509
+private task fields that differ: ['image', 'image_sha256']
+public task fields that differ: ['image']
+scenes with images: 240; decoded-pixel identical: 240; pixel-different: 0; shapes={(960, 1280, 4)}

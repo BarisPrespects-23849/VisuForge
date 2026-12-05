@@ -1,0 +1,48 @@
+# Context: git archive HEAD (1015809) + final Dockerfile/.dockerignore/docker/entrypoint.sh, isolating from concurrent WIP in the working tree
+$ time docker build -t visuforge:head <snapshot>
+sha256:3eaafd35d510af2b2c9c281c839551ba894fa11a50d089d70b669de825d6b881
+real 11.17
+user 0.15
+sys 0.21
+$ docker run --rm visuforge:head test
+138 passed, 1 skipped in 85.35s (0:01:25)
+real 87.81
+user 0.01
+sys 0.03
+
+$ docker run --rm --network none --user "$(id -u):$(id -g)" -v "$PWD/outputs/docker-demo-user:/app/outputs" visuforge:head demo
+      detected 21/21 injected faults
+[4/5] MOCK evaluation (infrastructure test only; NOT model performance)
+[5/5] report
+done -> open outputs/demo/report/index.html
+exit=0
+outputs/docker-demo-user/demo/report/index.html
+
+$ docker run --rm visuforge:head sh -c "test ! -e /app/.env && echo no-env"
+no-env
+MPLCONFIGDIR=/tmp/matplotlib
+
+$ docker build -q --target with-rust -t visuforge:rust <snapshot> && docker run --rm --network none visuforge:rust sh -c "visuforge generate --config configs/dev.toml --out /tmp/d >/dev/null && visuforge-verify /tmp/d"   (exact CI step)
+sha256:1a7f47a0d45daf4f71097fb8713641afce078212a9ce6fcf4791b55f441f2af4
+  level 1: 1/4 scenes
+  level 1: 2/4 scenes
+  level 1: 3/4 scenes
+  level 1: 4/4 scenes
+  level 2: 1/4 scenes
+  level 2: 2/4 scenes
+  level 2: 3/4 scenes
+  level 2: 4/4 scenes
+  level 3: 1/4 scenes
+  level 3: 2/4 scenes
+  level 3: 3/4 scenes
+  level 3: 4/4 scenes
+  level 4: 1/4 scenes
+  level 4: 2/4 scenes
+  level 4: 3/4 scenes
+  level 4: 4/4 scenes
+  level 5: 1/4 scenes
+  level 5: 2/4 scenes
+  level 5: 3/4 scenes
+  level 5: 4/4 scenes
+{"agree":141,"disagree":0,"elapsed_ms":0.084,"errors":0,"load_ms":2.552,"repeat":1,"scenes":56,"tasks":141,"tasks_per_sec":1685252.0,"undefined":0}
+exit=0

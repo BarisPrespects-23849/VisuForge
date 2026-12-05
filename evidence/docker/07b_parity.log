@@ -1,0 +1,51 @@
+$ git status --short (tree drift since step 2)
+ M .dockerignore
+ M Dockerfile
+ M src/visuforge/counterfactual.py
+ M src/visuforge/evaluate/config.py
+ M src/visuforge/evaluate/parse.py
+ M src/visuforge/evaluate/providers/gemini.py
+ M src/visuforge/evaluate/providers/mock.py
+ M src/visuforge/evaluate/providers/openai.py
+ M src/visuforge/evaluate/runner.py
+ M src/visuforge/metrics.py
+ M src/visuforge/questions.py
+ M src/visuforge/reconstruct.py
+ M src/visuforge/render/primitives.py
+ M src/visuforge/report/builder.py
+ M src/visuforge/report/static/app.js
+ M src/visuforge/report/static/index.html
+ M src/visuforge/report/static/style.css
+ M src/visuforge/report/stats.py
+ M src/visuforge/scene.py
+ M src/visuforge/tasks.py
+ M src/visuforge/validate/dataset.py
+ M src/visuforge/validate/geometry.py
+ M tests/unit/test_eval_parse.py
+ M tests/unit/test_eval_providers.py
+?? docs/audit/
+?? tests/integration/test_report_matched.py
+?? tests/unit/test_eval_parse_hardening.py
+
+$ docker build -t visuforge:audit . && time docker run --rm visuforge:audit test   (rebuild at same tree as amd64 run)
+sha256:ad0cc32d32c74b0ffa360ebafe77ade77b840dddb65586dd20a19e9488afded4
+FAILED tests/property/test_generation_props.py::test_render_rejection_rate_is_low
+1 failed, 168 passed, 2 skipped in 89.91s (0:01:29)
+real 92.78
+user 0.02
+sys 0.03
+
+$ amd64: visuforge generate --config configs/benchmark.toml + manifest hashes + per-file sha256
+gen_exit=0
+{
+ "images": "fc48f1b9c4846839ddf4029c6d8f5d832cd63b8204938a209ab82585c67543f6",
+ "private_tasks": "40e8cb686212dbc0bf535cf0b9dea95cce2008e09da4ccbc534704eb1cf16e70",
+ "public_tasks": "5b796d84d10511e9baf3343e40a646ce8338bfd2750ac7567feee5b2f93796cd",
+ "scenes": "6ae5e496c23d22b0316045e9ab3beb5b307331d806d7c9339058a8e13a337002"
+}
+zlib 1.2.13
+real 122.39
+user 0.01
+sys 0.02
+$ diff amd64 vs arm64 container per-file sha256
+IDENTICAL: all      724 files byte-identical between linux/amd64 and linux/arm64

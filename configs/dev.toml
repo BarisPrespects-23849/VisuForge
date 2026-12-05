@@ -1,0 +1,33 @@
+# Development split: pilot runs and prompt/parser debugging only. Never reported as final results.
+[dataset]
+name = "visuforge-dev-v1"
+split = "dev"
+master_seed = 1001
+
+[[levels]]
+level = 1
+scenes = 4
+[[levels]]
+level = 2
+scenes = 4
+[[levels]]
+level = 3
+scenes = 4
+[[levels]]
+level = 4
+scenes = 4
+[[levels]]
+level = 5
+scenes = 4
+
+[tasks]
+families = ["count", "flow", "reach_set", "route_gates", "bottleneck", "isolation"]
+per_scene = 4
+matched_slot = true
+
+[counterfactual]
+enabled = true
+master_seed = 1001
+levels = [2, 3, 4, 5]
+sensitivity_pairs = 12
+invariance_pairs = 6

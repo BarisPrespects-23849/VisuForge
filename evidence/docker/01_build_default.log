@@ -1,0 +1,119 @@
+$ time docker build --no-cache --progress=plain -t visuforge:audit .
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.43kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.8-slim-bookworm
+#2 ...
+
+#3 [internal] load metadata for ghcr.io/astral-sh/uv:0.5.26
+#3 DONE 2.6s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.8-slim-bookworm
+#2 DONE 2.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 378B done
+#4 DONE 0.0s
+
+#5 FROM ghcr.io/astral-sh/uv:0.5.26@sha256:a0c0e6aed043f5138957ea89744536eed81f1db633dc9bb3be2b882116060be2
+#5 CACHED
+
+#6 [base 1/9] FROM docker.io/library/python:3.12.8-slim-bookworm@sha256:2199a62885a12290dc9c5be3ca0681d367576ab7bf037da120e564723292a2f0
+#6 CACHED
+
+#7 [internal] load build context
+#7 transferring context: 81.89kB 0.0s done
+#7 DONE 0.0s
+
+#8 [base 2/9] COPY --from=ghcr.io/astral-sh/uv:0.5.26 /uv /usr/local/bin/uv
+#8 DONE 0.5s
+
+#9 [base 3/9] WORKDIR /app
+#9 DONE 0.0s
+
+#10 [base 4/9] COPY pyproject.toml uv.lock README.md ./
+#10 DONE 0.0s
+
+#11 [base 5/9] RUN uv sync --no-install-project --extra report
+#11 0.623 Using CPython 3.12.8 interpreter at: /usr/local/bin/python3
+#11 0.624 Creating virtual environment at: /opt/venv
+#11 7.577 Prepared 46 packages in 6.93s
+#11 8.276 Installed 46 packages in 698ms
+#11 8.276  + annotated-doc==0.0.7
+#11 8.276  + annotated-types==0.8.0
+#11 8.276  + anyio==4.16.0
+#11 8.276  + certifi==2026.11.20
+#11 8.276  + click==8.5.1
+#11 8.276  + contourpy==1.4.0
+#11 8.276  + coverage==7.18.0
+#11 8.276  + cycler==0.12.1
+#11 8.276  + fonttools==4.69.1
+#11 8.276  + h11==0.16.0
+#11 8.276  + httpcore==1.0.9
+#11 8.276  + httpx==0.29.0
+#11 8.276  + hypothesis==6.170.27
+#11 8.276  + idna==3.20
+#11 8.276  + iniconfig==2.3.1
+#11 8.276  + kiwisolver==1.5.1
+#11 8.276  + libcst==1.9.0
+#11 8.276  + linkify-it-py==2.2.0
+#11 8.276  + markdown-it-py==4.3.0
+#11 8.276  + matplotlib==3.11.2
+#11 8.276  + mdit-py-plugins==0.7.0
+#11 8.276  + mdurl==0.1.2
+#11 8.276  + mutmut==3.10.0
+#11 8.276  + networkx==3.7
+#11 8.276  + numpy==2.5.5
+#11 8.276  + packaging==26.4
+#11 8.276  + pillow==11.3.0
+#11 8.276  + platformdirs==4.14.9
+#11 8.276  + pluggy==1.7.0
+#11 8.276  + pydantic==2.14.4
+#11 8.276  + pydantic-core==2.50.5
+#11 8.276  + pygments==2.21.0
+#11 8.276  + pyparsing==3.3.3
+#11 8.276  + pytest==9.2.0
+#11 8.276  + python-dateutil==4.0.0
+#11 8.276  + pyyaml==6.0.4
+#11 8.276  + rich==15.0.0
+#11 8.277  + ruff==0.17.6
+#11 8.277  + setproctitle==1.3.8
+#11 8.277  + shellingham==1.5.4
+#11 8.277  + sortedcontainers==2.4.0
+#11 8.277  + textual==8.2.8
+#11 8.277  + typer==0.29.3
+#11 8.277  + typing-extensions==4.16.0
+#11 8.277  + typing-inspection==0.4.5
+#11 8.277  + tzdata==2026.6
+#11 DONE 8.7s
+
+#12 [base 6/9] COPY . .
+#12 DONE 0.1s
+
+#13 [base 7/9] RUN uv sync --extra report
+#13 1.425 Prepared 1 package in 1.09s
+#13 1.431 Installed 1 package in 5ms
+#13 1.431  + visuforge==0.1.0 (from file:///app)
+#13 DONE 1.4s
+
+#14 [base 8/9] COPY docker/entrypoint.sh /usr/local/bin/entrypoint.sh
+#14 DONE 0.0s
+
+#15 [base 9/9] RUN chmod +x /usr/local/bin/entrypoint.sh
+#15 DONE 0.1s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 1.7s done
+#16 writing image sha256:7b6a472821e8832015d4cfb3ed8d838976d45e1ffe7a5668a3232223b25cebc7 done
+#16 naming to docker.io/library/visuforge:audit done
+#16 DONE 1.7s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/t72co1wq88psr3r0csgumr9y5
+real 15.92
+user 0.15
+sys 0.23
+exit=0

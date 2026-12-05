@@ -1,0 +1,24 @@
+# command: uv run visuforge validate outputs/dev   git: 4867388
+{
+  "ok": true,
+  "n_issues": 0,
+  "checks_run": {
+    "answerability": 137,
+    "correspondence": 56,
+    "counterfactual": 18,
+    "files": 56,
+    "geometry": 56,
+    "image_checksum": 137,
+    "leakage": 137,
+    "manifest_hashes": 1,
+    "matched_groups": 10,
+    "pixels": 56,
+    "question_text": 137,
+    "reference_solver_a": 137,
+    "reference_solver_b": 137,
+    "schema": 137,
+    "unique_ids": 1
+  },
+  "failed_checks": {}
+}
+# exit: 0

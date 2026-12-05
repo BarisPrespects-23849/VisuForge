@@ -1,0 +1,58 @@
+[project]
+name = "visuforge"
+version = "0.1.0"
+description = "Deterministic, counterfactual, independently verified visual reasoning benchmark on synthetic process-flow schematics"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+dependencies = [
+    "pydantic>=2.9,<3",
+    "networkx>=3.3,<4",
+    "pillow>=11.0,<12",
+    "numpy>=2.0,<3",
+    "typer>=0.12,<1",
+    "httpx>=0.27,<1",
+]
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.9,<4"]
+dashboard = ["streamlit>=1.40,<2"]
+# independent SVG renderer for `visuforge raster-check` (audit M3); self-contained Rust wheel, MIT
+raster = ["resvg-py>=0.5,<0.6"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "hypothesis>=6.112",
+    "ruff>=0.7",
+    "mutmut>=3.2",
+    "resvg-py>=0.5,<0.6",  # tests/unit/test_raster_integrity.py
+]
+
+[project.scripts]
+visuforge = "visuforge.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/visuforge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B008"]  # formatter owns line length; B008 is the typer idiom
+
+[tool.mutmut]
+# Code mutation testing of the answer engines (distinct from data fault injection in validate/faults.py)
+paths_to_mutate = ["src/visuforge/solvers/"]
+tests_dir = ["tests/unit/test_semantics.py", "tests/unit/test_solver_mutation_guard.py"]
+also_copy = ["assets/", "configs/", "src/visuforge/"]

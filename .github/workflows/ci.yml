@@ -1,0 +1,44 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+        with: { version: "0.5.26" }
+      - run: uv python install 3.12
+      - run: uv sync --frozen --extra report
+      - run: uv run ruff check src tests
+      - run: uv run pytest -q
+      - name: determinism (two independent builds must hash identically)
+        run: |
+          uv run visuforge generate --config configs/dev.toml --out /tmp/a
+          uv run visuforge generate --config configs/dev.toml --out /tmp/b
+          python3 -c "import json;a=json.load(open('/tmp/a/manifest.json'))['hashes'];b=json.load(open('/tmp/b/manifest.json'))['hashes'];assert a==b,(a,b);print(a)"
+          uv run visuforge validate /tmp/a
+      - run: uv run visuforge demo
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.82.0
+      - run: cd rust/verifier && cargo test --release --locked
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t visuforge .
+      - name: image contains no .env
+        run: docker run --rm --entrypoint sh visuforge -c 'test ! -e /app/.env'
+      - run: docker run --rm visuforge test
+      - name: offline demo (no network, no keys), outputs on the host
+        run: |
+          mkdir -p "$PWD/outputs"
+          docker run --rm --network none --user "$(id -u):$(id -g)" -v "$PWD/outputs:/app/outputs" visuforge demo
+          test -f outputs/demo/report/index.html
+      - run: docker build --target with-rust -t visuforge:rust .
+      - name: Rust verifier agrees with stored references inside the image
+        run: >
+          docker run --rm --network none visuforge:rust sh -c
+          'visuforge generate --config configs/dev.toml --out /tmp/d >/dev/null && visuforge-verify /tmp/d'

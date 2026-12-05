@@ -1,0 +1,206 @@
+{
+  "analysis_protocol": [
+    {
+      "id": "\u00a73",
+      "scope": "confirmatory hypotheses H1-H4 (tier A, frozen analysis in evaluate/hypotheses.py)"
+    },
+    {
+      "id": "\u00a711a",
+      "scope": "pre-registered run plan and retry protocol"
+    },
+    {
+      "id": "\u00a711b.1",
+      "scope": "analysis cutoff 2026-12-05 (IST); post-cutoff results reported separately"
+    },
+    {
+      "id": "\u00a711b.2",
+      "scope": "supplementary paired CIs (Newcombe); no change to frozen code"
+    },
+    {
+      "id": "\u00a711b.3",
+      "scope": "narrowed ignore_direction reading; shortcut baselines exploratory; sensitivity analysis"
+    },
+    {
+      "id": "\u00a712",
+      "scope": "freeze records (settings, prompt, subset and code hashes)"
+    },
+    {
+      "id": "\u00a714 / 14.1-14.4",
+      "scope": "Directional Shortcut Challenge: S1 confirmatory-in-supplement, S2 descriptive"
+    },
+    {
+      "id": "ADR-011",
+      "scope": "R1-R4 fixes held on branch; analysis on frozen code; compare_r1r4.sh before any merge"
+    }
+  ],
+  "attestation": "VisuForge pre-analysis attestation",
+  "chronology_git": {
+    "attestation generated at commit": "5a6e04ed0b4f2a1a830dee12e3e1bb8cce77c853",
+    "challenge freeze record committed": "d7f3911 2026-12-04T13:31:53+05:30",
+    "challenge protocol \u00a714 committed": "3297f68 2026-12-04T13:31:35+05:30",
+    "frozen evaluation files last changed": "09d614e 2026-12-03T21:27:27+05:30",
+    "frozen implementation first committed (freeze record, main)": "ae2f078 2026-12-03T21:30:07+05:30",
+    "methodology last changed": "cda0521 2026-12-04T23:01:39+05:30"
+  },
+  "dataset_manifest_hashes": {
+    "benchmark": {
+      "images": "733024a3c390b36cb49a73d3cce3ddfb0b65492a8ac3ec0c5381302496c55422",
+      "private_tasks": "e6ceb5c4a63c1f91b16b903265a3663ffc10e31f02336645ce27923701981ec7",
+      "public_tasks": "58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5",
+      "scenes": "a0a987cb4d9d669a07fff944c833eee24a4edc8d17cefd04c7c00b7059a629ed"
+    },
+    "challenge_direction": {
+      "images": "dc9725566bb9bb49cba03c48cb47ec791263025743d5d180d48526862a8cc6bd",
+      "private_tasks": "c75dfd54e1b57076c0af79fe723ba6ccf89ecfcb051056f1c4b98e4454d93d39",
+      "public_tasks": "dfd035ba4468ad63d12f448640667987a5bc23563801782036ff1b1eeaa7fcb9",
+      "scenes": "b3fecd4cab28c08b3847007d6e530641cd9a79285f42013dc61467138c2c61aa"
+    }
+  },
+  "files": {
+    "configs/benchmark.toml": {
+      "last_commit": "78f4af6 2026-12-03T17:35:31+05:30",
+      "sha256": "ae045914fd7efe918fe5fa28acfd49bb2e3f2ba34b314edce7ab6c68b1e8bdbb"
+    },
+    "configs/challenge_direction.toml": {
+      "last_commit": "a64a2d6 2026-12-04T13:30:02+05:30",
+      "sha256": "4af69d7c80b2296f9962747126845950c91defaa969f8cad893a0284f8516497"
+    },
+    "configs/eval.gemini.toml": {
+      "last_commit": "32be480 2026-12-03T21:25:04+05:30",
+      "sha256": "a45eb3fa83cf89d5d2b82b6bbd7f9499c503ddea1d56c7141fab30653e9c3447"
+    },
+    "docs/challenge-direction.md": {
+      "last_commit": "a64a2d6 2026-12-04T13:30:02+05:30",
+      "sha256": "f0adfd22a1937bc98a07ced0ef1516da05b6964468ac9f1ff9fa77649b7fb406"
+    },
+    "docs/methodology.md": {
+      "last_commit": "cda0521 2026-12-04T23:01:39+05:30",
+      "sha256": "4c8e4ff54624e88b9af1cca78bf6067f4f0b4c4cf7ddf9ef78e2284b78d4f79f"
+    },
+    "evidence/benchmark_manifest.json": {
+      "last_commit": "9bcac2a 2026-12-03T18:37:43+05:30",
+      "sha256": "1dd8dda11c502055d4d3494eec7a41509b6405989bf9ebfd215d3d476c9826d8"
+    },
+    "evidence/challenge_direction/gate.json": {
+      "last_commit": "d7f3911 2026-12-04T13:31:53+05:30",
+      "sha256": "d55d6558ebc1e90b3523df8e750e6cf2db769cf40a19ec4adb6baa5a10482c00"
+    },
+    "evidence/challenge_direction/manifest.json": {
+      "last_commit": "a64a2d6 2026-12-04T13:30:02+05:30",
+      "sha256": "d6e12e313181ac52c7242bdc976bf9409a488ea87b5e7aca5553618157cf104f"
+    },
+    "evidence/freeze/challenge_direction/gemini_light__gemini-3.5-flash-lite.json": {
+      "last_commit": "d7f3911 2026-12-04T13:31:53+05:30",
+      "sha256": "bc1bef58e5807c4af0c1a28d15756fe40043b0d3c48b6d77c34a0dfd908268bd"
+    },
+    "evidence/freeze/gemini_light__gemini-3.5-flash-lite.json": {
+      "last_commit": "ae2f078 2026-12-03T21:30:07+05:30",
+      "sha256": "9ca26bc7a82aeacbd48d3ebda2480c26de825a6c9619444f9ff2fc67a5fab126"
+    },
+    "evidence/shortcut_baselines_benchmark.json": {
+      "last_commit": "5dce4c1 2026-12-04T13:14:56+05:30",
+      "sha256": "1d1ceb3e27f917cf2cc4639b98cec41d5d594f20e014af065162e6693eaa12d3"
+    },
+    "scripts/challenge_analysis.py": {
+      "last_commit": "6c89caa 2026-12-04T17:47:36+05:30",
+      "sha256": "d4447d83586eb4c77e5f02b1b8b9da16d3b123ae5dcc2a03cab45eea44471b9c"
+    },
+    "scripts/challenge_gate.py": {
+      "last_commit": "3297f68 2026-12-04T13:31:35+05:30",
+      "sha256": "f180da89005596d6067026439c9419e5b0224f9d60a2fb6cd61580363b930486"
+    },
+    "scripts/compare_r1r4.sh": {
+      "last_commit": "e239bc3 2026-12-04T23:02:40+05:30",
+      "sha256": "7d0b90b551e044d6add71f7e564fc7301f6fd91f0de3ba38342b88b40ff57fd9"
+    },
+    "scripts/cutoff_analysis.sh": {
+      "last_commit": "cda0521 2026-12-04T23:01:39+05:30",
+      "sha256": "083b3455b5583d69d5c30d7c904fa662d35eb9e00973e393646ece23917343f9"
+    },
+    "scripts/supplementary_analysis.py": {
+      "last_commit": "5dce4c1 2026-12-04T13:14:56+05:30",
+      "sha256": "b840ed45f14ad97747e760f05bb406ae0949d7fd2bcd0d43aac3f691dc3d2dc7"
+    },
+    "src/visuforge/evaluate/hypotheses.py": {
+      "last_commit": "32be480 2026-12-03T21:25:04+05:30",
+      "sha256": "a32ca365bc76c15dd7f2c5ef9afa18e3413cd1719338c9e47c6d3104a178d6fa"
+    },
+    "src/visuforge/evaluate/parse.py": {
+      "last_commit": "9bcac2a 2026-12-03T18:37:43+05:30",
+      "sha256": "f504e7080c684f9b355290e45576029c3e6f65acacdf42114c242da5aa3612cd"
+    },
+    "src/visuforge/evaluate/prompt.py": {
+      "last_commit": "809b3e0 2026-12-03T13:47:44+05:30",
+      "sha256": "43ac567f737367b5a8369bdccd8559acbf8554cf81191077edb2f8fe6f52578d"
+    },
+    "src/visuforge/evaluate/runner.py": {
+      "last_commit": "32be480 2026-12-03T21:25:04+05:30",
+      "sha256": "6d23daac1c93a5eb30dda56200e7ed9e97c0d157a03d6390a8d34ad47e925035"
+    },
+    "src/visuforge/evaluate/scoring.py": {
+      "last_commit": "1015809 2026-12-03T18:04:06+05:30",
+      "sha256": "a35077a0cc72cef73e9faf5d2158d7337662b2cddfd44bc5fd0c20db08fa3908"
+    },
+    "src/visuforge/evaluate/subsets.py": {
+      "last_commit": "32be480 2026-12-03T21:25:04+05:30",
+      "sha256": "5111a6f25fa220a499880a9cd7d2e9c52d7e4641aefee37bb6f44a8ecb583184"
+    },
+    "src/visuforge/metrics.py": {
+      "last_commit": "09d614e 2026-12-03T21:27:27+05:30",
+      "sha256": "c1d6633877666430e3936fcf7f4ec713b6c5045726c98ccdf8f183b51b6ec0a5"
+    }
+  },
+  "frozen_code_matches_freeze_record": true,
+  "git_head": "5a6e04ed0b4f2a1a830dee12e3e1bb8cce77c853",
+  "runs_metadata_only": [
+    {
+      "first_request_session": "2026-12-03T16:00:12+00:00",
+      "last_session_end": "2026-12-04T12:25:40+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "n_tasks_planned": 74,
+      "run": "outputs/runs/test/gemini_light/step1_image_tierA_matched",
+      "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63"
+    },
+    {
+      "first_request_session": "2026-12-03T17:44:54+00:00",
+      "last_session_end": "2026-12-04T12:25:42+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "n_tasks_planned": 180,
+      "run": "outputs/runs/test/gemini_light/step2_image_tierA_pairs",
+      "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63"
+    },
+    {
+      "first_request_session": "2026-12-03T19:36:08+00:00",
+      "last_session_end": "2026-12-04T12:25:45+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "n_tasks_planned": 100,
+      "run": "outputs/runs/test/gemini_light/step3_text_only_textB",
+      "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63"
+    },
+    {
+      "first_request_session": "2026-12-03T19:56:00+00:00",
+      "last_session_end": "2026-12-04T12:25:49+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "n_tasks_planned": 100,
+      "run": "outputs/runs/test/gemini_light/step4_image_textB",
+      "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63"
+    },
+    {
+      "first_request_session": "2026-12-04T11:35:16+00:00",
+      "last_session_end": "2026-12-04T12:26:06+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "n_tasks_planned": 150,
+      "run": "outputs/runs/test/gemini_light/step5_image_levels",
+      "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63"
+    },
+    {
+      "first_request_session": "2026-12-04T12:26:10+00:00",
+      "last_session_end": "2026-12-04T12:34:39+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "n_tasks_planned": 40,
+      "run": "outputs/runs/supp/gemini_light/challenge_direction_image",
+      "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63"
+    }
+  ],
+  "statement": "Generated before any test-split or challenge model answer, score or analysis output was examined. It covers the files below at the stated commit. An external timestamp of this file proves only that it existed at that time, not that the methodology predates the earlier evaluation requests; for those, the chronology relies on local git and run-manifest times."
+}

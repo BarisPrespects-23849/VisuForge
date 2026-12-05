@@ -1,0 +1,33 @@
+# Final benchmark (TEST split). Frozen before the comparative evaluation; changes require a new version tag.
+[dataset]
+name = "visuforge-bench-v1"
+split = "test"
+master_seed = 20261206
+
+[[levels]]
+level = 1
+scenes = 12
+[[levels]]
+level = 2
+scenes = 12
+[[levels]]
+level = 3
+scenes = 12
+[[levels]]
+level = 4
+scenes = 12
+[[levels]]
+level = 5
+scenes = 12
+
+[tasks]
+families = ["count", "flow", "reach_set", "route_gates", "bottleneck", "isolation"]
+per_scene = 4
+matched_slot = true
+
+[counterfactual]
+enabled = true
+master_seed = 20261206
+levels = [2, 3, 4, 5]
+sensitivity_pairs = 60
+invariance_pairs = 30

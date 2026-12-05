@@ -1,0 +1,99 @@
+{
+  "benchmark_hashes": {
+    "images": "733024a3c390b36cb49a73d3cce3ddfb0b65492a8ac3ec0c5381302496c55422",
+    "private_tasks": "e6ceb5c4a63c1f91b16b903265a3663ffc10e31f02336645ce27923701981ec7",
+    "public_tasks": "58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5",
+    "scenes": "a0a987cb4d9d669a07fff944c833eee24a4edc8d17cefd04c7c00b7059a629ed"
+  },
+  "code_sha256": {
+    "evaluate/hypotheses.py": "a32ca365bc76c15dd7f2c5ef9afa18e3413cd1719338c9e47c6d3104a178d6fa",
+    "evaluate/parse.py": "f504e7080c684f9b355290e45576029c3e6f65acacdf42114c242da5aa3612cd",
+    "evaluate/prompt.py": "43ac567f737367b5a8369bdccd8559acbf8554cf81191077edb2f8fe6f52578d",
+    "evaluate/runner.py": "6d23daac1c93a5eb30dda56200e7ed9e97c0d157a03d6390a8d34ad47e925035",
+    "evaluate/scoring.py": "a35077a0cc72cef73e9faf5d2158d7337662b2cddfd44bc5fd0c20db08fa3908",
+    "evaluate/subsets.py": "5111a6f25fa220a499880a9cd7d2e9c52d7e4641aefee37bb6f44a8ecb583184",
+    "metrics.py": "c1d6633877666430e3936fcf7f4ec713b6c5045726c98ccdf8f183b51b6ec0a5"
+  },
+  "data_use": "gemini free tier: prompts/responses may be used by Google (ADR-009)",
+  "dataset": "outputs/benchmark",
+  "frozen_at": "2026-12-03T15:59:57+00:00",
+  "git_sha": "fbc37dabb0d4bed7b7c08f44910ca453c913685f",
+  "model": "gemini-3.5-flash-lite",
+  "plan": [
+    {
+      "condition": "image",
+      "subset": "tierA_matched"
+    },
+    {
+      "condition": "image",
+      "subset": "tierA_pairs"
+    },
+    {
+      "condition": "text_only",
+      "subset": "textB"
+    },
+    {
+      "condition": "image",
+      "subset": "textB"
+    },
+    {
+      "condition": "image",
+      "subset": "levels"
+    }
+  ],
+  "prompt_sha256": "0c0e8e5f86e057eb3c98b0b0ccb2d6e8b107bb524387311271c68c9a8215f985",
+  "prompt_version": "p1.0",
+  "provider": "gemini_light",
+  "provider_kind": "gemini",
+  "settings": {
+    "api_key_env": "GEMINI_API_KEY",
+    "base_url": null,
+    "extra_body": {},
+    "image_tokens_estimate": null,
+    "kind": "gemini",
+    "max_tokens": 65536,
+    "max_tokens_field": "max_completion_tokens",
+    "model": "gemini-3.5-flash-lite",
+    "output_tokens_estimate": null,
+    "pricing": null,
+    "temperature": null,
+    "thinking_budget": 2048,
+    "timeout_s": 120.0
+  },
+  "settings_sha256": "939ea8ae3ea5325e983b5db34fa634295290c17578e285d4d7ec5871ea026d63",
+  "subset_id_hashes": {
+    "all": {
+      "n": 498,
+      "sha256": "0e370ffb25b5f05cfa2ef9031380e82177901cd06e153b2917dbffb6dba2d4bf"
+    },
+    "levels": {
+      "n": 150,
+      "sha256": "deed733cee53073ef2105ff7f8019057c3a43ce0dc93d2426ac97eb446d3b963"
+    },
+    "pilot": {
+      "n": 28,
+      "sha256": "77b7ee993e3ab5dbcac3375835a2ff232406b96e0a3cc83e73abb5679d1dd756"
+    },
+    "textB": {
+      "n": 100,
+      "sha256": "effa53ad7ec65a08da46a009af0a706facc90a13220b4b4f01cd31fca3791005"
+    },
+    "tierA": {
+      "n": 254,
+      "sha256": "3b6b503ba9b9a29c5b86053d33d3d0a64ec3e4e258d0fc8de060f91b38500dc1"
+    },
+    "tierAB": {
+      "n": 440,
+      "sha256": "3f5fc17b2391bc7fccaa010cc179a63790431b67826afe853a955978347bb1aa"
+    },
+    "tierA_matched": {
+      "n": 74,
+      "sha256": "4503c65165808580230c0926c6785d49e2f9d242321811016dabe540377853ac"
+    },
+    "tierA_pairs": {
+      "n": 180,
+      "sha256": "b0100ada5b23de5d33024677a7a37d0f61fa4ab9df9d07486bc1ec90b89feee8"
+    }
+  },
+  "tier": "A+B"
+}

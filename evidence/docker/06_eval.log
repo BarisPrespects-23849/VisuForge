@@ -1,0 +1,205 @@
+$ docker run --rm --network none --entrypoint sh visuforge:audit -c "<steps below>"   (no -e / --env-file: no keys passed)
+env key vars present: 0
+no /app/.env
+gen_exit=0
+### visuforge eval estimate --dataset /tmp/d --config configs/eval.example.toml
+{
+  "anthropic_opus": {
+    "provider_kind": "anthropic",
+    "model": "claude-opus-5-5",
+    "condition": "image",
+    "n_tasks": 141,
+    "calls_min": 141,
+    "calls_max": 564,
+    "text_input_tokens_est": 59230,
+    "image_sizes_px": [
+      [
+        1280,
+        960
+      ]
+    ],
+    "image_tokens_per_image_est": null,
+    "input_tokens_est": null,
+    "output_tokens_est_range": [
+      2256,
+      144384
+    ],
+    "cost_usd_est_range": null,
+    "notes": [
+      "no API calls were made",
+      "text tokens ~ chars/4 (heuristic)",
+      "image tokens from config image_tokens_estimate (null -> unknown)",
+      "cost only when pricing is configured; retries (calls_max) not included in cost range"
+    ]
+  },
+  "anthropic_sonnet": {
+    "provider_kind": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "condition": "image",
+    "n_tasks": 141,
+    "calls_min": 141,
+    "calls_max": 564,
+    "text_input_tokens_est": 59230,
+    "image_sizes_px": [
+      [
+        1280,
+        960
+      ]
+    ],
+    "image_tokens_per_image_est": null,
+    "input_tokens_est": null,
+    "output_tokens_est_range": [
+      2256,
+      144384
+    ],
+    "cost_usd_est_range": null,
+    "notes": [
+      "no API calls were made",
+      "text tokens ~ chars/4 (heuristic)",
+      "image tokens from config image_tokens_estimate (null -> unknown)",
+      "cost only when pricing is configured; retries (calls_max) not included in cost range"
+    ]
+  },
+  "gemini": {
+    "provider_kind": "gemini",
+    "model": "<fill-in>",
+    "condition": "image",
+    "n_tasks": 141,
+    "calls_min": 141,
+    "calls_max": 564,
+    "text_input_tokens_est": 59230,
+    "image_sizes_px": [
+      [
+        1280,
+        960
+      ]
+    ],
+    "image_tokens_per_image_est": null,
+    "input_tokens_est": null,
+    "output_tokens_est_range": [
+      2256,
+      144384
+    ],
+    "cost_usd_est_range": null,
+    "notes": [
+      "no API calls were made",
+      "text tokens ~ chars/4 (heuristic)",
+      "image tokens from config image_tokens_estimate (null -> unknown)",
+      "cost only when pricing is configured; retries (calls_max) not included in cost range"
+    ]
+  },
+  "openai": {
+    "provider_kind": "openai",
+    "model": "<fill-in>",
+    "condition": "image",
+    "n_tasks": 141,
+    "calls_min": 141,
+    "calls_max": 564,
+    "text_input_tokens_est": 59230,
+    "image_sizes_px": [
+      [
+        1280,
+        960
+      ]
+    ],
+    "image_tokens_per_image_est": null,
+    "input_tokens_est": null,
+    "output_tokens_est_range": [
+      2256,
+      144384
+    ],
+    "cost_usd_est_range": null,
+    "notes": [
+      "no API calls were made",
+      "text tokens ~ chars/4 (heuristic)",
+      "image tokens from config image_tokens_estimate (null -> unknown)",
+      "cost only when pricing is configured; retries (calls_max) not included in cost range"
+    ]
+  }
+}
+estimate_exit=0
+### visuforge eval run --dataset /tmp/d --config configs/eval.mock.toml --provider mock_random --out /tmp/r_mock
+  "started": "2026-12-03T12:43:35+00:00",
+  "finished": "2026-12-03T12:43:35+00:00",
+  "provider_calls": 141,
+  "cached": 0,
+  "skipped_done": 0,
+  "written": 141
+}
+NOTE: mock provider run; results are not model performance.
+mock_run_exit=0  responses=141
+"mock": true
+### visuforge eval score/metrics on mock run
+{"mock": true, "n": 141, "strict_accuracy": 0.18439716312056736, "conditional_accuracy": 0.18439716312056736, "comparison_p": null}
+wrote /tmp/r_mock/metrics.json
+### visuforge eval run --provider anthropic_opus --limit 1 (no key, no network)
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /app/src/visuforge/evaluate/cli.py:45 in run                                 │
+│                                                                              │
+│    42 │   │   if done == total or done % 10 == 0:                            │
+│    43 │   │   │   typer.echo(f"  {done}/{total}", err=True)                  │
+│    44 │                                                                      │
+│ ❱  45 │   m = evaluate(                                                      │
+│    46 │   │   dataset, out, pcfg, condition, provider_name=name,             │
+│       run_cfg=cfg.run, limit=limit, progress=progress                        │
+│    47 │   )                                                                  │
+│    48 │   typer.echo(json.dumps({"run_id": m["run_id"], "mock": m["mock"],   │
+│       **m["sessions"][-1]}, indent=2))                                       │
+│                                                                              │
+│ /app/src/visuforge/evaluate/runner.py:144 in evaluate                        │
+│                                                                              │
+│   141 │   run = run_cfg or RunConfig()                                       │
+│   142 │   provider_cfg.check_runnable()                                      │
+│   143 │   pname = provider_name or provider_cfg.kind                         │
+│ ❱ 144 │   prov = provider or build_provider(provider_cfg, name=pname,        │
+│       transport=transport)                                                   │
+│   145 │   mock = bool(getattr(prov, "is_mock", False))                       │
+│   146 │                                                                      │
+│   147 │   tasks = order_tasks(load_public_tasks(dataset), run, limit,        │
+│       task_filter)                                                           │
+│                                                                              │
+│ /app/src/visuforge/evaluate/providers/__init__.py:34 in build_provider       │
+│                                                                              │
+│   31 │   cfg: ProviderConfig, *, name: str | None = None, transport:         │
+│      httpx.BaseTransport | None = None                                       │
+│   32 ) -> Provider:                                                          │
+│   33 │   cfg.check_runnable()                                                │
+│ ❱ 34 │   return _KINDS[cfg.kind](cfg, name=name, transport=transport)        │
+│   35                                                                         │
+│   36                                                                         │
+│   37 __all__ = [                                                             │
+│                                                                              │
+│ /app/src/visuforge/evaluate/providers/base.py:121 in __init__                │
+│                                                                              │
+│   118 │   ):                                                                 │
+│   119 │   │   self.cfg = cfg                                                 │
+│   120 │   │   self.name = name or cfg.kind                                   │
+│ ❱ 121 │   │   self._key = api_key(cfg, self.default_env)                     │
+│   122 │   │   self._client = httpx.Client(transport=transport,               │
+│       timeout=httpx.Timeout(cfg.timeout_s))                                  │
+│   123 │                                                                      │
+│   124 │   def close(self) -> None:                                           │
+│                                                                              │
+│ /app/src/visuforge/evaluate/providers/base.py:98 in api_key                  │
+│                                                                              │
+│    95 │   env = cfg.api_key_env or default_env                               │
+│    96 │   key = os.environ.get(env) or _dotenv_lookup(env,                   │
+│       os.environ.get("VISUFORGE_DOTENV", ".env"))                            │
+│    97 │   if not key:                                                        │
+│ ❱  98 │   │   raise ConfigError(f"{env} is not set (environment or .env)")   │
+│    99 │   return key                                                         │
+│   100                                                                        │
+│   101                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ConfigError: ANTHROPIC_API_KEY is not set (environment or .env)
+real_run_exit=1
+### same for openai and gemini
+╰──────────────────────────────────────────────────────────────────────────────╯
+ConfigError: provider model is a placeholder ('<fill-in>'); fill it in the 
+config
+openai_exit=0
+╰──────────────────────────────────────────────────────────────────────────────╯
+ConfigError: provider model is a placeholder ('<fill-in>'); fill it in the 
+config
+gemini_exit=0
+no /tmp/r_real dir created

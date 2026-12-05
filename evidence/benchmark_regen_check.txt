@@ -1,0 +1,41 @@
+# Regeneration check: does HEAD reproduce the committed benchmark hashes? (no outputs/benchmark files are modified)
+# command: uv run visuforge generate --config configs/benchmark.toml --out outputs/_docwork/bench_regen --force   git: 4867388   date: 2026-12-03T13:17:37Z
+{
+  "scenes": 240,
+  "tasks_total": 498,
+  "tasks_accepted": 498,
+  "tasks_quarantined": 0,
+  "by_family": {
+    "bottleneck": 7,
+    "count": 59,
+    "flow": 124,
+    "isolation": 131,
+    "reach_set": 134,
+    "route_gates": 43
+  },
+  "by_level": {
+    "1": 56,
+    "2": 122,
+    "3": 120,
+    "4": 105,
+    "5": 95
+  },
+  "with_traps": 256,
+  "matched_groups": {
+    "crossing_as_junction": 9,
+    "ignore_direction": 11,
+    "ignore_state": 17
+  },
+  "pairs": 90
+}
+public hash  58f1ff00062a56a6
+private hash e6ceb5c4a63c1f91
+real 79.38
+user 75.41
+sys 3.40
+# compare manifest hashes with evidence/benchmark_manifest.json
+images MATCH 733024a3c390b36cb49a73d3cce3ddfb0b65492a8ac3ec0c5381302496c55422
+private_tasks MATCH e6ceb5c4a63c1f91b16b903265a3663ffc10e31f02336645ce27923701981ec7
+public_tasks MATCH 58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5
+scenes MATCH a0a987cb4d9d669a07fff944c833eee24a4edc8d17cefd04c7c00b7059a629ed
+all_match True

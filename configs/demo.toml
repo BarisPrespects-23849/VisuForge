@@ -1,0 +1,33 @@
+# Offline end-to-end demo (judge smoke test): small dataset + pairs; no API keys needed.
+[dataset]
+name = "visuforge-demo"
+split = "demo"
+master_seed = 42
+
+[[levels]]
+level = 1
+scenes = 2
+[[levels]]
+level = 2
+scenes = 2
+[[levels]]
+level = 3
+scenes = 2
+[[levels]]
+level = 4
+scenes = 2
+[[levels]]
+level = 5
+scenes = 2
+
+[tasks]
+families = ["count", "flow", "reach_set", "route_gates", "bottleneck", "isolation"]
+per_scene = 4
+matched_slot = true
+
+[counterfactual]
+enabled = true
+master_seed = 42
+levels = [2, 3, 4]
+sensitivity_pairs = 6
+invariance_pairs = 4

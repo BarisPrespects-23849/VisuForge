@@ -1,0 +1,23 @@
+$ uv run visuforge faults outputs/benchmark
+DETECTED  wrong_reference_bool           reference_solver_a,reference_solver_b
+DETECTED  wrong_reference_set            reference_solver_a,reference_solver_b
+DETECTED  reversed_edge_scene_only       correspondence
+DETECTED  valve_flipped_scene_only       correspondence,matched_groups,reference_solver_a
+DETECTED  valve_flipped_svg_only         correspondence,pixels,reference_solver_b
+DETECTED  valve_painted_png_only         leakage,manifest_hashes,pixels
+DETECTED  missing_label_svg              geometry,reference_solver_b
+DETECTED  junction_dot_dropped_svg       geometry,reference_solver_b
+DETECTED  junction_dot_erased_png        leakage,manifest_hashes,pixels
+DETECTED  dot_on_crossing                correspondence,geometry,leakage,manifest_hashes,pixels
+DETECTED  clipped_component              geometry,leakage,manifest_hashes,reference_solver_b
+DETECTED  duplicate_task_id              unique_ids
+DETECTED  corrupted_metadata             leakage,schema
+DETECTED  bad_image_checksum             image_checksum,leakage
+DETECTED  question_text_mismatch         question_text
+DETECTED  unanswerable_label             answerability,reference_solver_a
+DETECTED  reference_leaked_public        leakage
+DETECTED  answer_in_png_metadata         pixels
+DETECTED  answer_derived_filename        files,leakage
+DETECTED  sensitivity_pair_unchanged     counterfactual
+DETECTED  invariance_pair_changed        counterfactual,reference_solver_a,reference_solver_b
+detected 21/21 applied faults -> evidence/fault_matrix.json

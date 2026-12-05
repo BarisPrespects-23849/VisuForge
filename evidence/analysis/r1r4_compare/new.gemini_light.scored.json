@@ -1,0 +1,4248 @@
+{
+ "step1_image_tierA_matched": [
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_04ef6b5675d7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_06a9de0e197b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_08513df7cbae"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_085e4fe5c5b2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0a224fa74e1c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0e36091fdcc5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1121901c55fc"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_136a42175d44"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_13c9407aa89c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_14dbe82d2d66"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1aeb77d43453"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1bdf0ace96d9"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1bf8de7816e6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1c70b8a929d4"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_25e16d8b415d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_25f57f224170"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_2d72e9fbf9a1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2d787f18846b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_318bed144856"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_32a476413deb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_371156fb7ba0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_38811889b450"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_39ea97ee1deb"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_3c9e0c7d6645"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_41af762a10dd"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_444035c58e45"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_48bdb526c88f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_4e39c8680ad3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_4eebddc0c538"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_4f724b5e9f2c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_5925056e4028"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_5e0e971153b2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_679d9a6a263f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_68bf3037d2de"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_6b0747b81f78"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_6d2f1549f9a2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_6f1202edb5e0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_7025f8a5bc57"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_72a11d350735"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_7f0eb09841e0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_801642597045"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_831d77c96a4f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8b19b963e68c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_9b3a5065411c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_a197611068fd"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_a6720bcfa392"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_a9a7727d392e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ae4ffe0de969"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_b0f7e73efa72"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b1301032551d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b342464cf18c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b746ac1ceabd"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_b78cea43eba5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c084800944de"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_cdfc62553c80"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.3333333333333333,
+   "status": "ok",
+   "task_id": "t_cec8051f112d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_cf27424101c5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_cfd31d4a6a1a"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d04a405fa023"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d40d51d524d1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d82a8d61cf58"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_dbe61379c47e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_de593d6519ff"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e020b11e2335"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e74ced846be8"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_ea3c60af65e1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ed2210b34a3c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f1ac2c8f85b3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f1fd9525a173"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_f45cb956b9fe"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f879244e97a2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f913b4208917"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fca95b9c5b38"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ffb99094d8f1"
+  }
+ ],
+ "step2_image_tierA_pairs": [
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_030ea063f198"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_046105740fbd"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_04f2454caa28"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_070a7b8bc66d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_07edc47d4b58"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_081c9cd119b2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_0aa337242493"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0c6730998294"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0e2fff81d7f4"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0ef28a5351e2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_12af196d77ed"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_13d32112d800"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_149d3615b4d2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1572190423a7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_15b20dd97adf"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_176a26d55e16"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_18dd06716f39"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_18e1ee1c01c2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_1a4cfc1e631f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1b5c211acb21"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_1b923c77446d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1c2731db249c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1de316dd27f5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1fd1d3bbd272"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_21055340cad9"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2220cf27901b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_226b181ec67e"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_238f8b89f43b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_25d93d33290f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_2b2410a0e2da"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2c39a294a82a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2e6683aa3dae"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2ec3cc3803c9"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_2ed033fed1e1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_2f0ad40f6ddc"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_304fe6468ee2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_31e2c3c3fb17"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3290db0f2991"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_33b5995be9e8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_368d73dc63a1"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_36d0a5783a3b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_3755ad30ac32"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_396bb8e792e6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_3cab30c7fc4d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3d012cc0b4df"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_3dbd3c04fb65"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_3ef5ce382efb"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4005284be2f8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_40b2850b4dd5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_41d2ac8a67e5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_421511ca316e"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_4355e25bc3ac"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_439f0325625c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_44a8cd158bde"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_46935c29951c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_480469ab4ab1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_4961d9905316"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_4c4bb73c975b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_4c7ca5971382"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_4fa47b67fb4f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_521253c0cc67"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_55ba8cdab01e"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_59141d6e4f73"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_59a66a32143f"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_5ac3525c7c8a"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_5cf5c31063b8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_5e066589b25f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_5ea5c84e0486"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_5ed28e309ebb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_627b1f690685"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_63800ed87810"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_648e4839119b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_6cf69781db99"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_6d2f361c81f5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_70bd267533b1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_70d38856d0c6"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_70d4788188de"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_70def6e18bb4"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_77695e1a8767"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_79832b94ee99"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_79e4c53759b0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_7aa3513758e8"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_7c63901f7d11"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_7d829259a0c6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_7d87b68c60bd"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_87eca28ab48d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8895500da72b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_8ceb55fba500"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8dca82861c58"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_909a82151fe1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_91d25f0a717d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_93acc7fbae89"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_953c00c04a83"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_95b1a264329d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_97911b0ac0f0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_9827a16326de"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_99ebd867586f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_9a7f8344eace"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_9aeeecc9f20c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_9b23ee28564e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_9b631d3e356b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_9bd55b7e6c34"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_9c1614454241"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_9dbcc74fb9e1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_9deb6b628a38"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_9f7c97ed7cb3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_9ff14640b665"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_a08161451eac"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_a0a9920cf3e2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_a0ea968c4673"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_a1cc1baae5e6"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_a2e650e57824"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_a2f903391efc"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_a2fd41ac0986"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_a9229315b646"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_a9859395e0a3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_aa9224e2867d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_ab019778238b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_acd3cb30d495"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_af2f33794687"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_af6f83ea1452"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_b1cebb7fc492"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_b2e497acd11c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_b699c9ef1f4b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_b8c479677c01"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b8f94d870c96"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ba02cf1bf7e6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_baaeea5cd286"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_bb7b3fc094c5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_bc67c0724b19"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_bcf4f65e7a7b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_bd03c2991aa9"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_bd28b19a974c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c07a62396ec7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c0e0597a72b0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c179d61412c4"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c2f64dd40f61"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c4d4145888e9"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c5bbe26f11da"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c5ead31b31f9"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_c6d99917d18f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c78bc1fa6a07"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c7fc4f7f54eb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c939324e9f72"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_c99c15d88f02"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c99d4d75c6b8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_caf2d1122b0a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_cb983541c7d1"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_ce39f6be11d8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ce61e0b09deb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ce920ca7872f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_cea9c66074be"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d075c07d9f28"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d1599e4618eb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d2090b918fd3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d240b8fe0d46"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.3333333333333333,
+   "status": "ok",
+   "task_id": "t_d36a66e7f2b8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d6617c7b9cc1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d72293cad33a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d730568724de"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d92e4d9572fc"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_da7c7e157dac"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_dda41e6c1f01"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_de543870e0a7"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_df946f00a571"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_e0bb666993ad"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.3333333333333333,
+   "status": "ok",
+   "task_id": "t_e0e481b58760"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_e42351bd9cae"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e557f6e1804b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_e828a5734e69"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ea6f491ded1e"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_eb6d785a1efb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_eba577d5c422"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ef1adab2f9a3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f19f426b21e5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f2cf6b2d0b0e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f362a5703f6d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f4ebe21edf4f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f6f1d87c3f0a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_fbc212bbf2d4"
+  }
+ ],
+ "step3_text_only_textB": [
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_01789dd69803"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_02c2b0ad5742"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_06133af357be"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_07bb8dc9bc3d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_0808dcb438e0"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_097cfa9d2ac8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0c353f3d276e"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_11465a789e6d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_11de1e9d18e7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_15a94adfa189"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_15fae8190dc7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1683170f4010"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_19d7d0ad72ce"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1ac262f679f5"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [
+    "TK-102"
+   ],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_1b2c894bb9bd"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_1d09f789d9bf"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_1dca85771c98"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_23cdbce201b0"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_272b848eda0b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_28661942b59d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_28d2a6d572f0"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_2e39d938064b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_2e419985ffb5"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_2e54be23caa2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [
+    "TK-420"
+   ],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_2f3dbe96b250"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_30220863a78f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_30bb2e860773"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_43279052949e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_450bfc63add6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_459e5b460c9f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_468a1f33e387"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_49ecc1dc742d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_4a48a8416c1f"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4c3b13d2c331"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_4dc786dede5b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_54ae84cab1f2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_54afcc62802b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_5a3130275daa"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_5fa0e351f0fb"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_6394517bd771"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_6502f6154dc5"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_65260f5b380c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_690ea041109c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_6e0f79036bdb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_6f43a37df569"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_71d072d6458c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_7a97a91b9be2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_81f1e5226a24"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_84031029c11d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_87e291c94b17"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_897cfeae8f68"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_8c7a272ff046"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8d9d68d12719"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_8db08fb0c295"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_90f676ba2e52"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_917df8024a09"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_929736f559b7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_97ea0c79938b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_98068e6dc241"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_a0653f4088c4"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_a64c748b0110"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_a74e72ac8d0b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ab6c7f821961"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ab8d38e32dac"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_ac1a127c203e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ae9fd04de04b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_af728ca8c6b1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b1a1e013144c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b6bc6c99a73a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_bc18894cfe3f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_be655e212071"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_be8da21b1dc5"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c1ff48fad9fa"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c48ea4964c5a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c4f07a725f8b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_c6e9ff7dbd48"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_c7418f0dc96c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_c81ed3f673fe"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_c84a76277bd1"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d1fc2ee182e7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d477a1039d38"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d4bce60e02d2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d4d1d9583da1"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_db12c8f5c8f4"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_df42adb2311d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [
+    "TK-632"
+   ],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_e2f8f005e023"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_e738ad2b86b3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e73a0c629fbf"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e94c4137ae44"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ea573b6f3c8a"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_ebc00ff6712c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_edcb7142bbce"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_efc623aa1ec0"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_f1248f12c1fe"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f245d7eb7343"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f4bccdee1f26"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [
+    "TK-202"
+   ],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_f70264b8d4e5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fad1eba7adf7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fe7cad7085c3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fe888963b508"
+  }
+ ],
+ "step4_image_textB": [
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_01789dd69803"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_02c2b0ad5742"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_06133af357be"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_07bb8dc9bc3d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0808dcb438e0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_097cfa9d2ac8"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_0c353f3d276e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_11465a789e6d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_11de1e9d18e7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_15a94adfa189"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_15fae8190dc7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1683170f4010"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_19d7d0ad72ce"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1ac262f679f5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1b2c894bb9bd"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1d09f789d9bf"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_1dca85771c98"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_23cdbce201b0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_272b848eda0b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_28661942b59d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_28d2a6d572f0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_2e39d938064b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2e419985ffb5"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_2e54be23caa2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2f3dbe96b250"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_30220863a78f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_30bb2e860773"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_43279052949e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_450bfc63add6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_459e5b460c9f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_468a1f33e387"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_49ecc1dc742d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_4a48a8416c1f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4c3b13d2c331"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_4dc786dede5b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_54ae84cab1f2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_54afcc62802b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_5a3130275daa"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_5fa0e351f0fb"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_6394517bd771"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_6502f6154dc5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_65260f5b380c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_690ea041109c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_6e0f79036bdb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_6f43a37df569"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_71d072d6458c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_7a97a91b9be2"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_81f1e5226a24"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_84031029c11d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_87e291c94b17"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_897cfeae8f68"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8c7a272ff046"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8d9d68d12719"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_8db08fb0c295"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_90f676ba2e52"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_917df8024a09"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_929736f559b7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_97ea0c79938b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.3333333333333333,
+   "status": "ok",
+   "task_id": "t_98068e6dc241"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_a0653f4088c4"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_a64c748b0110"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_a74e72ac8d0b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ab6c7f821961"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ab8d38e32dac"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ac1a127c203e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ae9fd04de04b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_af728ca8c6b1"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b1a1e013144c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b6bc6c99a73a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_bc18894cfe3f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_be655e212071"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_be8da21b1dc5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c1ff48fad9fa"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c48ea4964c5a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c4f07a725f8b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_c6e9ff7dbd48"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c7418f0dc96c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_c81ed3f673fe"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_c84a76277bd1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d1fc2ee182e7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d477a1039d38"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d4bce60e02d2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d4d1d9583da1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_db12c8f5c8f4"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_df42adb2311d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_e2f8f005e023"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e738ad2b86b3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e73a0c629fbf"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e94c4137ae44"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ea573b6f3c8a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ebc00ff6712c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_edcb7142bbce"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_efc623aa1ec0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f1248f12c1fe"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f245d7eb7343"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f4bccdee1f26"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f70264b8d4e5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fad1eba7adf7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fe7cad7085c3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fe888963b508"
+  }
+ ],
+ "step5_image_levels": [
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_01789dd69803"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_02c2b0ad5742"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_074e216a35ab"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_07bb8dc9bc3d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0808dcb438e0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_08edec6d8c03"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_097cfa9d2ac8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_0a62e8528a83"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_0c91ffed021f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_11160f11848d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_11465a789e6d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_15fae8190dc7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1615efa68b50"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_161aaf4f98a4"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1683170f4010"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_19d7d0ad72ce"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1bde53e67362"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_1bf19bddb153"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_1d09f789d9bf"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_23927b04e866"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_23cdbce201b0"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_2466aa3b7570"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_272b848eda0b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_28661942b59d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_28d2a6d572f0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_2e39d938064b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_2e419985ffb5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_30220863a78f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_30bb2e860773"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_341f0c9dd4bf"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_351a804639cb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3679aed4805e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_37084b6defa7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_37f0f61d87e4"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_396791a2c76b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3c41a14fb2ed"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3c5275cc951a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3d1b5796b31f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3e092472aff3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3ed74a5905a8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_3f3cb424dff7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4094ec80f2c6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_43279052949e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_450bfc63add6"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_459e5b460c9f"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_45fffd2985df"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_468a1f33e387"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_495878fd1147"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_49f0c1e06640"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4b8d43cb4b94"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4c3b13d2c331"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4d01adb65f66"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4d3d0a42dbe9"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_4dc786dede5b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_4f488525820d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_54ae84cab1f2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_54afcc62802b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_576a042734e3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_57e7bb535663"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_587f3a0379ba"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_5ad4bb58b84b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_5ee610a85db4"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_5fa0e351f0fb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_61f0ee94fa73"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_6265cee3cea3"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_6394517bd771"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_6502f6154dc5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_65260f5b380c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_6e0f79036bdb"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_6f43a37df569"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_767dc6b10b87"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_78b884033e7a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_7a6ecd09fc9a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_7a97a91b9be2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_7c10e5cc4d99"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_7da1833c6da7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_7dd94c5a3f1c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_7fde7a0f9021"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_827d3da991ff"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_8352cc8ea400"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8448b6092d10"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_864dade880e2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_87e291c94b17"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_897cfeae8f68"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_8a1bb05a0253"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_8c04fe9ce786"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8c7a272ff046"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_8d9d68d12719"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_917df8024a09"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_929736f559b7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_93137d0c2e87"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_9360aef15e91"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_950deaca2dd5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_96e36dd641f7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_99344254b62f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_9df3cd766b43"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_9ea51bbbb1c0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_a1eedd522223"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_a47bd640293c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ab6c7f821961"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ac1a127c203e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ac357bf6371d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ae9fd04de04b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_af728ca8c6b1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b09e5ee55737"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b6041d5cf2d0"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b6164cbee041"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b69d73c4235b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b6bc6c99a73a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_b83065575845"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_bc18894cfe3f"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_be8da21b1dc5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_bf1ed763733d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c2d30509e4c8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c32810b869c7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c361453cfbf5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c48ea4964c5a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c4f07a725f8b"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c50b104335a6"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_c6e9ff7dbd48"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c720c8d2d8f8"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_c7418f0dc96c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_c84a76277bd1"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_c85b156cf640"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_d477a1039d38"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d4bce60e02d2"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_d8562f2d991e"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_db46dbcaca61"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_df42adb2311d"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e1db231e4532"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_e2f8f005e023"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e738ad2b86b3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_e73a0c629fbf"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ea573b6f3c8a"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ea738b0ab31c"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ea7f4c2bf4aa"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ed01acdc560c"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_eecaab2043ac"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_ef9656d97c6d"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.0,
+   "status": "ok",
+   "task_id": "t_efc623aa1ec0"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f245d7eb7343"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": [],
+   "jaccard": 0.5,
+   "status": "ok",
+   "task_id": "t_f408b973c065"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f45d24384c6b"
+  },
+  {
+   "correct": false,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f4bccdee1f26"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f70264b8d4e5"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_f744c33acf63"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_f93da8660fee"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fad1eba7adf7"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": null,
+   "jaccard": null,
+   "status": "ok",
+   "task_id": "t_fe7cad7085c3"
+  },
+  {
+   "correct": true,
+   "hallucinated_labels": [],
+   "jaccard": 1.0,
+   "status": "ok",
+   "task_id": "t_ffe5881dd3cc"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "n_issues": 0,
+  "checks_run": {
+    "answerability": 498,
+    "correspondence": 240,
+    "counterfactual": 90,
+    "files": 240,
+    "geometry": 240,
+    "image_checksum": 498,
+    "leakage": 498,
+    "manifest_hashes": 1,
+    "matched_groups": 37,
+    "pixels": 240,
+    "question_text": 498,
+    "reference_solver_a": 498,
+    "reference_solver_b": 498,
+    "schema": 498,
+    "unique_ids": 1
+  },
+  "failed_checks": {}
+}

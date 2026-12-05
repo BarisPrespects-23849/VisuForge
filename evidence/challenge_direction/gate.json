@@ -1,0 +1,1463 @@
+{
+  "all_graph_tasks": {
+    "always_no_or_none": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "always_yes_or_nonempty": {
+      "accuracy": 0.5,
+      "correct": 16,
+      "n": 32
+    },
+    "dominant_arrow_direction": {
+      "accuracy": 0.5556,
+      "correct": 20,
+      "n": 36
+    },
+    "layout_E": {
+      "accuracy": 0.5278,
+      "correct": 19,
+      "n": 36
+    },
+    "layout_N": {
+      "accuracy": 0.4722,
+      "correct": 17,
+      "n": 36
+    },
+    "layout_S": {
+      "accuracy": 0.4722,
+      "correct": 17,
+      "n": 36
+    },
+    "layout_W": {
+      "accuracy": 0.5278,
+      "correct": 19,
+      "n": 36
+    },
+    "lone_tank_source": {
+      "accuracy": 0.5278,
+      "correct": 19,
+      "n": 36
+    },
+    "ltr_ignore_closed": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "majority_dev": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "majority_in_sample": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "per_band_orientation_oracle": {
+      "accuracy": 0.8889,
+      "correct": 32,
+      "n": 36
+    },
+    "per_scene_best_orientation": {
+      "accuracy": 0.7778,
+      "correct": 28,
+      "n": 36
+    },
+    "question_only": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "spatial_proximity": {
+      "accuracy": 0.5833,
+      "correct": 21,
+      "n": 36
+    },
+    "undirected": {
+      "accuracy": 0.4722,
+      "correct": 17,
+      "n": 36
+    }
+  },
+  "balance": {
+    "count_answers": {
+      "0": 1,
+      "2": 1,
+      "4": 1,
+      "6": 1
+    },
+    "direction_sensitive_flow_no": 16,
+    "direction_sensitive_flow_yes": 16,
+    "flow_no": 16,
+    "flow_yes": 16,
+    "set_answer_sizes_0_1_2plus": [
+      2,
+      1,
+      1
+    ]
+  },
+  "by_band_orientation": {
+    "E": {
+      "always_no_or_none": {
+        "accuracy": 0.4,
+        "correct": 4,
+        "n": 10
+      },
+      "always_yes_or_nonempty": {
+        "accuracy": 0.625,
+        "correct": 5,
+        "n": 8
+      },
+      "dominant_arrow_direction": {
+        "accuracy": 0.8,
+        "correct": 8,
+        "n": 10
+      },
+      "layout_E": {
+        "accuracy": 0.8,
+        "correct": 8,
+        "n": 10
+      },
+      "layout_N": {
+        "accuracy": 0.3,
+        "correct": 3,
+        "n": 10
+      },
+      "layout_S": {
+        "accuracy": 0.4,
+        "correct": 4,
+        "n": 10
+      },
+      "layout_W": {
+        "accuracy": 0.2,
+        "correct": 2,
+        "n": 10
+      },
+      "lone_tank_source": {
+        "accuracy": 0.6,
+        "correct": 6,
+        "n": 10
+      },
+      "ltr_ignore_closed": {
+        "accuracy": 0.8,
+        "correct": 8,
+        "n": 10
+      },
+      "majority_dev": {
+        "accuracy": 0.4,
+        "correct": 4,
+        "n": 10
+      },
+      "majority_in_sample": {
+        "accuracy": 0.4,
+        "correct": 4,
+        "n": 10
+      },
+      "per_band_orientation_oracle": {
+        "accuracy": 0.9,
+        "correct": 9,
+        "n": 10
+      },
+      "per_scene_best_orientation": {
+        "accuracy": 1.0,
+        "correct": 10,
+        "n": 10
+      },
+      "question_only": {
+        "accuracy": 0.4,
+        "correct": 4,
+        "n": 10
+      },
+      "spatial_proximity": {
+        "accuracy": 0.7,
+        "correct": 7,
+        "n": 10
+      },
+      "undirected": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      }
+    },
+    "N": {
+      "always_no_or_none": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "always_yes_or_nonempty": {
+        "accuracy": 0.375,
+        "correct": 3,
+        "n": 8
+      },
+      "dominant_arrow_direction": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "layout_E": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "layout_N": {
+        "accuracy": 0.7778,
+        "correct": 7,
+        "n": 9
+      },
+      "layout_S": {
+        "accuracy": 0.2222,
+        "correct": 2,
+        "n": 9
+      },
+      "layout_W": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "lone_tank_source": {
+        "accuracy": 0.4444,
+        "correct": 4,
+        "n": 9
+      },
+      "ltr_ignore_closed": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "majority_dev": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "majority_in_sample": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "per_band_orientation_oracle": {
+        "accuracy": 0.8889,
+        "correct": 8,
+        "n": 9
+      },
+      "per_scene_best_orientation": {
+        "accuracy": 0.8889,
+        "correct": 8,
+        "n": 9
+      },
+      "question_only": {
+        "accuracy": 0.5556,
+        "correct": 5,
+        "n": 9
+      },
+      "spatial_proximity": {
+        "accuracy": 0.8889,
+        "correct": 8,
+        "n": 9
+      },
+      "undirected": {
+        "accuracy": 0.4444,
+        "correct": 4,
+        "n": 9
+      }
+    },
+    "S": {
+      "always_no_or_none": {
+        "accuracy": 0.5714,
+        "correct": 4,
+        "n": 7
+      },
+      "always_yes_or_nonempty": {
+        "accuracy": 0.5,
+        "correct": 3,
+        "n": 6
+      },
+      "dominant_arrow_direction": {
+        "accuracy": 0.4286,
+        "correct": 3,
+        "n": 7
+      },
+      "layout_E": {
+        "accuracy": 0.5714,
+        "correct": 4,
+        "n": 7
+      },
+      "layout_N": {
+        "accuracy": 0.1429,
+        "correct": 1,
+        "n": 7
+      },
+      "layout_S": {
+        "accuracy": 0.8571,
+        "correct": 6,
+        "n": 7
+      },
+      "layout_W": {
+        "accuracy": 0.5714,
+        "correct": 4,
+        "n": 7
+      },
+      "lone_tank_source": {
+        "accuracy": 0.4286,
+        "correct": 3,
+        "n": 7
+      },
+      "ltr_ignore_closed": {
+        "accuracy": 0.4286,
+        "correct": 3,
+        "n": 7
+      },
+      "majority_dev": {
+        "accuracy": 0.5714,
+        "correct": 4,
+        "n": 7
+      },
+      "majority_in_sample": {
+        "accuracy": 0.5714,
+        "correct": 4,
+        "n": 7
+      },
+      "per_band_orientation_oracle": {
+        "accuracy": 0.8571,
+        "correct": 6,
+        "n": 7
+      },
+      "per_scene_best_orientation": {
+        "accuracy": 0.5714,
+        "correct": 4,
+        "n": 7
+      },
+      "question_only": {
+        "accuracy": 0.5714,
+        "correct": 4,
+        "n": 7
+      },
+      "spatial_proximity": {
+        "accuracy": 0.7143,
+        "correct": 5,
+        "n": 7
+      },
+      "undirected": {
+        "accuracy": 0.4286,
+        "correct": 3,
+        "n": 7
+      }
+    },
+    "W": {
+      "always_no_or_none": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      },
+      "always_yes_or_nonempty": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      },
+      "dominant_arrow_direction": {
+        "accuracy": 0.4,
+        "correct": 4,
+        "n": 10
+      },
+      "layout_E": {
+        "accuracy": 0.2,
+        "correct": 2,
+        "n": 10
+      },
+      "layout_N": {
+        "accuracy": 0.6,
+        "correct": 6,
+        "n": 10
+      },
+      "layout_S": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      },
+      "layout_W": {
+        "accuracy": 0.8,
+        "correct": 8,
+        "n": 10
+      },
+      "lone_tank_source": {
+        "accuracy": 0.6,
+        "correct": 6,
+        "n": 10
+      },
+      "ltr_ignore_closed": {
+        "accuracy": 0.2,
+        "correct": 2,
+        "n": 10
+      },
+      "majority_dev": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      },
+      "majority_in_sample": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      },
+      "per_band_orientation_oracle": {
+        "accuracy": 0.9,
+        "correct": 9,
+        "n": 10
+      },
+      "per_scene_best_orientation": {
+        "accuracy": 0.6,
+        "correct": 6,
+        "n": 10
+      },
+      "question_only": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      },
+      "spatial_proximity": {
+        "accuracy": 0.1,
+        "correct": 1,
+        "n": 10
+      },
+      "undirected": {
+        "accuracy": 0.5,
+        "correct": 5,
+        "n": 10
+      }
+    }
+  },
+  "chance": 0.5,
+  "dataset": "outputs/challenge_direction",
+  "definition_direction_sensitive": "graph-family task tagged reverse_direction (answer changes if every arrow is reversed) or ignore_direction (answer changes if pipes are read both ways)",
+  "direction_sensitive": {
+    "always_no_or_none": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "always_yes_or_nonempty": {
+      "accuracy": 0.5,
+      "correct": 16,
+      "n": 32
+    },
+    "dominant_arrow_direction": {
+      "accuracy": 0.5556,
+      "correct": 20,
+      "n": 36
+    },
+    "layout_E": {
+      "accuracy": 0.5278,
+      "correct": 19,
+      "n": 36
+    },
+    "layout_N": {
+      "accuracy": 0.4722,
+      "correct": 17,
+      "n": 36
+    },
+    "layout_S": {
+      "accuracy": 0.4722,
+      "correct": 17,
+      "n": 36
+    },
+    "layout_W": {
+      "accuracy": 0.5278,
+      "correct": 19,
+      "n": 36
+    },
+    "lone_tank_source": {
+      "accuracy": 0.5278,
+      "correct": 19,
+      "n": 36
+    },
+    "ltr_ignore_closed": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "majority_dev": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "majority_in_sample": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "per_band_orientation_oracle": {
+      "accuracy": 0.8889,
+      "correct": 32,
+      "n": 36
+    },
+    "per_scene_best_orientation": {
+      "accuracy": 0.7778,
+      "correct": 28,
+      "n": 36
+    },
+    "question_only": {
+      "accuracy": 0.5,
+      "correct": 18,
+      "n": 36
+    },
+    "spatial_proximity": {
+      "accuracy": 0.5833,
+      "correct": 21,
+      "n": 36
+    },
+    "undirected": {
+      "accuracy": 0.4722,
+      "correct": 17,
+      "n": 36
+    }
+  },
+  "gate": {
+    "failures": [],
+    "pass": true
+  },
+  "ignore_direction_tagged_only": {
+    "always_no_or_none": {
+      "accuracy": 0.9474,
+      "correct": 18,
+      "n": 19
+    },
+    "always_yes_or_nonempty": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "n": 16
+    },
+    "dominant_arrow_direction": {
+      "accuracy": 0.6842,
+      "correct": 13,
+      "n": 19
+    },
+    "layout_E": {
+      "accuracy": 0.7895,
+      "correct": 15,
+      "n": 19
+    },
+    "layout_N": {
+      "accuracy": 0.6316,
+      "correct": 12,
+      "n": 19
+    },
+    "layout_S": {
+      "accuracy": 0.6842,
+      "correct": 13,
+      "n": 19
+    },
+    "layout_W": {
+      "accuracy": 0.7368,
+      "correct": 14,
+      "n": 19
+    },
+    "lone_tank_source": {
+      "accuracy": 0.5789,
+      "correct": 11,
+      "n": 19
+    },
+    "ltr_ignore_closed": {
+      "accuracy": 0.7368,
+      "correct": 14,
+      "n": 19
+    },
+    "majority_dev": {
+      "accuracy": 0.9474,
+      "correct": 18,
+      "n": 19
+    },
+    "majority_in_sample": {
+      "accuracy": 0.9474,
+      "correct": 18,
+      "n": 19
+    },
+    "per_band_orientation_oracle": {
+      "accuracy": 0.7895,
+      "correct": 15,
+      "n": 19
+    },
+    "per_scene_best_orientation": {
+      "accuracy": 0.8421,
+      "correct": 16,
+      "n": 19
+    },
+    "question_only": {
+      "accuracy": 0.9474,
+      "correct": 18,
+      "n": 19
+    },
+    "spatial_proximity": {
+      "accuracy": 0.6316,
+      "correct": 12,
+      "n": 19
+    },
+    "undirected": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "n": 19
+    }
+  },
+  "n_direction_sensitive": 36,
+  "n_graph_tasks": 36,
+  "n_tasks": 40,
+  "pairs_both_correct": {
+    "always_no_or_none": {
+      "both_correct": 2,
+      "n_pairs": 16
+    },
+    "always_yes_or_nonempty": {
+      "both_correct": 2,
+      "n_pairs": 16
+    },
+    "dominant_arrow_direction": {
+      "both_correct": 6,
+      "n_pairs": 16
+    },
+    "layout_E": {
+      "both_correct": 3,
+      "n_pairs": 16
+    },
+    "layout_N": {
+      "both_correct": 3,
+      "n_pairs": 16
+    },
+    "layout_S": {
+      "both_correct": 2,
+      "n_pairs": 16
+    },
+    "layout_W": {
+      "both_correct": 4,
+      "n_pairs": 16
+    },
+    "lone_tank_source": {
+      "both_correct": 4,
+      "n_pairs": 16
+    },
+    "ltr_ignore_closed": {
+      "both_correct": 3,
+      "n_pairs": 16
+    },
+    "majority_dev": {
+      "both_correct": 2,
+      "n_pairs": 16
+    },
+    "majority_in_sample": {
+      "both_correct": 2,
+      "n_pairs": 16
+    },
+    "per_band_orientation_oracle": {
+      "both_correct": 12,
+      "n_pairs": 16
+    },
+    "per_scene_best_orientation": {
+      "both_correct": 11,
+      "n_pairs": 16
+    },
+    "question_only": {
+      "both_correct": 2,
+      "n_pairs": 16
+    },
+    "spatial_proximity": {
+      "both_correct": 7,
+      "n_pairs": 16
+    },
+    "undirected": {
+      "both_correct": 2,
+      "n_pairs": 16
+    }
+  },
+  "per_task": {
+    "t_0190bcc3d64a": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": false,
+      "group": "pr_14067f8c6f6d",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": false,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_047d571d3c40": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "pr_e5d9f3bbd21f",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_11ff8699fc12": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": null,
+      "dominant_arrow_direction": false,
+      "group": null,
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": false,
+      "undirected": false
+    },
+    "t_29441171827b": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": false,
+      "group": "rv_483557325844",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": true,
+      "spatial_proximity": false,
+      "undirected": false
+    },
+    "t_298b081cd33b": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "rv_32dd53bc3d63",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": true,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_3744695cdd37": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "pr_0792ce1c8c53",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": false,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_3b20074fc21f": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": null,
+      "dominant_arrow_direction": false,
+      "group": null,
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_4022ccbe6a10": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "rv_2abf0ea8937e",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_40ce33104f2f": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "rv_0a117084403f",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": true,
+      "spatial_proximity": false,
+      "undirected": false
+    },
+    "t_43dedb881a07": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "rv_0a117084403f",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_447b77d47708": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "pr_9167d3eca123",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_4a4081e05184": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": false,
+      "group": "rv_2abf0ea8937e",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_5023ffbd8e96": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": null,
+      "dominant_arrow_direction": true,
+      "group": null,
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": true,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_56d5b8621c79": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "rv_559181af96a8",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_63227b8d48c0": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": null,
+      "dominant_arrow_direction": true,
+      "group": null,
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": false,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": false,
+      "undirected": false
+    },
+    "t_63ec7bcf10f9": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "rv_483557325844",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_6849ed9ae593": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "rv_559181af96a8",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": true,
+      "layout_W": false,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_7cc328555cf2": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "pr_c88d4d09e42a",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": false,
+      "undirected": false
+    },
+    "t_844c3085270c": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "pr_0792ce1c8c53",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_84c5d13b5c74": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "pr_9167d3eca123",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_88cd573b1c04": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "pr_82cf19051b90",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": true,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_9495faba10b2": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": true,
+      "group": "rv_32dd53bc3d63",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": true,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_979fd0a5ec68": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": true,
+      "group": "rv_8f29d93170c5",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_ae58a72a542c": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "rv_8f29d93170c5",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_b156da2e1a7b": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": false,
+      "group": "rv_8b32d031ce6a",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_bbc318fd065e": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": true,
+      "group": "rv_434f687fedab",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": false,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_bd61eba17de3": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": true,
+      "group": "pr_5a97e3a27051",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    },
+    "t_c542d25ff907": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": true,
+      "group": "pr_5a97e3a27051",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_ca77614a4794": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "pr_e5d9f3bbd21f",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_cbb2865e455c": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "pr_82cf19051b90",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": false,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": false,
+      "undirected": false
+    },
+    "t_ce47ba40a7e1": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": false,
+      "group": "pr_4145e46759f2",
+      "layout_E": true,
+      "layout_N": true,
+      "layout_S": true,
+      "layout_W": false,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": false,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_cee0ff6bda90": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": true,
+      "group": "pr_4145e46759f2",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": false,
+      "layout_W": true,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_d72823e3c98a": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": true,
+      "group": "pr_14067f8c6f6d",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": false,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": false,
+      "spatial_proximity": false,
+      "undirected": true
+    },
+    "t_d7bc49feb228": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "rv_434f687fedab",
+      "layout_E": true,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": true,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": true,
+      "spatial_proximity": true,
+      "undirected": false
+    },
+    "t_eecd67112604": {
+      "always_no_or_none": true,
+      "always_yes_or_nonempty": false,
+      "dominant_arrow_direction": true,
+      "group": "pr_c88d4d09e42a",
+      "layout_E": false,
+      "layout_N": true,
+      "layout_S": true,
+      "layout_W": true,
+      "lone_tank_source": true,
+      "ltr_ignore_closed": false,
+      "majority_dev": true,
+      "majority_in_sample": true,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": true,
+      "question_only": true,
+      "spatial_proximity": false,
+      "undirected": false
+    },
+    "t_ffed13fb6d89": {
+      "always_no_or_none": false,
+      "always_yes_or_nonempty": true,
+      "dominant_arrow_direction": false,
+      "group": "rv_8b32d031ce6a",
+      "layout_E": false,
+      "layout_N": false,
+      "layout_S": true,
+      "layout_W": false,
+      "lone_tank_source": false,
+      "ltr_ignore_closed": false,
+      "majority_dev": false,
+      "majority_in_sample": false,
+      "per_band_orientation_oracle": true,
+      "per_scene_best_orientation": false,
+      "question_only": false,
+      "spatial_proximity": true,
+      "undirected": true
+    }
+  },
+  "role": "Challenge shortcut gate: idealised readers on scene files; dataset properties, NOT model results.",
+  "shortcut_report_summary": {
+    "majority_from_dev": {
+      "layout_prior": {
+        "direction_sensitive": 0.7894736842105263,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.5277777777777778,
+        "overall_n_applicable": 36
+      },
+      "legend_inclusive": {
+        "direction_sensitive": null,
+        "direction_sensitive_n_applicable": 0,
+        "flow": null,
+        "overall": 0.0,
+        "overall_n_applicable": 4
+      },
+      "ltr_ignore_closed": {
+        "direction_sensitive": 0.7368421052631579,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.5,
+        "overall_n_applicable": 36
+      },
+      "majority": {
+        "direction_sensitive": 0.9473684210526315,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.475,
+        "overall_n_applicable": 40
+      },
+      "question_only": {
+        "direction_sensitive": 0.9473684210526315,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.45,
+        "overall_n_applicable": 40
+      },
+      "spatial_proximity": {
+        "direction_sensitive": 0.631578947368421,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.59375,
+        "overall": 0.5833333333333334,
+        "overall_n_applicable": 36
+      },
+      "undirected": {
+        "direction_sensitive": 0.0,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.4722222222222222,
+        "overall_n_applicable": 36
+      }
+    },
+    "majority_in_sample": {
+      "layout_prior": {
+        "direction_sensitive": 0.7894736842105263,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.5277777777777778,
+        "overall_n_applicable": 36
+      },
+      "legend_inclusive": {
+        "direction_sensitive": null,
+        "direction_sensitive_n_applicable": 0,
+        "flow": null,
+        "overall": 0.0,
+        "overall_n_applicable": 4
+      },
+      "ltr_ignore_closed": {
+        "direction_sensitive": 0.7368421052631579,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.5,
+        "overall_n_applicable": 36
+      },
+      "majority": {
+        "direction_sensitive": 0.9473684210526315,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.475,
+        "overall_n_applicable": 40
+      },
+      "question_only": {
+        "direction_sensitive": 0.9473684210526315,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.55,
+        "overall_n_applicable": 40
+      },
+      "spatial_proximity": {
+        "direction_sensitive": 0.631578947368421,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.59375,
+        "overall": 0.5833333333333334,
+        "overall_n_applicable": 36
+      },
+      "undirected": {
+        "direction_sensitive": 0.0,
+        "direction_sensitive_n_applicable": 19,
+        "flow": 0.5,
+        "overall": 0.4722222222222222,
+        "overall_n_applicable": 36
+      }
+    }
+  },
+  "threshold": 0.6
+}

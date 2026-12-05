@@ -1,0 +1,112 @@
+{
+  "config": {
+    "counterfactual": {
+      "enabled": true,
+      "invariance_pairs": 30,
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "master_seed": 20261206,
+      "sensitivity_pairs": 60
+    },
+    "dataset": {
+      "master_seed": 20261206,
+      "name": "visuforge-bench-v1",
+      "split": "test"
+    },
+    "levels": [
+      {
+        "level": 1,
+        "scenes": 12
+      },
+      {
+        "level": 2,
+        "scenes": 12
+      },
+      {
+        "level": 3,
+        "scenes": 12
+      },
+      {
+        "level": 4,
+        "scenes": 12
+      },
+      {
+        "level": 5,
+        "scenes": 12
+      }
+    ],
+    "tasks": {
+      "families": [
+        "count",
+        "flow",
+        "reach_set",
+        "route_gates",
+        "bottleneck",
+        "isolation"
+      ],
+      "matched_slot": true,
+      "per_scene": 4
+    }
+  },
+  "config_sha256": "809469fbef2fd0946bafc12ffcd224189c2b753d20bdd04522a3b8cc992cac08",
+  "counts": {
+    "by_family": {
+      "bottleneck": 7,
+      "count": 59,
+      "flow": 124,
+      "isolation": 131,
+      "reach_set": 134,
+      "route_gates": 43
+    },
+    "by_level": {
+      "1": 56,
+      "2": 122,
+      "3": 120,
+      "4": 105,
+      "5": 95
+    },
+    "matched_groups": {
+      "crossing_as_junction": 9,
+      "ignore_direction": 11,
+      "ignore_state": 17
+    },
+    "pairs": 90,
+    "scenes": 240,
+    "tasks_accepted": 498,
+    "tasks_quarantined": 0,
+    "tasks_total": 498,
+    "with_traps": 256
+  },
+  "generator_version": "0.1.0",
+  "git_sha": "7411502428bcc0037b1f60b401fb1f7b79d339ae",
+  "hashes": {
+    "images": "733024a3c390b36cb49a73d3cce3ddfb0b65492a8ac3ec0c5381302496c55422",
+    "private_tasks": "e6ceb5c4a63c1f91b16b903265a3663ffc10e31f02336645ce27923701981ec7",
+    "public_tasks": "58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5",
+    "scenes": "a0a987cb4d9d669a07fff944c833eee24a4edc8d17cefd04c7c00b7059a629ed"
+  },
+  "master_seed": 20261206,
+  "python": "3.12.1",
+  "scene_rejections": {
+    "GenerationError: layout failed after 25 tries": 36,
+    "GenerationError: too many components (19)": 1,
+    "GenerationError: too many components (23)": 1,
+    "GenerationError: too many components (24)": 3,
+    "GenerationError: too many components (25)": 3,
+    "GenerationError: too many components (26)": 5,
+    "GenerationError: too many components (27)": 1,
+    "GenerationError: too many components (28)": 3,
+    "GenerationError: too many components (32)": 2,
+    "cf_base_generation": 32,
+    "cf_base_render_validation": 5,
+    "cf_orphan_component": 103,
+    "render_validation": 4
+  },
+  "schema_version": "1.0",
+  "seed_derivation": "derive_seed(master_seed, split, level, attempt) = sha256 -> 63-bit int",
+  "split": "test"
+}

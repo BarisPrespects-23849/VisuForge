@@ -1,0 +1,12 @@
+# cross-platform determinism check, 2026-12-03T17:55:55Z, git f2d140789311497ea85c99a1141cca446239fe68
+# host: Darwin 27.2.0 arm64, 3.12.1 (darwin)
+$ uv run visuforge generate --config configs/benchmark.toml --out /var/folders/1h/zs2tvx_x1qq33wtndbxd9j_w0000gn/T/tmp.PM1NSSBJqN/host --force
+host        images=733024a3c390b36cb49a73d3cce3ddfb0b65492a8ac3ec0c5381302496c55422 private_tasks=e6ceb5c4a63c1f91b16b903265a3663ffc10e31f02336645ce27923701981ec7 public_tasks=58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5 scenes=a0a987cb4d9d669a07fff944c833eee24a4edc8d17cefd04c7c00b7059a629ed
+$ docker build --platform linux/arm64 -t visuforge:xplat-f2d14078-linux-arm64 .
+$ docker run --rm --platform linux/arm64 -v <tmp>:/app/outputs visuforge:xplat-f2d14078-linux-arm64 generate --config configs/benchmark.toml --out outputs/bench --force
+container   [Linux 6.12.76-linuxkit aarch64] images=733024a3c390b36cb49a73d3cce3ddfb0b65492a8ac3ec0c5381302496c55422 private_tasks=e6ceb5c4a63c1f91b16b903265a3663ffc10e31f02336645ce27923701981ec7 public_tasks=58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5 scenes=a0a987cb4d9d669a07fff944c833eee24a4edc8d17cefd04c7c00b7059a629ed
+result      MATCH (all four hashes)
+$ docker build --platform linux/amd64 -t visuforge:xplat-f2d14078-linux-amd64 .
+$ docker run --rm --platform linux/amd64 -v <tmp>:/app/outputs visuforge:xplat-f2d14078-linux-amd64 generate --config configs/benchmark.toml --out outputs/bench --force
+container   [Linux 6.12.76-linuxkit x86_64] images=733024a3c390b36cb49a73d3cce3ddfb0b65492a8ac3ec0c5381302496c55422 private_tasks=e6ceb5c4a63c1f91b16b903265a3663ffc10e31f02336645ce27923701981ec7 public_tasks=58f1ff00062a56a6ba12e5eb79ba36c5ddd96155320b72e8e012a051328a11d5 scenes=a0a987cb4d9d669a07fff944c833eee24a4edc8d17cefd04c7c00b7059a629ed
+result      MATCH (all four hashes)

@@ -1,0 +1,42 @@
+# command: cd rust/verifier && cargo test --release --locked
+# date: 2026-12-03T08:45:15Z; rustc 1.100.1 (20ddd0171 2026-11-25) (Homebrew)
+    Finished `release` profile [optimized] target(s) in 0.12s
+     Running unittests src/lib.rs (target/release/build/visuforge-verify/6e501614dbb8819c/out/visuforge_verify-6e501614dbb8819c)
+
+running 11 tests
+test tests::bitset_spans_words ... ok
+test tests::direction_matters ... ok
+test tests::counts ... ok
+test tests::closed_valve_blocks_but_is_reachable ... ok
+test tests::isolation_set ... ok
+test tests::cycles_terminate_and_reach_set_excludes_source ... ok
+test tests::route_gates_in_flow_order ... ok
+test tests::bottleneck_uniqueness ... ok
+test tests::stopped_pump_blocks_running_passes ... ok
+test tests::unique_route_vs_two_routes ... ok
+test tests::unknown_label_is_an_error ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/build/visuforge-verify/89a15e0eee9654cc/out/visuforge_verify-89a15e0eee9654cc)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fixture.rs (target/release/build/visuforge-verify/1759146768e85127/out/fixture-1759146768e85127)
+
+running 3 tests
+test library_agrees_with_every_fixture_reference ... ok
+test binary_reports_agreement_and_writes_verdicts ... ok
+test corrupted_reference_is_detected_with_exit_code_1 ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests visuforge_verify
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+# exit=0

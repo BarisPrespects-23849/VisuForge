@@ -1,0 +1,166 @@
+{
+ "t_046105740fbd": {
+  "visual_note": "TK-435 hangs off the lower branch behind two solid (closed) bow-ties, XV-146 and XV-407, so TK-975 does not currently feed it; only TK-283 depends on XV-568. The return line leaving XV-848 carries an upward arrowhead into the upper network. The model's text routes material to TK-435 along that return line, i.e. against its arrowhead, and through XV-848, which does not lead to TK-435.",
+  "reasoning_excerpt": "TK-435 (via the return line feeding into the lower junction and through open valve XV-848)"
+ },
+ "t_070a7b8bc66d": {
+  "visual_note": "XV-731, directly after TK-175, is drawn as a solid bow-tie (closed), so TK-175 currently feeds nothing and closing XV-921 changes nothing. The model's text calls XV-731 open. Flipping XV-731 alone reproduces the answer TK-807, as does ignore_state.",
+  "reasoning_excerpt": "TK-175 supplies material through open valve XV-731 to the main network."
+ },
+ "t_074e216a35ab": {
+  "visual_note": "Dense level-5 diagram with 9 dotless crossings and two instrument distractors. The response is only 'FINAL: XV-133', with no reasoning. XV-133 is an open valve in the upper right whose line heads toward TK-233, but by the drawn arrowheads it is not on any directed path from TK-634. The true cut valve, XV-169, sits directly after TK-634.",
+  "reasoning_excerpt": null
+ },
+ "t_085e4fe5c5b2": {
+  "visual_note": "TK-207 is fed only through XV-932. XV-932's inlet line descends from the loop behind the stopped pump P-609 (circle with X). The open route from TK-914 (XV-872, XV-976) meets the XV-932 line only at a dotless crossing near (740, 500). Reading that crossing as a joint, or reading P-609 as running, both give 'yes'. The response has no reasoning, so the two readings cannot be separated.",
+  "reasoning_excerpt": null
+ },
+ "t_13c9407aa89c": {
+  "visual_note": "TK-365 is fed only via XV-214 -> dot -> XV-952 (all outlined). XV-214's outlet crosses a vertical line without a dot at about x = 720. The response is only 'FINAL: none', with no reasoning, and no tested operator reproduces 'none'.",
+  "reasoning_excerpt": null
+ },
+ "t_1bde53e67362": {
+  "visual_note": "Three solid (closed) bow-ties are drawn: XV-342, XV-743 and XV-566. The model's enumeration lists all 7 valves but calls XV-566 outlined (open); XV-566 is drawn solid, next to the FI-675 instrument.",
+  "reasoning_excerpt": "XV-566: Outlined triangles"
+ },
+ "t_21055340cad9": {
+  "visual_note": "The path TK-779 -> XV-911 -> dot -> (left, then down) -> XV-887 -> TK-420 is all open and follows its arrowheads, but it threads a region with three dotless crossings. The upward arrowhead the model cites belongs to the crossing pipe that rises from the P-329 side to XV-713. It is not on the connecting pipe, which descends from the dot below XV-911.",
+  "reasoning_excerpt": "the arrow on this vertical pipe points upward (from the P-329 output line to the upper line)"
+ },
+ "t_2ed033fed1e1": {
+  "visual_note": "Reverse-pipe variant. The arrowhead on the TK-308 to XV-451 pipe points down into TK-308, so TK-308 has no outflow (reference: none). The model's text has material leaving TK-308 through XV-451. Its answer, TK-301, equals the reference of the base image t_4355e25bc3ac, which is identical except for that arrowhead. On the benchmark this counts as bidirectional reading, not as evidence about arrowhead reading (methodology §11b.3).",
+  "reasoning_excerpt": "Material leaves TK-308, passes through the open valve XV-451"
+ },
+ "t_4355e25bc3ac": {
+  "visual_note": "TK-314 is fed only from the loop behind the solid XV-474. P-671's inlet line crosses the vertical line that rises to TK-314 at about (420, 500), with no dot. The model's text says the line splits after the pump to feed both tanks; P-671's outlet in fact goes only to TK-301.",
+  "reasoning_excerpt": "after the pump, the pipe splits to feed both TK-314 and TK-301"
+ },
+ "t_4dc786dede5b": {
+  "visual_note": "TK-799 sits behind the solid (closed) XV-635. TK-899 is reached via XV-324 and the running pump P-930. The model's text calls XV-635 open and says the P-930 branch runs into the stopped P-519.",
+  "reasoning_excerpt": "Another branch goes through the open valve XV-635 directly into TK-799."
+ },
+ "t_cec8051f112d": {
+  "visual_note": "TK-502 sits behind the solid (closed) XV-473, so it is not currently fed. The model's text calls XV-473 open and claims TK-425 has a second feed via XV-382. Solver A finds that TK-425's only feed passes XV-390.",
+  "reasoning_excerpt": "Open valve XV-473 leading to TK-502."
+ },
+ "t_0190bcc3d64a": {
+  "visual_note": "Challenge reverse-pipe variant. The only arrowhead on the TK-392 to XV-813 segment points away from TK-392, toward XV-813, so both pipes at XV-813 point into it and nothing reaches TK-392. This image differs from its base only in that one arrowhead. The model's text says the arrows align.",
+  "reasoning_excerpt": "the flow direction arrows align correctly"
+ },
+ "t_29441171827b": {
+  "visual_note": "Both arrowheads on the TK-599 -> XV-597 -> TK-937 run point toward TK-937, so flow goes from TK-599 to TK-937 only. The model traces the run in the opposite direction and states that the arrows agree.",
+  "reasoning_excerpt": "Since all arrows on this path point in the direction of flow"
+ },
+ "t_bbc318fd065e": {
+  "visual_note": "Flow runs downward: TK-374 -> P-889 (running) -> dot -> XV-660 (outlined, open) -> TK-158. The answer 'no' equals the reverse-direction reader's answer, but the model's text gives a different reason: it says XV-660 is solid (closed), and XV-660 is drawn outlined. On its reverse-query counterpart t_d7bc49feb228 (TK-158 -> TK-374, reference no) the model also answered 'no', so it gave the same answer in both directions.",
+  "reasoning_excerpt": "Valve XV-660 is solid (filled), meaning it is closed and blocks flow."
+ },
+ "t_136a42175d44": {
+  "visual_note": "Correct (matched-group trap, ignore_state). Closing XV-165 cuts TK-937, which is fed via the open XV-444; TK-869 already sits behind the solid XV-840. A dotless crossing sits at XV-165's inlet, where the vertical line runs down to XV-398. The model's text reads every state on both branches correctly.",
+  "reasoning_excerpt": "Thus, the only tank that can currently receive material but would lose it is TK-937."
+ },
+ "t_953c00c04a83": {
+  "visual_note": "Toggle-gate base: XV-567, right after TK-849, is drawn solid (closed), so the reference is none. The model answered none (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_bcf4f65e7a7b": {
+  "visual_note": "Toggle-gate variant: the only change is that XV-567 is drawn outlined (open). The model's answer changed to TK-500, TK-693 (correct); both members of the pair are right.",
+  "reasoning_excerpt": null
+ },
+ "t_4fa47b67fb4f": {
+  "visual_note": "Remove-pipe base: TK-881 -> P-760 -> dot -> XV-537 (open) -> dot -> XV-103 -> TK-424, so closing XV-103 cuts TK-424. The model's text follows only the branch toward the stopped P-558 and does not mention the XV-537 branch. In the variant t_a2f903391efc, P-760's outlet pipe is removed and the reference becomes none. The model answered none on both, so its answers did not follow the drawn change.",
+  "reasoning_excerpt": "It then flows down to a junction dot and heads towards pump P-558."
+ },
+ "t_a2f903391efc": {
+  "visual_note": "Remove-pipe variant: P-760's outlet pipe is absent, so TK-881 reaches nothing and the reference is none. The model answered none (correct here, and identical to its wrong base answer).",
+  "reasoning_excerpt": null
+ },
+ "t_da7c7e157dac": {
+  "visual_note": "Relayout base: TK-630 -> XV-299 -> two parallel branches, XV-372 (open, top) and XV-543 (solid, closed), which rejoin before TK-571. Closing XV-372 cuts TK-571. The model answered TK-571 (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_c5bbe26f11da": {
+  "visual_note": "Relayout variant: the same topology redrawn, with XV-372 now on the bottom branch and XV-543 on top. The model again answered TK-571 (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_4c4bb73c975b": {
+  "visual_note": "Relayout base: XV-266, directly after TK-428, is drawn solid (closed), so TK-428 feeds nothing and the reference is none. The model answered none (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_480469ab4ab1": {
+  "visual_note": "Relayout variant of t_4c4bb73c975b: same topology, and XV-266 is still drawn solid right after TK-428. The model called XV-266 open and listed the two tanks downstream of XV-762. Flipping XV-266 alone reproduces the answer. The diagram changed only in layout, and the answer changed.",
+  "reasoning_excerpt": "Material flows from TK-428 through open valve XV-266 to a junction."
+ },
+ "t_844c3085270c": {
+  "visual_note": "Challenge reverse-pipe base: the arrowhead on the segment from XV-597 to the dot points left, toward the dot, so TK-347 -> XV-597 -> dot -> P-604 (running) -> TK-157 flows. The model answered yes (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_3744695cdd37": {
+  "visual_note": "Challenge reverse-pipe variant: the only change is that this arrowhead points right, away from the dot, so TK-347 no longer reaches TK-157. The model's answer changed to no (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_cee0ff6bda90": {
+  "visual_note": "Challenge reverse-pipe base: in the right subsystem flow runs right to left. TK-306 -> XV-400 (arrowhead pointing left, away from TK-306) -> dot -> XV-764 -> TK-108. The model answered yes (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_ce47ba40a7e1": {
+  "visual_note": "Challenge reverse-pipe variant: the only change is that the arrowhead between TK-306 and XV-400 now points toward TK-306, so TK-306 has no outflow. The model again answered yes and described moving left through XV-400.",
+  "reasoning_excerpt": "Move left through the open valve XV-400 to the junction dot."
+ },
+ "t_bd61eba17de3": {
+  "visual_note": "Challenge reorient base: TK-377 -> XV-427 -> dot -> P-968 -> TK-509, with flow running left to right. The model answered yes (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_c542d25ff907": {
+  "visual_note": "Challenge reorient variant: the same subsystem mirrored, with flow running right to left (TK-377 on the right, TK-509 on the left). The model answered yes (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_047d571d3c40": {
+  "visual_note": "Challenge reorient base: flow runs upward, TK-200 (bottom) -> P-898 -> dot -> P-736 -> TK-695 (top). Asked TK-695 -> TK-200, the reference is no, and the model answered no (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_ca77614a4794": {
+  "visual_note": "Challenge reorient variant: the same subsystem mirrored vertically, with TK-200 on top and every arrowhead pointing down toward TK-695. The model answered yes and describes arrows pointing up from TK-695; the arrowheads in this image point down. The answer changed under a truth-preserving edit.",
+  "reasoning_excerpt": "Move up through the pipe (arrow pointing up) to pump P-736."
+ },
+ "t_40ce33104f2f": {
+  "visual_note": "Challenge reverse-query pair, right subsystem, flow running right to left: TK-158 -> P-621 -> dot -> XV-489 -> TK-387. Asked TK-387 -> TK-158, the reference is no, and the model answered no (correct).",
+  "reasoning_excerpt": null
+ },
+ "t_43dedb881a07": {
+  "visual_note": "Same image, opposite query, TK-158 -> TK-387: the reference is yes, and the model answered yes (correct). Both directions are right.",
+  "reasoning_excerpt": null
+ },
+ "t_d7bc49feb228": {
+  "visual_note": "Same image as t_bbc318fd065e, opposite query (TK-158 -> TK-374): the reference is no, and the model answered no (correct). Together with t_bbc318fd065e the model answered no in both directions.",
+  "reasoning_excerpt": null
+ },
+ "t_07edc47d4b58": {
+  "visual_note": "Remove-pipe variant. XV-679's inlet side is not connected to anything; its outlet runs along the bottom to the dot that feeds TK-198. TK-570 is fed directly from TK-974 -> P-231 -> dot -> XV-240. The model's text puts XV-679 on a common supply line to TK-570 and TK-198, but no drawn line links TK-198 to TK-974. It also calls XV-318 open; XV-318 is drawn solid.",
+  "reasoning_excerpt": "Valve XV-679 is located directly on the common supply line for both TK-570 and TK-198."
+ },
+ "t_1dca85771c98": {
+  "visual_note": "TK-832 -> XV-848 -> dot. From the dot, one line goes up and around the top-right loop, down the right side and back left to the running pump P-878, which feeds TK-892. The model's text considers only the two short branches at the dot, toward the stopped P-161 and the solid XV-453, and misses the loop.",
+  "reasoning_excerpt": "Since all available paths from TK-832 are blocked by either a stopped pump or a closed valve, no other tanks can be reached."
+ },
+ "t_36d0a5783a3b": {
+  "visual_note": "Remove-pipe variant. TK-987's line ends at the running pump P-624, whose outlet is not connected. XV-941 and TK-560 sit in a separate branch that starts at an unfed dot. The model's text says that P-624 leads to a junction with XV-941; that pipe is absent from this image. The answer equals the tanks downstream of XV-941.",
+  "reasoning_excerpt": "Material flows from TK-987 through running pump P-624 to a junction."
+ },
+ "t_9b3a5065411c": {
+  "visual_note": "XV-227, directly after TK-659, is drawn solid (closed), so TK-659 reaches nothing. The model's text calls XV-227 open. It also routes from TK-236 onward to TK-255, although TK-236 has no outgoing pipe. Only crossing_as_junction + ignore_state together reproduce the three-tank answer. This task is the control member of a crossing matched group.",
+  "reasoning_excerpt": "Material leaves TK-659 and passes through the open valve XV-227."
+ },
+ "t_a0ea968c4673": {
+  "visual_note": "TK-450 is fed only by the vertical line coming from the solid XV-372 branch. The model reads XV-372 correctly as closed, but then attributes the vertical line into TK-450 to the junction after XV-521, a connection not drawn. Flipping XV-372 also reproduces the answer, but the stated reasoning does not support that reading.",
+  "reasoning_excerpt": "Path 3 (Down): Follows the vertical pipe down into TK-450."
+ },
+ "t_ef9656d97c6d": {
+  "visual_note": "Dense diagram with 8 dotless crossings. The true route is TK-302 -> XV-388 -> dot -> P-260 -> ... -> TK-814. The model's route includes P-916, which sits on TK-966's line with no drawn connection to TK-302, and XV-531, which is drawn solid but which the text calls open.",
+  "reasoning_excerpt": "Flow continues to pump P-916 (running)."
+ },
+ "t_14dbe82d2d66": {
+  "visual_note": "Correct (matched-group trap, ignore_state). TK-247 -> P-274 -> dot, which splits into XV-418 (to P-948 -> TK-281 and stopped P-410 -> TK-541) and XV-759 (to XV-669 -> TK-191; the parallel XV-340 is solid). Every state in the model's text matches the drawing.",
+  "reasoning_excerpt": "Therefore, the only tank that would stop receiving material is TK-281."
+ }
+}

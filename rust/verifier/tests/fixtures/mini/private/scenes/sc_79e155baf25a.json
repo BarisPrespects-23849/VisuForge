@@ -1,0 +1,236 @@
+{
+ "schema_version": "1.0",
+ "generator_version": "0.1.0",
+ "scene_id": "sc_79e155baf25a",
+ "seed": 2095946166764780511,
+ "layout_seed": 3751382104019687501,
+ "nodes": [
+  {
+   "id": "n0",
+   "type": "tank",
+   "label": "TK-873",
+   "state": null,
+   "pos": [
+    360,
+    460
+   ]
+  },
+  {
+   "id": "n1",
+   "type": "valve",
+   "label": "XV-740",
+   "state": "open",
+   "pos": [
+    500,
+    300
+   ]
+  },
+  {
+   "id": "n2",
+   "type": "junction",
+   "label": null,
+   "state": null,
+   "pos": [
+    640,
+    560
+   ]
+  },
+  {
+   "id": "n3",
+   "type": "valve",
+   "label": "XV-442",
+   "state": "open",
+   "pos": [
+    780,
+    660
+   ]
+  },
+  {
+   "id": "n4",
+   "type": "tank",
+   "label": "TK-701",
+   "state": null,
+   "pos": [
+    920,
+    500
+   ]
+  },
+  {
+   "id": "n5",
+   "type": "valve",
+   "label": "XV-549",
+   "state": "open",
+   "pos": [
+    780,
+    320
+   ]
+  },
+  {
+   "id": "n6",
+   "type": "tank",
+   "label": "TK-316",
+   "state": null,
+   "pos": [
+    920,
+    200
+   ]
+  }
+ ],
+ "pipes": [
+  {
+   "id": "e0",
+   "src": "n0",
+   "dst": "n1",
+   "route": [
+    [
+     392,
+     460
+    ],
+    [
+     440,
+     460
+    ],
+    [
+     440,
+     300
+    ],
+    [
+     482,
+     300
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "src": "n1",
+   "dst": "n2",
+   "route": [
+    [
+     518,
+     300
+    ],
+    [
+     600,
+     300
+    ],
+    [
+     600,
+     560
+    ],
+    [
+     640,
+     560
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "src": "n2",
+   "dst": "n3",
+   "route": [
+    [
+     640,
+     560
+    ],
+    [
+     640,
+     660
+    ],
+    [
+     762,
+     660
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "src": "n2",
+   "dst": "n5",
+   "route": [
+    [
+     640,
+     560
+    ],
+    [
+     640,
+     320
+    ],
+    [
+     762,
+     320
+    ]
+   ]
+  },
+  {
+   "id": "e4",
+   "src": "n3",
+   "dst": "n4",
+   "route": [
+    [
+     798,
+     660
+    ],
+    [
+     860,
+     660
+    ],
+    [
+     860,
+     500
+    ],
+    [
+     888,
+     500
+    ]
+   ]
+  },
+  {
+   "id": "e5",
+   "src": "n5",
+   "dst": "n6",
+   "route": [
+    [
+     798,
+     320
+    ],
+    [
+     860,
+     320
+    ],
+    [
+     860,
+     200
+    ],
+    [
+     888,
+     200
+    ]
+   ]
+  }
+ ],
+ "crossings": [],
+ "distractors": [],
+ "render": {
+  "canvas": [
+   1280,
+   960
+  ],
+  "legend_height": 120,
+  "grid": 20,
+  "label_px": 18,
+  "style": "default"
+ },
+ "difficulty": {
+  "level": 1,
+  "n_components": 6,
+  "n_pipes": 6,
+  "n_gates": 3,
+  "n_blocking": 0,
+  "n_junctions": 1,
+  "n_crossings": 0,
+  "n_distractors": 0,
+  "has_cycle": false,
+  "max_depth": 4
+ },
+ "mutation": null
+}

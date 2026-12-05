@@ -1,0 +1,208 @@
+{
+  "S1_direction_sensitive": {
+    "above_chance": true,
+    "accuracy": 0.8056,
+    "alpha": 0.05,
+    "best_gated_reader": {
+      "spatial_proximity": {
+        "accuracy": 0.5833,
+        "correct": 21,
+        "n": 36
+      }
+    },
+    "correct": 29,
+    "definition": "accuracy on the direction-sensitive (graph-family) tasks; one-sided exact binomial vs 0.5",
+    "exploratory_14_3": {
+      "accuracy_minus_best_gated_reader": 0.2223,
+      "note": "EXPLORATORY (14.3): items cluster by generation seed; S1's binomial test assumes independence",
+      "seed_cluster_bootstrap95": [
+        0.6364,
+        0.9231
+      ]
+    },
+    "n": 36,
+    "p_one_sided_vs_0.5": 0.00015627557877451181,
+    "wilson95": [
+      0.6497195700482261,
+      0.9024690458107127
+    ]
+  },
+  "S2_pairs": {
+    "readers_both_correct_all_pairs": {
+      "always_no_or_none": {
+        "both_correct": 2,
+        "n_pairs": 16
+      },
+      "always_yes_or_nonempty": {
+        "both_correct": 2,
+        "n_pairs": 16
+      },
+      "dominant_arrow_direction": {
+        "both_correct": 6,
+        "n_pairs": 16
+      },
+      "layout_E": {
+        "both_correct": 3,
+        "n_pairs": 16
+      },
+      "layout_N": {
+        "both_correct": 3,
+        "n_pairs": 16
+      },
+      "layout_S": {
+        "both_correct": 2,
+        "n_pairs": 16
+      },
+      "layout_W": {
+        "both_correct": 4,
+        "n_pairs": 16
+      },
+      "lone_tank_source": {
+        "both_correct": 4,
+        "n_pairs": 16
+      },
+      "ltr_ignore_closed": {
+        "both_correct": 3,
+        "n_pairs": 16
+      },
+      "majority_dev": {
+        "both_correct": 2,
+        "n_pairs": 16
+      },
+      "majority_in_sample": {
+        "both_correct": 2,
+        "n_pairs": 16
+      },
+      "question_only": {
+        "both_correct": 2,
+        "n_pairs": 16
+      },
+      "spatial_proximity": {
+        "both_correct": 7,
+        "n_pairs": 16
+      },
+      "undirected": {
+        "both_correct": 2,
+        "n_pairs": 16
+      }
+    },
+    "reorient": {
+      "both_correct": 3,
+      "n_pairs": 4
+    },
+    "reverse_pipe": {
+      "both_correct": 1,
+      "n_pairs": 4
+    },
+    "reverse_query": {
+      "both_correct": 6,
+      "n_pairs": 8
+    }
+  },
+  "behavioural_agreement_flow": {
+    "always_no_or_none": {
+      "agree": 13,
+      "n": 32
+    },
+    "always_yes_or_nonempty": {
+      "agree": 19,
+      "n": 32
+    },
+    "dominant_arrow_direction": {
+      "agree": 17,
+      "n": 32
+    },
+    "layout_E": {
+      "agree": 17,
+      "n": 32
+    },
+    "layout_N": {
+      "agree": 15,
+      "n": 32
+    },
+    "layout_S": {
+      "agree": 10,
+      "n": 32
+    },
+    "layout_W": {
+      "agree": 17,
+      "n": 32
+    },
+    "lone_tank_source": {
+      "agree": 17,
+      "n": 32
+    },
+    "ltr_ignore_closed": {
+      "agree": 17,
+      "n": 32
+    },
+    "majority_dev": {
+      "agree": 13,
+      "n": 32
+    },
+    "majority_in_sample": {
+      "agree": 13,
+      "n": 32
+    },
+    "note": "agreement of correctness with an idealised reader on yes/no tasks; behavioural only, not evidence of the model's internal strategy",
+    "question_only": {
+      "agree": 13,
+      "n": 32
+    },
+    "spatial_proximity": {
+      "agree": 18,
+      "n": 32
+    },
+    "undirected": {
+      "agree": 19,
+      "n": 32
+    }
+  },
+  "by_family": {
+    "count": {
+      "accuracy": 1.0,
+      "correct": 4,
+      "n": 4,
+      "wilson95": [
+        0.5101091635454027,
+        1.0
+      ]
+    },
+    "flow": {
+      "accuracy": 0.7812,
+      "correct": 25,
+      "n": 32,
+      "wilson95": [
+        0.6124500635075647,
+        0.8897616374739581
+      ]
+    },
+    "reach_set": {
+      "accuracy": 1.0,
+      "correct": 4,
+      "n": 4,
+      "wilson95": [
+        0.5101091635454027,
+        1.0
+      ]
+    }
+  },
+  "complete": true,
+  "counts_legend_scoped": {
+    "accuracy": 1.0,
+    "correct": 4,
+    "n": 4,
+    "wilson95": [
+      0.5101091635454027,
+      1.0
+    ]
+  },
+  "dataset": "outputs/challenge_direction",
+  "mock": false,
+  "note_mock": null,
+  "role": "SUPPLEMENTARY (methodology section 14), audit-driven; not part of H1-H4",
+  "run_dir": "outputs/runs/supp/gemini_light/challenge_direction_image",
+  "statuses": {
+    "ok": 40
+  }
+}

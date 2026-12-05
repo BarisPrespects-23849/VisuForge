@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "n_issues": 0,
+  "checks_run": {
+    "answerability": 40,
+    "correspondence": 20,
+    "counterfactual": 8,
+    "files": 20,
+    "geometry": 20,
+    "image_checksum": 40,
+    "leakage": 40,
+    "manifest_hashes": 1,
+    "pixels": 20,
+    "question_text": 40,
+    "reference_solver_a": 40,
+    "reference_solver_b": 40,
+    "schema": 40,
+    "unique_ids": 1
+  },
+  "failed_checks": {}
+}
+exit=0

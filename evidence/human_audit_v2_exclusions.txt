@@ -1,0 +1,32 @@
+# Scenes excluded from the human-audit packet v2: image, ids or question text appear in material that
+# would be published, or the scene is the benchmark dashboard specimen, or a counterfactual partner of one.
+# Written by: uv run python scripts/make_audit_packet.py outputs/benchmark --scan-exposed <this file>
+# Dataset: benchmark, public_tasks 58f1ff00062a56a6. Scanned: tracked + untracked non-ignored files,
+# skipping evidence/AUDITOR_DO_NOT_OPEN/, evidence/human_audit_packet/, evidence/human_audit_packet_v2/, evidence/human_audit_packet_v2.zip, evidence/human_audit_v2_exclusions.txt, outputs/.
+# Bulk files (enumerate most of the benchmark; cannot be excluded scene by scene; linking their task ids to
+# an image or question needs the regenerated dataset, i.e. running the code):
+#   evidence/shortcut_baselines_benchmark.json: 240 scenes
+# 23 scenes. Format: scene_id<TAB>sources
+sc_07931fe03aa5	docs/audit/judge-audit-2026-12-04.md
+sc_16953e4735de	pair partner of sc_48225d2cb380 (pr_507c5dbcd898)
+sc_1cdf695a0f72	evidence/fault_matrix.json; pair partner of sc_4352a0472161 (pr_4e3c059272de)
+sc_2459351d9edb	evidence/fault_matrix.json
+sc_2ee3901e94fb	docs/figures/fig4_counterfactual.svg; docs/technical-report.md; examples/README.md; examples/images/a5ef4270de089e33.png; examples/private_tasks.jsonl; examples/public_tasks.jsonl; examples/scenes/sc_2ee3901e94fb.json; pair partner of sc_40a7d09b1596 (pr_44dd89e12a17); scripts/paper_figures.py
+sc_40a7d09b1596	docs/figures/fig4_counterfactual.svg; docs/publication.md; docs/technical-report.md; examples/README.md; examples/images/6eb8df30e6c43f82.png; examples/private_tasks.jsonl; examples/public_tasks.jsonl; examples/scenes/sc_2ee3901e94fb.json; examples/scenes/sc_40a7d09b1596.json; pair partner of sc_2ee3901e94fb (pr_44dd89e12a17); scripts/paper_figures.py
+sc_4352a0472161	evidence/fault_matrix.json; pair partner of sc_1cdf695a0f72 (pr_4e3c059272de)
+sc_48225d2cb380	evidence/fault_matrix.json
+sc_59d162525f29	docs/figures/fig2_levels.svg
+sc_5beb3a70e6df	docs/JUDGES.md; docs/demo-3min.md; docs/demo-script.md; docs/figures/fig3_crossing_junction.svg; docs/publication.md; examples/README.md; examples/images/8ef293b727626065.png; examples/private_tasks.jsonl; examples/public_tasks.jsonl; examples/scenes/sc_5beb3a70e6df.json; scripts/paper_figures.py
+sc_6df219206a6c	examples/README.md; examples/images/048fe70d29f222fe.png; examples/private_tasks.jsonl; examples/public_tasks.jsonl; examples/scenes/sc_6df219206a6c.json; pair partner of sc_e222f9dd5bdd (pr_2d647a14ab5e)
+sc_7b1128a4f7d2	docs/audit/judge-audit-2026-12-04.md; docs/limitations.md
+sc_88ccf21b67a3	docs/figures/fig2_levels.svg
+sc_8eef585b2a4b	dashboard specimen on a benchmark build (mg_188aac37bf28 trap); docs/human-audit.md
+sc_9e271a75cf9f	docs/dataset.md; evidence/fault_matrix.json
+sc_a176b912349c	docs/figures/fig2_levels.svg
+sc_a84099038708	docs/publication.md; examples/README.md; examples/images/c1b65b883853d56c.png; examples/private_tasks.jsonl; examples/public_tasks.jsonl; examples/scenes/sc_a84099038708.json
+sc_ac562909881c	docs/figures/fig2_levels.svg
+sc_b8a17377d61e	docs/figures/fig2_levels.svg
+sc_df546f24af16	pair partner of sc_7b1128a4f7d2 (pr_753abcb991f1)
+sc_e222f9dd5bdd	examples/README.md; examples/images/e05c128bf388e69b.png; examples/private_tasks.jsonl; examples/public_tasks.jsonl; examples/scenes/sc_6df219206a6c.json; examples/scenes/sc_e222f9dd5bdd.json; pair partner of sc_6df219206a6c (pr_2d647a14ab5e)
+sc_e494e573d722	docs/audit/judge-audit-2026-12-04.md
+sc_fafd8a29a3c8	docs/audit/judge-audit-2026-12-04.md

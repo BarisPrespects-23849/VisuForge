@@ -1,0 +1,90 @@
+  level 1: 1/12 scenes
+  level 1: 2/12 scenes
+  level 1: 3/12 scenes
+  level 1: 4/12 scenes
+  level 1: 5/12 scenes
+  level 1: 6/12 scenes
+  level 1: 7/12 scenes
+  level 1: 8/12 scenes
+  level 1: 9/12 scenes
+  level 1: 10/12 scenes
+  level 1: 11/12 scenes
+  level 1: 12/12 scenes
+  level 2: 1/12 scenes
+  level 2: 2/12 scenes
+  level 2: 3/12 scenes
+  level 2: 4/12 scenes
+  level 2: 5/12 scenes
+  level 2: 6/12 scenes
+  level 2: 7/12 scenes
+  level 2: 8/12 scenes
+  level 2: 9/12 scenes
+  level 2: 10/12 scenes
+  level 2: 11/12 scenes
+  level 2: 12/12 scenes
+  level 3: 1/12 scenes
+  level 3: 2/12 scenes
+  level 3: 3/12 scenes
+  level 3: 4/12 scenes
+  level 3: 5/12 scenes
+  level 3: 6/12 scenes
+  level 3: 7/12 scenes
+  level 3: 8/12 scenes
+  level 3: 9/12 scenes
+  level 3: 10/12 scenes
+  level 3: 11/12 scenes
+  level 3: 12/12 scenes
+  level 4: 1/12 scenes
+  level 4: 2/12 scenes
+  level 4: 3/12 scenes
+  level 4: 4/12 scenes
+  level 4: 5/12 scenes
+  level 4: 6/12 scenes
+  level 4: 7/12 scenes
+  level 4: 8/12 scenes
+  level 4: 9/12 scenes
+  level 4: 10/12 scenes
+  level 4: 11/12 scenes
+  level 4: 12/12 scenes
+  level 5: 1/12 scenes
+  level 5: 2/12 scenes
+  level 5: 3/12 scenes
+  level 5: 4/12 scenes
+  level 5: 5/12 scenes
+  level 5: 6/12 scenes
+  level 5: 7/12 scenes
+  level 5: 8/12 scenes
+  level 5: 9/12 scenes
+  level 5: 10/12 scenes
+  level 5: 11/12 scenes
+  level 5: 12/12 scenes
+{
+  "scenes": 240,
+  "tasks_total": 498,
+  "tasks_accepted": 498,
+  "tasks_quarantined": 0,
+  "by_family": {
+    "bottleneck": 7,
+    "count": 59,
+    "flow": 124,
+    "isolation": 131,
+    "reach_set": 134,
+    "route_gates": 43
+  },
+  "by_level": {
+    "1": 56,
+    "2": 122,
+    "3": 120,
+    "4": 105,
+    "5": 95
+  },
+  "with_traps": 256,
+  "matched_groups": {
+    "crossing_as_junction": 9,
+    "ignore_direction": 11,
+    "ignore_state": 17
+  },
+  "pairs": 90
+}
+public hash  58f1ff00062a56a6
+private hash e6ceb5c4a63c1f91
