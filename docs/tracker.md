@@ -25,8 +25,10 @@ Last updated: 2026-12-05 (analysis and product completion). Deadline 2026-12-06 
 - Final verification: host pytest 293 passed; Docker 274 passed, 19 skipped (env), offline demo OK (21/21 faults,
   gate PASS); Rust `cargo test` 14 passed, verifier 498/498 and 40/40; benchmark and challenge regenerate with
   identical hashes; `validate` exit 0 on both; frozen artifacts unchanged. Counts: `docs/test-counts.md`.
-- **Participant-only, still open:** walkthrough video (required); Hack2skill submission form; publication of the
-  snapshot (needs authorization); optional human audit.
+- **Participant-only, still open:** walkthrough video (required); Hack2skill submission form; optional human audit
+  (deferred 2026-12-05, NOT performed).
+- Release closure (2026-12-05): Hydrogen evaluation and the human audit are deferred and incomplete; existing
+  evidence is preserved. Sanitized snapshot publication authorized by the participant.
 
 ## Completed
 

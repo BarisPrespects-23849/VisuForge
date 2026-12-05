@@ -72,7 +72,7 @@ The guide gives **no length** for the video, **no submission format** (link, arc
 
 | Required item | Source | Where | Status |
 |---|---|---|---|
-| Working solution, source code, setup instructions | page; guide p. 3 "Runnable Source Code" | `src/`, `rust/`, `Dockerfile`, `uv.lock`, `README.md` Quickstart and Docker sections, `docs/JUDGES.md` | met (content); **publishing the repository is participant-only** (no remote exists) |
+| Working solution, source code, setup instructions | page; guide p. 3 "Runnable Source Code" | `src/`, `rust/`, `Dockerfile`, `uv.lock`, `README.md` Quickstart and Docker sections, `docs/JUDGES.md` | met (content); sanitized snapshot published 2026-12-05 (`docs/publication.md`) |
 | Sample outputs: generated tasks | page; guide p. 3 | `examples/` (16 tasks, 6 images); full benchmark and challenge set regenerate deterministically (hashes in `evidence/`) | met |
 | Sample outputs: model evaluation findings | guide p. 1, p. 3 | `docs/technical-report.md` §6–7, `docs/methodology.md` §13, `evidence/analysis/`, `docs/failure-analysis.md`, `docs/results-template.md` | **present** (one model, `gemini-3.5-flash-lite`; analysed 2026-12-05; H3/H4 marginal) |
 | Validation evidence | page; guide p. 3 | `evidence/` (index `evidence/README.md`), `docs/validation.md`; manual interventions: `docs/technical-report.md` §10c | met for the pipeline; model failure cases present (`docs/failure-analysis.md`, exploratory; `docs/requirements-traceability.md` B9) |

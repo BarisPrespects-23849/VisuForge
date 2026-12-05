@@ -753,7 +753,7 @@
       ['Analysis time', p.analysis_time ? h('span', { class: 'mono' }, p.analysis_time) : '—'],
       ['Git commit', p.git ? h('span', { class: 'hash' }, p.git) : '—'],
       ['Frozen tag', p.frozen_tag ? h('span', { class: 'mono' }, p.frozen_tag) : '—'],
-      ['Pre-analysis attestation', p.attestation_ots_time ? 'OpenTimestamps-stamped ' + p.attestation_ots_time + (p.attestation_ots_file ? ' (.ots file present)' : '') : '—'],
+      ['Pre-analysis attestation', p.attestation_ots_time ? 'Submitted to OpenTimestamps ' + p.attestation_ots_time + ' (local record); ' + (p.attestation_anchor_time ? 'anchored in Bitcoin later, at ' + p.attestation_anchor_time + ' (earliest block ' + p.attestation_anchor_block + ')' : 'Bitcoin anchoring time not recorded') + (p.attestation_ots_file ? ' (.ots file present)' : '') + '. The proof does not independently establish pre-analysis registration.' : '—'],
       ['R1–R4 reliability fixes', p.r1r4_identical !== null && p.r1r4_identical !== undefined ? h('span', null, h('b', { class: p.r1r4_different ? 'bad' : 'ok' }, p.r1r4_different ? p.r1r4_different + ' DIFFERENT' : 'IDENTICAL'), ' (' + p.r1r4_identical + ' of ' + (p.r1r4_identical + (p.r1r4_different || 0)) + ' scored outputs under frozen and fixed code) ', evLink(p.r1r4_source, 'COMPARE_LOG')) : '—']]),
       h('p', { class: 'note' }, 'Read from ', p.sources.map(function (s, i) { return [i ? ', ' : '', evLink(s, s) || h('span', { class: 'mono' }, s)]; }), ' at build time.')]);
   }

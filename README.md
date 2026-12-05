@@ -30,7 +30,7 @@ Docker: `docker build -t visuforge .`, then `docker run --rm --network none -v "
 
 Limits: the solvers share the semantics and question spec, and none reads the PNG (pixel probes only); the human
 audit has not been done; the audits are by AI agents of the same model family that built the project; the
-pre-registration timeline rests on local git timestamps (no remote), so it is self-attested.
+pre-registration timeline rests on local git timestamps (the published history is a snapshot), so it is self-attested.
 
 **Model results** (one fully evaluated model, `gemini-3.5-flash-lite`, Gemini free tier; analysed 2026-12-05 with
 frozen code after the pre-analysis attestation was submitted to OpenTimestamps (its Bitcoin proof is dated a few
@@ -115,7 +115,7 @@ On Linux hosts add `--user "$(id -u):$(id -g)"` to the `demo` command so that fi
 
 Run logs for these commands: `docs/submission-checklist.md` §4 and `docs/test-counts.md`; Docker audit, including
 a non-root bind mount and a `linux/amd64` build: `evidence/docker/`, `docs/audit/docker-reproducibility.md`. The CI
-workflow (`.github/workflows/ci.yml`) has never run (the repository has no remote).
+workflow (`.github/workflows/ci.yml`) runs on the GitHub repository; the logs cited here are local runs.
 
 ## Build the benchmark
 

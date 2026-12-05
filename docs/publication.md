@@ -1,5 +1,8 @@
 # Publication: sanitized submission snapshot
 
+**Update (2026-12-05): the sanitized snapshot is published at github.com/BarisPrespects-23849/VisuForge. The
+development repository is not published. The text below is the earlier record.**
+
 **Status (2026-12-04): snapshot built and verified locally. Nothing has been published.** No remote exists, nothing
 was pushed, and the development repository's history was not rewritten. Publishing is a user-only step (last
 section).

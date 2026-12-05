@@ -369,6 +369,9 @@ def _provenance(evidence: Path) -> dict[str, Any] | None:
         r"frozen-eval-\d{4}-\d{2}-\d{2}", readme + (_text(evidence.parent / "docs/methodology.md") or "")
     )
     ots = re.search(r"OpenTimestamps\s+(\d{2}:\d{2}:\d{2}Z)", readme)
+    doc = _text(evidence.parent / "docs/attestation.md") or ""
+    # earliest row of the Bitcoin block table: | block | header time (UTC) |
+    anchors = sorted(re.findall(r"^\|\s*(\d+)\s*\|\s*\d{4}-\d{2}-\d{2}T(\d{2}:\d{2}:\d{2})\s*\|", doc, re.M))
     files = (evidence / "attestation").glob("*.ots") if (evidence / "attestation").is_dir() else []
     ident = diff = None
     if cmp_log is not None:
@@ -381,6 +384,8 @@ def _provenance(evidence: Path) -> dict[str, Any] | None:
         "git": m.group(2) if m else None,
         "frozen_tag": tag.group(0) if tag else None,
         "attestation_ots_time": ots.group(1) if ots else None,
+        "attestation_anchor_block": int(anchors[0][0]) if anchors else None,
+        "attestation_anchor_time": anchors[0][1] + "Z" if anchors else None,
         "attestation_ots_file": any(True for _ in files),
         "r1r4_identical": ident,
         "r1r4_different": diff,

@@ -22,7 +22,7 @@ Directional Shortcut Challenge (40 rows, all ok); the confirmatory findings rest
 | # | Item | Why it blocks | How |
 |---|---|---|---|
 | 1 | **Record and upload the walkthrough video (NOT yet recorded; planned 2026-12-06)** | the guide (p. 3) lists "Walkthrough Demo: A video demonstration showing the pipeline operating end-to-end" among the components "Both tracks must submit" | follow `docs/demo-script.md` (5 min, exact commands); state on screen that model results are pending if they are |
-| 2 | **Make the code reachable by judges** (public repository or archive) | "Clean repository containing complete setup and execution instructions" (guide p. 3); the repository has no remote and agents must not push | decide on `evidence/AUDITOR_DO_NOT_OPEN/` first (§6) |
+| 2 | **Make the code reachable by judges** (public repository or archive) | "Clean repository containing complete setup and execution instructions" (guide p. 3); done 2026-12-05 on the participant's authorization | sanitized snapshot at github.com/BarisPrespects-23849/VisuForge; audit key excluded (§6) |
 | 3 | **Fill the official submission form** on the Hack2skill dashboard (distinct from the VisuForge product dashboard; the four-page PDF is a technical guide, not a template) | the form is not available to agents; its fields are unknown | fill from this file and `docs/requirements-traceability.md`; note any field without an artifact |
 | 4 | **Submit on the Participant Dashboard before 11:55 PM IST, 6 Dec 2026** | the only accepted channel | leave margin for uploads |
 | 5 | Confirm the AI-tool declaration is complete | the guide asks that "all tools and models are declared" | `docs/disclosure.md` "Participant to confirm" |

@@ -97,4 +97,6 @@ proof therefore shows only that the attestation existed by about 06:40:48Z (Bitc
 approximate). It does **not** independently prove that it existed before the analysis ran or before results were
 examined. The 06:31:47Z submission time and the order "stamp, commit, then analyse" rest on local records (command
 log and git commit `e0ae1c7`), which the project controls. Earlier wording "timestamped 06:31:47Z" means
-*submitted* at that time. The dashboard's provenance row shows that submission time.
+*submitted* at that time. The dashboard's provenance row shows the submission time and the later
+Bitcoin anchoring time separately, and states that the proof does not independently establish pre-analysis
+registration.

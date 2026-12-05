@@ -63,6 +63,8 @@ def test_supplementary_exploratory_validation_provenance(tmp_path):
     p = f["provenance"]
     assert p["analysis_time"] == "2026-12-05T06:32:29Z" and p["git"] == "e0ae1c7"
     assert p["frozen_tag"] == "frozen-eval-2026-12-03" and p["attestation_ots_time"] == "06:31:47Z"
+    assert p["attestation_anchor_time"] == "06:40:48Z" and p["attestation_anchor_block"] == 978844
+    assert p["attestation_anchor_time"] > p["analysis_time"][11:]
     assert p["r1r4_identical"] == 3 and not p["r1r4_different"]
 
 

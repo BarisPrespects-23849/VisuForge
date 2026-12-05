@@ -92,7 +92,7 @@ Challenge, the shortcut baselines (on the host: the committed benchmark evidence
 - **No claim about arrow reading from the frozen benchmark.** Its layout runs left to right, so arrow reading is
   tested only by the supplementary challenge set. There the model scores 29/36, above gated readers but not above a
   one-arrow-per-subsystem reader (32/36), so the result is consistent with that reading (`docs/methodology.md` §13.3).
-- **CI.** `.github/workflows/ci.yml` runs on the private GitHub repository, including
+- **CI.** `.github/workflows/ci.yml` runs on the GitHub repository, including
   `scripts/reproduce_results.sh`.
 - **Self-attested timeline.** The pre-registration and freeze times come from local git timestamps (the published
   history is a snapshot), so a judge cannot verify them independently. The pre-analysis attestation (23 files) was
