@@ -1,7 +1,7 @@
 # Submission snapshot
 
 This repository is a single-commit snapshot of the VisuForge development repository at source commit
-`30926be4da57` (2026-12-05T17:52:55+05:30). Commit ids cited in the docs and evidence logs refer to that private development
+`4823089c25bc` (2026-12-05T18:11:04+05:30). Commit ids cited in the docs and evidence logs refer to that private development
 history; they are provenance, not commits of this repository.
 
 Made by `scripts/make_submission_snapshot.sh` (see `docs/publication.md`).

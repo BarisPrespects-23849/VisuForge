@@ -265,7 +265,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory outputs/dashboard   # h
 
 The script checks the checksums of the collected responses (`reproduction/runs/`), regenerates both datasets and
 checks their hashes against the freeze record, validates them, reruns the cutoff analysis offline, requires the
-statistics to equal `evidence/analysis/` (any difference exits 1), and builds the dashboard in
+statistics to equal `evidence/analysis/` (floats to 1e-12 relative, everything else exactly; otherwise it exits 1), and builds the dashboard in
 `outputs/dashboard/`. It does not call any model. The analysis runs on the current code, which includes the
 post-evaluation fixes R1–R4 (ADR-011); the frozen originals of the two changed files are in
 `reproduction/frozen_code/`. Not reproducible from the public files: new model responses, and the failure-case
