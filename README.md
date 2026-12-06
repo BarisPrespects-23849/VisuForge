@@ -1,11 +1,12 @@
 # VisuForge
 
-VisuForge generates simplified P&ID-style process-flow schematics (tanks, valves, pumps, junctions, directed pipes),
-asks templated questions about them (counts, flow from A to B, reachable tanks, the gates on a route, the single
-bottleneck valve, which tanks lose supply if one valve closes), and keeps a question only if two solvers with
-different inputs agree: one on the logical scene, one on a graph rebuilt from the rendered SVG. Models see only the
-PNG, the question and the answer format. It measures rule-following on clean schematics under stated rules, not
-readiness for real P&ID work (`docs/problem.md`). Innodata AI Hackathon 2026, Challenge 02 / Track 2.
+VisuForge generates simplified P&ID-style industrial flow diagrams containing tanks, valves, pumps, junctions and directed pipes. It tests AI understanding through questions about component counts, flow paths, connectivity, reachable tanks, and valve operations.
+
+To ensure reliability, every question is independently checked by two solvers: one using the logical scene and another using a graph reconstructed from the rendered SVG. AI models receive only the diagram as a PNG, the question and the required answer format.
+
+The project evaluates AI's ability to understand clean schematics and follow defined rules, rather than claiming readiness for real-world industrial P&ID applications.
+
+Innodata AI Hackathon 2026 – Challenge 02, Track 2.
 
 **Judges, 5-minute path** (offline,  no API keys; one-page guide: [`docs/JUDGES.md`](docs/JUDGES.md)):
 
