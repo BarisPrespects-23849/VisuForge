@@ -303,7 +303,7 @@ Dockerfile, docker/entrypoint.sh, .github/workflows/ci.yml
 ## Submission and documentation
 
 Deadline 6 December 2026, 11:55 PM IST (participant dashboard; the public page says 11:59 PM). The participant
-guide requires five components, including a **walkthrough demo video (required; not yet recorded**, script
+guide requires five components, including a **walkthrough demo video** (<https://youtu.be/G3HqC3L-XWc>; script
 `docs/demo-script.md`). Requirement → artifact → status: `docs/submission-checklist.md`,
 `docs/requirements-traceability.md`; official rules: `docs/compliance.md`.
 
