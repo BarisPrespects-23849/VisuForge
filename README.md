@@ -2,6 +2,8 @@
 
 VisuForge generates simplified P&ID-style industrial flow diagrams containing tanks, valves, pumps, junctions and directed pipes. It tests AI understanding through questions about component counts, flow paths, connectivity, reachable tanks, and valve operations.
 
+**▶ [Watch the VisuForge Demo Video](https://youtu.be/G3HqC3L-XWc)**
+
 To ensure reliability, every question is independently checked by two solvers: one using the logical scene and another using a graph reconstructed from the rendered SVG. AI models receive only the diagram as a PNG, the question and the required answer format.
 
 The project evaluates AI's ability to understand clean schematics and follow defined rules, rather than claiming readiness for real-world industrial P&ID applications.
@@ -303,7 +305,7 @@ Dockerfile, docker/entrypoint.sh, .github/workflows/ci.yml
 ## Submission and documentation
 
 Deadline 6 December 2026, 11:55 PM IST (participant dashboard; the public page says 11:59 PM). The participant
-guide requires five components, including a **walkthrough demo video** (<https://youtu.be/G3HqC3L-XWc>; script
+guide requires five components, including a **walkthrough demo video** (linked at the top of this README; script
 `docs/demo-script.md`). Requirement → artifact → status: `docs/submission-checklist.md`,
 `docs/requirements-traceability.md`; official rules: `docs/compliance.md`.
 
