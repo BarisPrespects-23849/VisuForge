@@ -7,7 +7,7 @@ different inputs agree: one on the logical scene, one on a graph rebuilt from th
 PNG, the question and the answer format. It measures rule-following on clean schematics under stated rules, not
 readiness for real P&ID work (`docs/problem.md`). Innodata AI Hackathon 2026, Challenge 02 / Track 2.
 
-**Judges, 5-minute path** (offline, no API keys; one-page guide: [`docs/JUDGES.md`](docs/JUDGES.md)):
+**Judges, 5-minute path** (offline,  no API keys; one-page guide: [`docs/JUDGES.md`](docs/JUDGES.md)):
 
 ```bash
 uv sync --extra report
